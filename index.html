@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Codevember 2026 · 原码可读化</title>
+<style>
+:root{--bg:#0c0d10;--panel:#15161b;--line:#2c2d35;--ink:#ece8df;--muted:#9b988f;--accent:#ff8a55;--green:#9bd7b0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",sans-serif}
+a{color:inherit;text-decoration:none}
+.top{padding:18px 22px 14px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#111217,#0c0d10);display:flex;justify-content:space-between;gap:18px;align-items:flex-end;flex-wrap:wrap}
+.brand small{display:block;color:var(--accent);font-size:10px;letter-spacing:.16em;margin-bottom:4px}
+.brand h1{margin:0;font:600 clamp(24px,3.7vw,42px)/1.1 Georgia,"Noto Serif SC",serif;letter-spacing:-.035em}
+.brand h1 em{font-style:normal;color:var(--accent)}
+.lede{max-width:760px;color:#bdb8ad;font-size:12px;margin:9px 0 0}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.badge{border:1px solid #383941;color:#b5b1a7;border-radius:999px;padding:4px 8px;font-size:10px}
+.badge.g{color:var(--green);border-color:#3d5b47}
+.days{display:flex;gap:6px;padding:11px 20px;overflow-x:auto;border-bottom:1px solid var(--line);background:#101116}
+.day{flex:0 0 auto;border:1px solid #30313a;background:#17181e;color:#bab6ac;border-radius:999px;padding:6px 10px;font-size:11px;cursor:pointer;white-space:nowrap}
+.day b{color:#fff;margin-right:4px}
+.day.on{border-color:var(--accent);background:rgba(255,138,85,.11);color:#fff}
+.day.on b{color:var(--accent)}
+.layout{display:grid;grid-template-columns:280px 1fr;gap:12px;padding:12px 14px 8px;height:calc(100vh - 156px);min-height:560px}
+.files{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-height:0}
+.files .head{padding:10px 12px;border-bottom:1px solid #282930;background:#191a20}
+.files .head b{display:block;font-size:11px;color:var(--accent);letter-spacing:.08em}
+.files .head span{font-size:10px;color:var(--muted)}
+.search{margin:8px 10px;background:#0e0f13;border:1px solid #30313a;border-radius:8px;color:#ddd8cd;padding:6px 8px;font-size:11px;outline:none}
+.flist{overflow:auto;flex:1;padding:0 6px 8px}
+.fitem{display:block;width:100%;text-align:left;border:0;background:transparent;color:#bbb7ad;padding:7px 8px;border-radius:7px;font:11px/1.35 ui-monospace,SFMono-Regular,Menlo,monospace;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fitem:hover{background:#202128;color:#fff}
+.fitem.on{background:rgba(255,138,85,.13);color:#fff}
+.fitem .tag{color:var(--accent);font-family:inherit;font-size:9px;border:1px solid #60412f;border-radius:4px;padding:1px 3px;margin-left:5px}
+.fitem .ln{color:#6e6b64;float:right;font-size:9px;margin-left:5px}
+.codearea{display:grid;grid-template-columns:1fr 1fr;gap:10px;min-height:0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0;min-height:0}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:#191a20;border-bottom:1px solid #292a32;flex:0 0 auto}
+.ph .t{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ph .t b{color:var(--accent);margin-right:5px}
+.ph .t span{color:#817e76;font-size:9px;margin-left:5px}
+.ph .tools{display:flex;gap:7px;flex:0 0 auto}
+.ph a,.ph button{border:1px solid #3a3b44;background:#202128;color:#b9b5ab;border-radius:6px;padding:3px 6px;font-size:9px;cursor:pointer}
+.ph a:hover,.ph button:hover{color:var(--accent);border-color:var(--accent)}
+.meta{padding:5px 10px;border-bottom:1px solid #24252c;color:#77746d;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 0 auto}
+pre{margin:0;padding:12px 14px;overflow:auto;flex:1;min-height:0;background:#0a0b0e;color:#dedad1;font:12px/1.62 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;tab-size:2;white-space:pre}
+.empty{display:flex;align-items:center;justify-content:center;height:100%;color:#77746d;font-size:11px}
+.note{padding:8px 18px 12px;color:#807d75;font-size:10px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.note b{color:#bbb6aa;font-weight:500}
+@media(max-width:900px){
+ .top{padding:14px 15px}
+ .layout{grid-template-columns:1fr;height:auto;min-height:0;padding:10px}
+ .files{max-height:33vh}
+ .codearea{grid-template-columns:1fr}
+ .panel{height:62vh;min-height:420px}
+ .note{padding:8px 12px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="brand">
+  <small>CODEVEMBER 2026 · ORIGINAL BUILD</small>
+  <h1>原码 <em>/</em> 可读化</h1>
+  <p class="lede">没有重画，没有 Three.js 重建。左边是原构建仅做格式化，右边是同一份代码反混淆后的阅读版；原始文件逐字节保留在 originals/。</p>
+  <div class="badges"><span class="badge g">原文件不改</span><span class="badge">16 件已发布</span><span class="badge">52 个模块</span><span class="badge">SHA-256 对照</span></div>
+ </div>
+</header>
+<nav class="days" id="days"></nav>
+<main class="layout">
+ <aside class="files">
+  <div class="head"><b>模块列表</b><span id="fileCount">—</span></div>
+  <input class="search" id="search" placeholder="筛选文件名…">
+  <div class="flist" id="flist"></div>
+ </aside>
+ <section class="codearea">
+  <div class="panel">
+   <div class="ph"><div class="t"><b>仅格式化</b><span id="leftLines">—</span></div><div class="tools"><a id="leftRaw" download>原文件 ↓</a><button data-copy="left">复制</button></div></div>
+   <div class="meta" id="leftMeta">Prettier only · 语义不变</div>
+   <pre id="left">选择左侧模块…</pre>
+  </div>
+  <div class="panel">
+   <div class="ph"><div class="t"><b>反混淆</b><span id="rightLines">—</span></div><div class="tools"><a id="rightDl" download>可读版 ↓</a><button data-copy="right">复制</button></div></div>
+   <div class="meta" id="rightMeta">Webcrack · 结构/变量名恢复</div>
+   <pre id="right">逻辑相同，阅读版…</pre>
+  </div>
+ </section>
+</main>
+<div class="note"><span>原作没有公开 .ts 源码，也没有 source map；这里是从发布构建反编译，不是重写。</span><span>原站：<a id="origPage" target="_blank" rel="noopener">打开原作 ↗</a></span></div>
+<script>
+let M=null, day=17, file=null;
+const days=document.getElementById('days'), flist=document.getElementById('flist');
+const left=document.getElementById('left'), right=document.getElementById('right');
+const leftLines=document.getElementById('leftLines'), rightLines=document.getElementById('rightLines');
+const leftMeta=document.getElementById('leftMeta'), rightMeta=document.getElementById('rightMeta');
+const leftRaw=document.getElementById('leftRaw'), rightDl=document.getElementById('rightDl');
+const search=document.getElementById('search');
+const esc=s=>s;
+async function loadManifest(){
+ M=await (await fetch('./manifest.json')).json();
+ days.innerHTML=M.days.map(d=>`<button class="day${d.day===17?' on':''}" data-day="${d.day}"><b>DAY ${d.day}</b>${d.title}</button>`).join('');
+ days.addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;selectDay(+b.dataset.day)});
+ search.addEventListener('input',renderFiles);
+ selectDay(day);
+}
+function selectDay(d){
+ day=d; file=null;
+ document.querySelectorAll('.day').forEach(b=>b.classList.toggle('on',+b.dataset.day===d));
+ const it=M.days.find(x=>x.day===d);
+ document.getElementById('origPage').href=it.page;
+ document.getElementById('fileCount').textContent=`${it.modules.length} 个模块 · 入口 ${it.entry}`;
+ renderFiles();
+}
+function renderFiles(){
+ const it=M.days.find(x=>x.day===day); const q=search.value.trim().toLowerCase();
+ const list=it.modules.filter(f=>!q||f.toLowerCase().includes(q));
+ flist.innerHTML=list.map(f=>{
+  const meta=M.files[f]; return `<button class="fitem${f===file?' on':''}" data-file="${f}" title="${f}">${f}${f===it.entry?'<span class="tag">ENTRY</span>':''}<span class="ln">${meta?meta.prettyLines+' 行':''}</span></button>`;
+ }).join('') || '<div class="empty">没有匹配文件</div>';
+ flist.querySelectorAll('.fitem').forEach(b=>b.onclick=()=>{file=b.dataset.file;renderFiles();loadFile()});
+ if(!file || !list.includes(file)){ file=list[0]||null; if(file) loadFile(); }
+}
+async function loadFile(){
+ if(!file)return;
+ const it=M.days.find(x=>x.day===day), meta=M.files[file];
+ left.textContent='加载中…'; right.textContent='加载中…';
+ const [a,b]=await Promise.all([fetch('./pretty/assets/'+file).then(r=>r.text()),fetch('./readable/assets/'+file).then(r=>r.text())]);
+ left.textContent=a; right.textContent=b;
+ leftLines.textContent=`${a.split('\n').length} 行 · ${meta?Math.round(meta.bytes/1024)+' KB':''}`;
+ rightLines.textContent=`${b.split('\n').length} 行`;
+ leftMeta.textContent=`Prettier only · 原始 SHA-256 ${meta?meta.sha256.slice(0,16):''}…`;
+ rightMeta.textContent=`Webcrack 反混淆 · 原文件 ${file}`;
+ leftRaw.href='./originals/assets/'+file; leftRaw.setAttribute('download',file);
+ rightDl.href='./readable/assets/'+file; rightDl.setAttribute('download',file);
+}
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>{
+ const pane=document.getElementById(b.dataset.copy); navigator.clipboard?.writeText(pane.textContent); b.textContent='已复制'; setTimeout(()=>b.textContent='复制',1200);
+});
+const h=(location.hash.match(/day(1[1-9]|2[0-6])/i)||[])[1];
+if(h) day=+h;
+loadManifest().catch(e=>{left.textContent='加载失败：'+e;right.textContent='请通过服务器打开本页';});
+</script>
+</body>
+</html>

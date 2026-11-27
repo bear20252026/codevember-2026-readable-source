@@ -1,0 +1,624 @@
+{
+ "project": "Codevember 2026 · original build readable",
+ "author": "Karim Beyrouti",
+ "days": [
+  {
+   "day": 11,
+   "slug": "orrery",
+   "title": "Orrery",
+   "page": "https://karimbeyrouti.github.io/codevember/26/11/",
+   "entry": "orrery-jIcW9b8l.js",
+   "modules": [
+    "orrery-jIcW9b8l.js",
+    "bodies-B2v3WFcI.js",
+    "codevember-DZnWM2p0.js",
+    "orbit-camera-BVCv3fTx.js",
+    "planets-CRzqTkK0.js",
+    "surface-maker-Ckf5nmvY.js"
+   ]
+  },
+  {
+   "day": 12,
+   "slug": "voxel",
+   "title": "Voxel valley",
+   "page": "https://karimbeyrouti.github.io/codevember/26/12/",
+   "entry": "voxel-BkR6gdql.js",
+   "modules": [
+    "voxel-BkR6gdql.js",
+    "OrbitControls-DcJEWO65.js",
+    "cloud-noise-7u1VXvl-.js",
+    "codevember-DZnWM2p0.js",
+    "data-url-C7upSYRT.js",
+    "device-BjAlnH9D.js",
+    "three.module-DuJ7aB0h.js",
+    "voxel-scene-Czw5idom.js"
+   ]
+  },
+  {
+   "day": 13,
+   "slug": "glass",
+   "title": "Glass worlds",
+   "page": "https://karimbeyrouti.github.io/codevember/26/13/",
+   "entry": "glass-CpAcbh5U.js",
+   "modules": [
+    "glass-CpAcbh5U.js",
+    "codevember-DZnWM2p0.js",
+    "device-BjAlnH9D.js",
+    "surface-maker-Ckf5nmvY.js"
+   ]
+  },
+  {
+   "day": 14,
+   "slug": "flight",
+   "title": "Cloud flight",
+   "page": "https://karimbeyrouti.github.io/codevember/26/14/",
+   "entry": "flight-DKvlOcIt.js",
+   "modules": [
+    "flight-DKvlOcIt.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-sea-BCK2p5ns.js",
+    "codevember-DZnWM2p0.js",
+    "device-BjAlnH9D.js"
+   ]
+  },
+  {
+   "day": 15,
+   "slug": "kitten",
+   "title": "Kitten in the grass",
+   "page": "https://karimbeyrouti.github.io/codevember/26/15/",
+   "entry": "kitten-CDE4a3S-.js",
+   "modules": [
+    "kitten-CDE4a3S-.js",
+    "codevember-DZnWM2p0.js",
+    "device-BjAlnH9D.js",
+    "lens-BuN8v8Zo.js"
+   ]
+  },
+  {
+   "day": 16,
+   "slug": "homesteads",
+   "title": "Homesteads",
+   "page": "https://karimbeyrouti.github.io/codevember/26/16/",
+   "entry": "homesteads-Cfc_LU65.js",
+   "modules": [
+    "homesteads-Cfc_LU65.js",
+    "MeshBVH-CMp-pX4V.js",
+    "OrbitControls-DcJEWO65.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-noise.worker-DAQDeen8.js",
+    "codevember-DZnWM2p0.js",
+    "data-url-C7upSYRT.js",
+    "device-BjAlnH9D.js",
+    "homestead-diorama.worker-Cby-3bkH.js",
+    "path-trace-uVngd3iX.js",
+    "three.module-DuJ7aB0h.js",
+    "trace-bXEyNT3K.js",
+    "trace-pill-DLFFPGr3.js"
+   ]
+  },
+  {
+   "day": 17,
+   "slug": "homing",
+   "title": "Homing",
+   "page": "https://karimbeyrouti.github.io/codevember/26/17/",
+   "entry": "homing-kWX1lWpQ.js",
+   "modules": [
+    "homing-kWX1lWpQ.js",
+    "bodies-B2v3WFcI.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-sea-BCK2p5ns.js",
+    "codevember-DZnWM2p0.js",
+    "device-BjAlnH9D.js",
+    "planets-CRzqTkK0.js",
+    "surface-maker-Ckf5nmvY.js"
+   ]
+  },
+  {
+   "day": 18,
+   "slug": "bonsai",
+   "title": "Bonsai in the clouds",
+   "page": "https://karimbeyrouti.github.io/codevember/26/18/",
+   "entry": "index-DggZJaXK.js",
+   "modules": [
+    "index-DggZJaXK.js",
+    "BufferGeometryUtils-CCLN_Tpk.js",
+    "MeshBVH-CMp-pX4V.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-volume-DnOXOMsP.js",
+    "codevember-DZnWM2p0.js",
+    "device-BjAlnH9D.js",
+    "lens-BuN8v8Zo.js",
+    "list-C0AetvxT.js",
+    "rng-CXptGRYr.js",
+    "three.module-DuJ7aB0h.js",
+    "trace-pill-DLFFPGr3.js",
+    "values-BVj0PxuC.js"
+   ]
+  },
+  {
+   "day": 19,
+   "slug": "patch-of-earth",
+   "title": "A Patch of Earth",
+   "page": "https://karimbeyrouti.github.io/codevember/26/19/",
+   "entry": "index-AKKK5Nok.js",
+   "modules": [
+    "index-AKKK5Nok.js",
+    "BufferGeometryUtils-CCLN_Tpk.js",
+    "bar-BISbbY9N.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-volume-DnOXOMsP.js",
+    "codevember-DZnWM2p0.js",
+    "data-url-C7upSYRT.js",
+    "device-BjAlnH9D.js",
+    "list-C0AetvxT.js",
+    "rng-CXptGRYr.js",
+    "three.module-DuJ7aB0h.js",
+    "tour-world-DBxwXE8r.js",
+    "values-BVj0PxuC.js"
+   ]
+  },
+  {
+   "day": 20,
+   "slug": "woodblock",
+   "title": "Thirty-six Views of a Patch of Earth",
+   "page": "https://karimbeyrouti.github.io/codevember/26/20/",
+   "entry": "woodblock-BYJmqUnw.js",
+   "modules": [
+    "woodblock-BYJmqUnw.js",
+    "BufferGeometryUtils-CCLN_Tpk.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-volume-DnOXOMsP.js",
+    "codevember-DZnWM2p0.js",
+    "data-url-C7upSYRT.js",
+    "panel-CekO1Wok.js",
+    "rng-CXptGRYr.js",
+    "scene-BFmPzd3Y.js",
+    "settle-CtqUkAcO.js",
+    "three.module-DuJ7aB0h.js",
+    "tour-world-DBxwXE8r.js",
+    "values-BVj0PxuC.js",
+    "woodblock-DR7Rb7Hz.js"
+   ]
+  },
+  {
+   "day": 21,
+   "slug": "moebius-strip",
+   "title": "Mœbius strip",
+   "page": "https://karimbeyrouti.github.io/codevember/26/21/",
+   "entry": "theatre-3rq4-fYN.js",
+   "modules": [
+    "theatre-3rq4-fYN.js",
+    "BufferGeometryUtils-CCLN_Tpk.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-volume-DnOXOMsP.js",
+    "codevember-DZnWM2p0.js",
+    "data-url-C7upSYRT.js",
+    "device-BjAlnH9D.js",
+    "incal-hunjqHQb.js",
+    "panel-CekO1Wok.js",
+    "pick-CFzEyvS4.js",
+    "rng-CXptGRYr.js",
+    "scene-BFmPzd3Y.js",
+    "settle-CtqUkAcO.js",
+    "sites-D4o6zQ1Z.js",
+    "three.module-DuJ7aB0h.js",
+    "tour-world-DBxwXE8r.js",
+    "values-BVj0PxuC.js"
+   ]
+  },
+  {
+   "day": 22,
+   "slug": "impressions",
+   "title": "Impressions",
+   "page": "https://karimbeyrouti.github.io/codevember/26/22/",
+   "entry": "pull-4y9-TpUW.js",
+   "modules": [
+    "pull-4y9-TpUW.js",
+    "BufferGeometryUtils-CCLN_Tpk.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-volume-DnOXOMsP.js",
+    "codevember-DZnWM2p0.js",
+    "data-url-C7upSYRT.js",
+    "incal-hunjqHQb.js",
+    "panel-CekO1Wok.js",
+    "rng-CXptGRYr.js",
+    "scene-BFmPzd3Y.js",
+    "settle-CtqUkAcO.js",
+    "sites-D4o6zQ1Z.js",
+    "three.module-DuJ7aB0h.js",
+    "tour-world-DBxwXE8r.js",
+    "values-BVj0PxuC.js",
+    "woodblock-DR7Rb7Hz.js"
+   ]
+  },
+  {
+   "day": 23,
+   "slug": "fractal-voids",
+   "title": "Fractal Voids",
+   "page": "https://karimbeyrouti.github.io/codevember/26/23/",
+   "entry": "index-kK3pWuF_.js",
+   "modules": [
+    "index-kK3pWuF_.js",
+    "codevember-DZnWM2p0.js",
+    "device-BjAlnH9D.js",
+    "lens-BuN8v8Zo.js",
+    "three.module-DuJ7aB0h.js"
+   ]
+  },
+  {
+   "day": 24,
+   "slug": "splinters-of-light",
+   "title": "Splinters of Light",
+   "page": "https://karimbeyrouti.github.io/codevember/26/24/",
+   "entry": "splinters-of-light-HDLlYzIq.js",
+   "modules": [
+    "splinters-of-light-HDLlYzIq.js",
+    "BufferGeometryUtils-CCLN_Tpk.js",
+    "codevember-DZnWM2p0.js",
+    "device-BjAlnH9D.js",
+    "lens-BuN8v8Zo.js",
+    "post-BYBL58dV.js",
+    "resolution-DeMJQy0C.js",
+    "rng-CXptGRYr.js",
+    "three.module-DuJ7aB0h.js",
+    "webgpu-CSyF2qM9.js"
+   ]
+  },
+  {
+   "day": 25,
+   "slug": "patch-of-moebius",
+   "title": "A Patch of Mœbius",
+   "page": "https://karimbeyrouti.github.io/codevember/26/25/",
+   "entry": "index-BEp70CHX.js",
+   "modules": [
+    "index-BEp70CHX.js",
+    "BufferGeometryUtils-CCLN_Tpk.js",
+    "bar-BISbbY9N.js",
+    "cloud-noise-7u1VXvl-.js",
+    "cloud-volume-DnOXOMsP.js",
+    "codevember-DZnWM2p0.js",
+    "data-url-C7upSYRT.js",
+    "list-C0AetvxT.js",
+    "pick-CFzEyvS4.js",
+    "resolution-DeMJQy0C.js",
+    "rng-CXptGRYr.js",
+    "settle-CtqUkAcO.js",
+    "sites-D4o6zQ1Z.js",
+    "three.module-DuJ7aB0h.js",
+    "tour-world-DBxwXE8r.js",
+    "values-BVj0PxuC.js"
+   ]
+  },
+  {
+   "day": 26,
+   "slug": "babel-beacon",
+   "title": "The Babel Beacon",
+   "page": "https://karimbeyrouti.github.io/codevember/26/26/",
+   "entry": "index-WW-9L0ZL.js",
+   "modules": [
+    "index-WW-9L0ZL.js",
+    "codevember-DZnWM2p0.js",
+    "device-BjAlnH9D.js",
+    "lens-BuN8v8Zo.js",
+    "resolution-DeMJQy0C.js",
+    "rng-CXptGRYr.js",
+    "webgpu-CSyF2qM9.js"
+   ]
+  }
+ ],
+ "files": {
+  "BufferGeometryUtils-CCLN_Tpk.js": {
+   "bytes": 6870,
+   "sha256": "bf42e5a11936233c07cdb12c908e65ed94ec1c6356d73a70e39e42eee24570e7",
+   "prettyLines": 271,
+   "readableLines": 253
+  },
+  "MeshBVH-CMp-pX4V.js": {
+   "bytes": 70175,
+   "sha256": "0db2e2968e0ba72536f522f45e41fa82da57511869d3fb238e3798466d5cf6fa",
+   "prettyLines": 3025,
+   "readableLines": 3688
+  },
+  "OrbitControls-DcJEWO65.js": {
+   "bytes": 45919,
+   "sha256": "8d763686b0a89cd9ffb39511874f123461eacc9afc8f8b70283cd39f57ecfacb",
+   "prettyLines": 1693,
+   "readableLines": 1653
+  },
+  "bar-BISbbY9N.js": {
+   "bytes": 29399,
+   "sha256": "efea11427b4c5641774fe56b352596ad36265ae79dacd8494706277d489f372f",
+   "prettyLines": 1379,
+   "readableLines": 922
+  },
+  "bodies-B2v3WFcI.js": {
+   "bytes": 10005,
+   "sha256": "7db0299cc05bad0eb00d328c1ec737a68855498e0f2868c9dbae5c39cf6316f6",
+   "prettyLines": 421,
+   "readableLines": 402
+  },
+  "cloud-noise-7u1VXvl-.js": {
+   "bytes": 685,
+   "sha256": "ee4189cf673303d43a4f156bf8fe150f03922650d12bdfdb34e2caf98d50339a",
+   "prettyLines": 49,
+   "readableLines": 35
+  },
+  "cloud-noise.worker-DAQDeen8.js": {
+   "bytes": 5593,
+   "sha256": "af3882680e8bf6c8fb1dd1c729deb14e5ee6615e19f4311a0e0f65d38f3106f3",
+   "prettyLines": 164,
+   "readableLines": 150
+  },
+  "cloud-sea-BCK2p5ns.js": {
+   "bytes": 8791,
+   "sha256": "4e4bd92668b73c414ce505dbf8af8e4c109a9c18fd41585ff668c33151f2bf8b",
+   "prettyLines": 336,
+   "readableLines": 274
+  },
+  "cloud-volume-DnOXOMsP.js": {
+   "bytes": 20781,
+   "sha256": "d4dd99b29bc8b434e72321036325eed6aa6584e6bd6dc012d15aacc8fe01f8ee",
+   "prettyLines": 807,
+   "readableLines": 650
+  },
+  "codevember-DZnWM2p0.js": {
+   "bytes": 1734653,
+   "sha256": "d80cb7c5fef7537892c7ef01103b5ab10a7599dc857821179754ecfcf24696f6",
+   "prettyLines": 74193,
+   "readableLines": 77490
+  },
+  "data-url-C7upSYRT.js": {
+   "bytes": 55,
+   "sha256": "3352aee7e05344d91dcd0c6e450ab632c66e29f2965de0ebbae6ddb8add59439",
+   "prettyLines": 9,
+   "readableLines": 9
+  },
+  "device-BjAlnH9D.js": {
+   "bytes": 363,
+   "sha256": "fe287dbb7f287d6bf630de5e3383098a740c1eb7a217ff11ac032d4f91d4d39a",
+   "prettyLines": 18,
+   "readableLines": 19
+  },
+  "flight-DKvlOcIt.js": {
+   "bytes": 18340,
+   "sha256": "19915375c7d59fa5f962d2abf610d2cc3bff8f30857f9c0dd7c13d01c5ac1b23",
+   "prettyLines": 742,
+   "readableLines": 728
+  },
+  "glass-CpAcbh5U.js": {
+   "bytes": 22738,
+   "sha256": "98d75c638387e1e14b7470c2abebdd7097ea8d511dc96448412dd12c395b06ee",
+   "prettyLines": 1032,
+   "readableLines": 938
+  },
+  "homestead-diorama.worker-Cby-3bkH.js": {
+   "bytes": 158418,
+   "sha256": "e3f7e5fe7e6ccfd371a21831225c41e92d32d9f511556321da6c8751a1cb646e",
+   "prettyLines": 4740,
+   "readableLines": 4473
+  },
+  "homesteads-Cfc_LU65.js": {
+   "bytes": 33292,
+   "sha256": "cbd58f44a9fd4aee02ee8a267aedc794e92d2b1858106c087dc55d4d2cfddb6e",
+   "prettyLines": 1469,
+   "readableLines": 1245
+  },
+  "homing-kWX1lWpQ.js": {
+   "bytes": 335562,
+   "sha256": "41b68b3c994ec87140439af55f091c21da029832ea67ac43f8adbc7fd6f559a7",
+   "prettyLines": 14109,
+   "readableLines": 12704
+  },
+  "incal-hunjqHQb.js": {
+   "bytes": 132994,
+   "sha256": "4c2900deedb66ee7db4161a25d88d817c3ba6f4248a188a7578846a0d14441bd",
+   "prettyLines": 5549,
+   "readableLines": 4263
+  },
+  "index-AKKK5Nok.js": {
+   "bytes": 326847,
+   "sha256": "a7f504bd73240f79084296004ca8d67ff2cd792e68b589ff40ab42edce0999c1",
+   "prettyLines": 13859,
+   "readableLines": 13304
+  },
+  "index-BEp70CHX.js": {
+   "bytes": 429296,
+   "sha256": "439173c35290782c7a311a11bf9c0f9ddcdbc0e39645eae90d0c1c47a15bed18",
+   "prettyLines": 18039,
+   "readableLines": 16794
+  },
+  "index-DggZJaXK.js": {
+   "bytes": 165094,
+   "sha256": "de159bc506e71905ff91b02344736227d7f918b8f9f16c5fbc3398ad4bfc71ee",
+   "prettyLines": 7109,
+   "readableLines": 6161
+  },
+  "index-WW-9L0ZL.js": {
+   "bytes": 231360,
+   "sha256": "229897c7ff2614e6f8f0d9b65c8829ae764db0f59267be3d9aa5e72a5803488b",
+   "prettyLines": 8504,
+   "readableLines": 8441
+  },
+  "index-kK3pWuF_.js": {
+   "bytes": 43920,
+   "sha256": "906ba9d0d1cf18b2785fdc75587e1edcab5a595cf09d7d5c2397ac422deda379",
+   "prettyLines": 1810,
+   "readableLines": 1638
+  },
+  "kitten-CDE4a3S-.js": {
+   "bytes": 86697,
+   "sha256": "b30913a96d4b06dafa082f11e276f13323ab3e2d40788016195bc21d46444d98",
+   "prettyLines": 3493,
+   "readableLines": 2917
+  },
+  "lens-BuN8v8Zo.js": {
+   "bytes": 3005,
+   "sha256": "59af0955123478cd4b64cc5540bf1204a9bc18752dfd25eb3bfd95a6ae40606e",
+   "prettyLines": 136,
+   "readableLines": 99
+  },
+  "list-C0AetvxT.js": {
+   "bytes": 2048,
+   "sha256": "8beab4b0b600d50da8f3f44b1d6ea9689e26f19ce8eaff0dd54b56d324257144",
+   "prettyLines": 102,
+   "readableLines": 105
+  },
+  "orbit-camera-BVCv3fTx.js": {
+   "bytes": 6435,
+   "sha256": "dffacc8c4a32297ba3b0405251759de5fa2caa633b21afcf13a6696d596bae43",
+   "prettyLines": 254,
+   "readableLines": 246
+  },
+  "orrery-jIcW9b8l.js": {
+   "bytes": 13121,
+   "sha256": "60c6c166c10f050e929157fd9da45398d4974d75a6b530d2336ee5aaff62a4de",
+   "prettyLines": 565,
+   "readableLines": 502
+  },
+  "panel-CekO1Wok.js": {
+   "bytes": 245707,
+   "sha256": "dcbb9e7a106969c08feca55cf4719caa36efff194ad0373b9222ae0866b2bf40",
+   "prettyLines": 9471,
+   "readableLines": 9606
+  },
+  "path-trace-uVngd3iX.js": {
+   "bytes": 562331,
+   "sha256": "2e99809ef02be84fddfd70d706fca75faa20bfa5c6727663a5bee83577d4e39d",
+   "prettyLines": 19346,
+   "readableLines": 20621
+  },
+  "pick-CFzEyvS4.js": {
+   "bytes": 3702,
+   "sha256": "e49e1575a31a6b8297c509b33ce602b7e62662bfff5b7ce9ac0c2c3dd5c58233",
+   "prettyLines": 183,
+   "readableLines": 155
+  },
+  "planets-CRzqTkK0.js": {
+   "bytes": 5604,
+   "sha256": "94706940cd21baaf018ca1652806eadb3bef852e2124791c7b2597100a886bcd",
+   "prettyLines": 277,
+   "readableLines": 264
+  },
+  "post-BYBL58dV.js": {
+   "bytes": 47819,
+   "sha256": "1f922845b7f5ceaa60e76a68b9bece9a37f34f6a180a607327504affd3e2adfd",
+   "prettyLines": 1923,
+   "readableLines": 1649
+  },
+  "pull-4y9-TpUW.js": {
+   "bytes": 162696,
+   "sha256": "0b8171adf0a15187fb84b00642f1fdbc535011c82c5fb2d286f2a612282d3bea",
+   "prettyLines": 6771,
+   "readableLines": 5842
+  },
+  "resolution-DeMJQy0C.js": {
+   "bytes": 2660,
+   "sha256": "62eec13c6f3683e47528722585bb9649722cd6f811254639deb02d1394cdba63",
+   "prettyLines": 99,
+   "readableLines": 121
+  },
+  "rng-CXptGRYr.js": {
+   "bytes": 1322,
+   "sha256": "bff32c4522632b2b52697a2c90fa35c95bdf8a44107b98401fe2a28a6cc4db24",
+   "prettyLines": 68,
+   "readableLines": 58
+  },
+  "scene-BFmPzd3Y.js": {
+   "bytes": 45353,
+   "sha256": "52ba73a2b9d09b4b4ffb94a7e700946d459a7439cd8f7ddc8734a4ea56416833",
+   "prettyLines": 1941,
+   "readableLines": 1622
+  },
+  "settle-CtqUkAcO.js": {
+   "bytes": 4885,
+   "sha256": "c0f005a2ef4540fe15e597a075e2aa0967c9b45db893ca82001d1b2933a5f8d7",
+   "prettyLines": 188,
+   "readableLines": 225
+  },
+  "sites-D4o6zQ1Z.js": {
+   "bytes": 66003,
+   "sha256": "d14bb480e7aceb20b935210ba84fa30bba8068d1b7316e5b90b214a286d7ebf4",
+   "prettyLines": 2814,
+   "readableLines": 1861
+  },
+  "splinters-of-light-HDLlYzIq.js": {
+   "bytes": 12381,
+   "sha256": "a356719a2950bb7c3fcf767f8067626471cec1b10b8553c198da01b4cc090d48",
+   "prettyLines": 527,
+   "readableLines": 490
+  },
+  "surface-maker-Ckf5nmvY.js": {
+   "bytes": 957,
+   "sha256": "4f0978fda6dc225b100af024c2cbbe13c3a3c10433749af725c4b9d35bacc49b",
+   "prettyLines": 61,
+   "readableLines": 60
+  },
+  "theatre-3rq4-fYN.js": {
+   "bytes": 106218,
+   "sha256": "133715df95496c9c805c23b0a58c147d28f20e4c6fa82bc14b8b8950dc346c22",
+   "prettyLines": 4372,
+   "readableLines": 4161
+  },
+  "three.module-DuJ7aB0h.js": {
+   "bytes": 249,
+   "sha256": "c6f51b052048bc8f7b7aa44b43fabc63e81b66f7784f220bc09edab37d13debb",
+   "prettyLines": 17,
+   "readableLines": 17
+  },
+  "tour-world-DBxwXE8r.js": {
+   "bytes": 643645,
+   "sha256": "f1509c35355cfabff5c514e7a74cb3e988f5e7309c595002b358a94f2213a8d7",
+   "prettyLines": 24330,
+   "readableLines": 22441
+  },
+  "trace-bXEyNT3K.js": {
+   "bytes": 8224,
+   "sha256": "f19f82ccf5cee2cbdbcae51d84906b80487f9277cfe3ee6c5105b66ac63d12f2",
+   "prettyLines": 330,
+   "readableLines": 302
+  },
+  "trace-pill-DLFFPGr3.js": {
+   "bytes": 3738,
+   "sha256": "68cba5b042fea4b4da4a49c16bf2517731b6b3bcd9716746675341a9f60031da",
+   "prettyLines": 158,
+   "readableLines": 102
+  },
+  "values-BVj0PxuC.js": {
+   "bytes": 910,
+   "sha256": "a1a7958b4f60f544795e631e73b0453dddff609a9beb67bda2472676ed4df191",
+   "prettyLines": 39,
+   "readableLines": 47
+  },
+  "voxel-BkR6gdql.js": {
+   "bytes": 8259,
+   "sha256": "3b7300986f01a721151355aa75dd6697c58375c03b48cfd3c26144d65463b9f5",
+   "prettyLines": 404,
+   "readableLines": 331
+  },
+  "voxel-scene-Czw5idom.js": {
+   "bytes": 26450,
+   "sha256": "eaba31603f6bee2fa3886d4713dfb30c75362630249ac4ca62c4ad42e736fdef",
+   "prettyLines": 1064,
+   "readableLines": 1048
+  },
+  "webgpu-CSyF2qM9.js": {
+   "bytes": 1798,
+   "sha256": "e0f5d7657e211138c8e46aa9d51bcd2e2f0d83088dc1fa7ef458befb2b682dd8",
+   "prettyLines": 86,
+   "readableLines": 75
+  },
+  "woodblock-BYJmqUnw.js": {
+   "bytes": 10667,
+   "sha256": "d0d416a556056d53eadc59efcacb14f021df63bf8abda8de9e84cd3c85e1fa04",
+   "prettyLines": 460,
+   "readableLines": 348
+  },
+  "woodblock-DR7Rb7Hz.js": {
+   "bytes": 3223,
+   "sha256": "18e59f10e4e3fda68e83e8cb7fb6f9b5ebdd1213ae4a4420ea3affaf4bd23096",
+   "prettyLines": 148,
+   "readableLines": 115
+  }
+ },
+ "note": "Original files are byte-for-byte copies of the published production build. pretty/ is Prettier formatting only; readable/ is Webcrack deobfuscation. Neither file is a Three.js reconstruction."
+}

@@ -1,0 +1,1448 @@
+/*
+ * Codevember 2026 · original build, readable study copy
+ * Original production module: bar-BISbbY9N.js
+ * Original SHA-256: efea11427b4c5641774fe56b352596ad36265ae79dacd8494706277d489f372f
+ * No reconstruction: this file is derived from the published build.
+ * Formatting/structure only; original bytes remain in originals/bar-BISbbY9N.js.
+ */
+var ne = Object.defineProperty;
+var oe = (a, e, s) =>
+  e in a
+    ? ne(a, e, {
+        enumerable: true,
+        configurable: true,
+        writable: true,
+        value: s,
+      })
+    : (a[e] = s);
+var y = (a, e, s) => oe(a, typeof e != "symbol" ? e + "" : e, s);
+import {
+  u as H,
+  x as U,
+  i as L,
+  X as V,
+  a3 as re,
+  v as $,
+  ca as ae,
+  cb as ie,
+  e as le,
+  y as I,
+  a7 as he,
+  aH as F,
+  Q as ce,
+  ae as de,
+  n as W,
+  aR as fe,
+  am as ue,
+  aJ as me,
+  be as O,
+  W as pe,
+  J as we,
+  O as q,
+  bn as ge,
+  cc as Z,
+  r as R,
+  j as u,
+  bc as E,
+  bb as ee,
+  bd as Y,
+} from "./codevember-DZnWM2p0.js";
+import { l as be, L as J } from "./tour-world-DBxwXE8r.js";
+const ye = new Z().set(
+  0.59719,
+  0.35458,
+  0.04823,
+  0.076,
+  0.90834,
+  0.01566,
+  0.0284,
+  0.13383,
+  0.83777,
+);
+const Me = new Z().set(
+  1.60475,
+  -0.53108,
+  -0.07367,
+  -0.10208,
+  1.10813,
+  -0.00605,
+  -0.00327,
+  -0.07276,
+  1.07602,
+);
+const xe = ye.clone().invert();
+const ke = Me.clone().invert();
+function ve(a) {
+  const e = a * 0.983729 - 1;
+  const s = a * 0.432951 - 0.0245786;
+  const n = a * 0.238081 + 0.000090537;
+  return Math.max(
+    0,
+    (-s - Math.sqrt(Math.max(0, s * s - e * 4 * n))) / (e * 2),
+  );
+}
+function Ue(a, e) {
+  const s = ke.elements;
+  const n = [a.r, a.g, a.b].map((o) => Math.min(0.96, Math.max(0, o)));
+  const t = (o, r) =>
+    [0, 1, 2].map((d) => o[d] * r[0] + o[3 + d] * r[1] + o[6 + d] * r[2]);
+  const i = t(s, n).map((o) => ve(Math.min(1, Math.max(0, o))));
+  const l = t(xe.elements, i).map((o) => Math.max(0, o * 0.6));
+  e.r = l[0];
+  e.g = l[1];
+  e.b = l[2];
+  return e;
+}
+class je extends ge {
+  setupDiffuseColor(e) {
+    const s = this.transparent;
+    this.transparent = false;
+    super.setupDiffuseColor(e);
+    this.transparent = s;
+  }
+}
+class Ve {
+  constructor(e) {
+    y(this, "shown", H(1));
+    y(this, "brightness", H(1));
+    y(this, "edgeShade", H(0.75));
+    y(this, "fill", H(1));
+    y(this, "rim", H(1.6));
+    y(this, "pulse", H(0.3));
+    y(this, "hatch", H(9));
+    y(this, "phase", H(0));
+    y(this, "light");
+    y(this, "dark");
+    y(this, "fills");
+    const s = U(L(e), 0.05);
+    const n = V("ghostTone", "vec4");
+    const t = re(this.phase.mul(Math.PI * 2))
+      .mul(0.5)
+      .add(0.5);
+    const i = L(1).sub(this.pulse.mul(0.22).mul(t));
+    const l = n.w.mul(this.shown);
+    const o = (j, v) => {
+      const M = new je({
+        linewidth: 1,
+        transparent: true,
+        depthTest: false,
+        depthWrite: false,
+        worldUnits: false,
+        alphaToCoverage: false,
+        fog: false,
+      });
+      M.blending = we;
+      M.blendEquation = j;
+      M.blendSrc = q;
+      M.blendDst = q;
+      M.colorNode = v;
+      return M;
+    };
+    this.light = o(
+      ae,
+      $(n.x, n.y, n.z).mul(l.mul(i).mul(this.brightness)).div(s),
+    );
+    const r = L(1).sub(this.edgeShade).mul(0.42).add(0.004).div(U(l, 0.001));
+    this.dark = o(ie, $(r).div(s));
+    const d = V("ghostRim", "float");
+    const f = d.max(0);
+    const g = this.phase;
+    const h = le(f.sub(g).mul(7).pow(2).negate())
+      .mul(L(1).sub(g))
+      .mul(I(0, 0.12, g))
+      .mul(this.pulse)
+      .mul(1.4);
+    const w = L(0.5)
+      .add(I(0.7, 1, f).pow(2).mul(this.rim))
+      .add(h);
+    const b = he(F.x.add(F.y).div(this.hatch));
+    const m = I(0, 0.12, b)
+      .mul(I(0.52, 0.4, b))
+      .mul(0.8)
+      .add(0.2);
+    const p = new ce({
+      transparent: true,
+      depthTest: false,
+      depthWrite: false,
+      side: de,
+      fog: false,
+    });
+    p.colorNode = $(n.x, n.y, n.z).mul(this.brightness).div(s);
+    p.opacityNode = n.w
+      .mul(this.shown)
+      .mul(this.fill)
+      .mul(W(d.lessThan(-1.5), m, W(d.lessThan(0), L(1), w)))
+      .min(1);
+    this.fills = p;
+  }
+  setWidth(e, s, n, t = 9) {
+    this.hatch.value = t * n;
+    this.light.linewidth = e * n;
+    this.dark.linewidth = e * s * n;
+  }
+  beat(e, s) {
+    this.phase.value = Se(this.phase.value + e * s);
+  }
+  dispose() {
+    this.light.dispose();
+    this.dark.dispose();
+    this.fills.dispose();
+  }
+}
+const Se = (a) => a - Math.floor(a);
+class te {
+  constructor(e, s, n = 8) {
+    y(this, "group", new fe());
+    y(this, "board", null);
+    y(this, "lift", 0.8);
+    y(this, "cap");
+    y(this, "lineGeometry");
+    y(this, "ends");
+    y(this, "endsBuffer");
+    y(this, "lineTone");
+    y(this, "lines");
+    y(this, "fillGeometry");
+    y(this, "fillMesh");
+    y(this, "fillPos");
+    y(this, "fillTone");
+    y(this, "fillRim");
+    y(this, "fillIndex");
+    y(this, "n", 0);
+    y(this, "v", 0);
+    y(this, "i", 0);
+    y(this, "full", false);
+    this.cap = s;
+    const t = new be();
+    this.ends = new Float32Array(s.segments * 6);
+    t.setPositions(this.ends);
+    this.endsBuffer = t.attributes.instanceStart.data;
+    this.lineTone = new ue(new Float32Array(s.segments * 4), 4);
+    t.setAttribute("ghostTone", this.lineTone);
+    t.instanceCount = 0;
+    this.lineGeometry = t;
+    const i = new J(t, e.dark);
+    const l = new J(t, e.light);
+    i.renderOrder = n;
+    l.renderOrder = n + 0.2;
+    for (const r of [i, l]) {
+      r.frustumCulled = false;
+      r.visible = false;
+      this.group.add(r);
+    }
+    this.lines = [i, l];
+    const o = new me();
+    this.fillPos = new O(new Float32Array(s.vertices * 3), 3);
+    this.fillTone = new O(new Float32Array(s.vertices * 4), 4);
+    this.fillRim = new O(new Float32Array(s.vertices), 1);
+    this.fillIndex = new O(new Uint32Array(s.vertices * 3), 1);
+    o.setAttribute("position", this.fillPos);
+    o.setAttribute("ghostTone", this.fillTone);
+    o.setAttribute("ghostRim", this.fillRim);
+    o.setIndex(this.fillIndex);
+    o.setDrawRange(0, 0);
+    this.fillGeometry = o;
+    this.fillMesh = new pe(o, e.fills);
+    this.fillMesh.frustumCulled = false;
+    this.fillMesh.renderOrder = n - 0.2;
+    this.fillMesh.visible = false;
+    this.group.add(this.fillMesh);
+  }
+  begin() {
+    this.n = 0;
+    this.v = 0;
+    this.i = 0;
+    this.full = false;
+  }
+  end() {
+    const e = this.n;
+    this.lineGeometry.instanceCount = e;
+    if (e) {
+      this.endsBuffer.clearUpdateRanges();
+      this.endsBuffer.addUpdateRange(0, e * 6);
+      this.endsBuffer.needsUpdate = true;
+      this.lineTone.clearUpdateRanges();
+      this.lineTone.addUpdateRange(0, e * 4);
+      this.lineTone.needsUpdate = true;
+    }
+    for (const t of this.lines) {
+      t.visible = e > 0;
+    }
+    const s = this.v;
+    const n = this.i;
+    if (n) {
+      for (const [t, i] of [
+        [this.fillPos, 3],
+        [this.fillTone, 4],
+        [this.fillRim, 1],
+      ]) {
+        t.clearUpdateRanges();
+        t.addUpdateRange(0, s * i);
+        t.needsUpdate = true;
+      }
+      this.fillIndex.clearUpdateRanges();
+      this.fillIndex.addUpdateRange(0, n);
+      this.fillIndex.needsUpdate = true;
+    }
+    this.fillGeometry.setDrawRange(0, n);
+    this.fillMesh.visible = n > 0;
+  }
+  get overflowed() {
+    return this.full;
+  }
+  get counts() {
+    return {
+      segments: this.n,
+      vertices: this.v,
+      indices: this.i,
+    };
+  }
+  segment(e, s, n, t, i, l, o) {
+    if (this.n >= this.cap.segments) {
+      this.full = true;
+      return;
+    }
+    const r = this.n++;
+    this.ends.set([e, s, n, t, i, l], r * 6);
+    this.lineTone.array.set([o.r, o.g, o.b, o.a], r * 4);
+  }
+  y(e, s, n = this.lift) {
+    const t = this.board;
+    if (!t || e < 0 || s < 0 || e > t.size || s > t.size) {
+      return null;
+    } else {
+      return t.height(e, s) + n;
+    }
+  }
+  path(e, s, n = {}) {
+    const t = n.step ?? 8;
+    const i = n.lift ?? this.lift;
+    const l = e.length;
+    if (l < 2) {
+      return;
+    }
+    const o = n.closed ? l : l - 1;
+    const r = n.dash;
+    let d = 0;
+    for (let f = 0; f < o; f++) {
+      const [g, h] = e[f];
+      const [w, b] = e[(f + 1) % l];
+      const m = Math.hypot(w - g, b - h);
+      if (m < 0.000001) {
+        continue;
+      }
+      const p = [0];
+      if (r) {
+        const x = r[0] + r[1];
+        for (let k = -(d % x); k < m; k += x) {
+          if (k > 0) {
+            p.push(k);
+          }
+          const S = k + r[0];
+          if (S > 0 && S < m) {
+            p.push(S);
+          }
+        }
+      }
+      for (let x = t; x < m; x += t) {
+        p.push(x);
+      }
+      p.push(m);
+      p.sort((x, k) => x - k);
+      let j = g;
+      let v = h;
+      let M = this.y(j, v, i);
+      for (let x = 1; x < p.length; x++) {
+        const k = p[x];
+        if (k - p[x - 1] < 0.0001) {
+          continue;
+        }
+        const S = g + ((w - g) * k) / m;
+        const N = h + ((b - h) * k) / m;
+        const _ = this.y(S, N, i);
+        const z = d + (p[x - 1] + k) / 2;
+        if ((!r || z % (r[0] + r[1]) < r[0]) && M !== null && _ !== null) {
+          this.segment(j, M, v, S, _, N, s);
+        }
+        j = S;
+        v = N;
+        M = _;
+      }
+      d += m;
+    }
+  }
+  path3(e, s, n, t = 1) {
+    for (let i = 1; i < e.length; i++) {
+      const [l, o] = e[i - 1];
+      const [r, d] = e[i];
+      this.segment(l, s[i - 1] + t, o, r, s[i] + t, d, n);
+    }
+  }
+  circle(e, s, n, t, i = {}) {
+    const l =
+      i.segments ??
+      Math.max(16, Math.min(160, Math.round((Math.PI * 2 * n) / 10)));
+    const o = [];
+    for (let r = 0; r < l; r++) {
+      const d = (r / l) * Math.PI * 2;
+      o.push([e + Math.cos(d) * n, s + Math.sin(d) * n]);
+    }
+    this.path(o, t, {
+      ...i,
+      closed: true,
+      step: i.step ?? 1000000000,
+    });
+  }
+  static corners(e, s, n, t, i) {
+    const l = Math.cos(i);
+    const o = Math.sin(i);
+    const r = (d, f) => [e + f * l - d * o, s + f * o + d * l];
+    return [
+      r(-n / 2, -t / 2),
+      r(-n / 2, t / 2),
+      r(n / 2, t / 2),
+      r(n / 2, -t / 2),
+    ];
+  }
+  house(e, s, n, t, i, l, o = 3, r = 2.4, d) {
+    const f = te.corners(e, s, n, t, i);
+    let g = d ?? Infinity;
+    if (d === undefined) {
+      for (const [M, x] of f) {
+        const k = this.y(M, x, 0);
+        if (k === null) {
+          return;
+        }
+        g = Math.min(g, k);
+      }
+    }
+    const h = g + o;
+    for (let M = 0; M < 4; M++) {
+      const [x, k] = f[M];
+      const [S, N] = f[(M + 1) % 4];
+      this.segment(x, g, k, S, g, N, l);
+      this.segment(x, h, k, S, h, N, l);
+      this.segment(x, g, k, x, h, k, l);
+    }
+    const w = Math.cos(i);
+    const b = Math.sin(i);
+    const m = n / 2 - Math.min(n, t) * 0.12;
+    const p = [e + b * m, s - w * m];
+    const j = [e - b * m, s + w * m];
+    const v = h + r;
+    this.segment(p[0], v, p[1], j[0], v, j[1], l);
+    for (const M of [0, 1]) {
+      this.segment(f[M][0], h, f[M][1], p[0], v, p[1], l);
+    }
+    for (const M of [2, 3]) {
+      this.segment(f[M][0], h, f[M][1], j[0], v, j[1], l);
+    }
+  }
+  cross(e, s, n, t) {
+    const i = n * Math.SQRT1_2;
+    this.path(
+      [
+        [e - i, s - i],
+        [e + i, s + i],
+      ],
+      t,
+      {
+        step: n / 2,
+      },
+    );
+    this.path(
+      [
+        [e - i, s + i],
+        [e + i, s - i],
+      ],
+      t,
+      {
+        step: n / 2,
+      },
+    );
+  }
+  vertex(e, s, n, t, i) {
+    const l = this.board;
+    if (!l) {
+      return -1;
+    }
+    if (this.v >= this.cap.vertices) {
+      this.full = true;
+      return -1;
+    }
+    const o = Math.min(l.size, Math.max(0, e));
+    const r = Math.min(l.size, Math.max(0, s));
+    const d = this.v++;
+    this.fillPos.array.set([o, l.height(o, r) + i, r], d * 3);
+    this.fillTone.array.set([n.r, n.g, n.b, n.a], d * 4);
+    this.fillRim.array[d] = t;
+    return d;
+  }
+  triangle(e, s, n) {
+    if (!(e < 0) && !(s < 0) && !(n < 0)) {
+      if (this.i + 3 > this.fillIndex.array.length) {
+        this.full = true;
+        return;
+      }
+      this.fillIndex.array.set([e, s, n], this.i);
+      this.i += 3;
+    }
+  }
+  disc(e, s, n, t, i = {}) {
+    const l = i.rings ?? 4;
+    const o =
+      i.segments ??
+      Math.max(12, Math.min(96, Math.round((Math.PI * 2 * n) / 12)));
+    const r = (h) => (i.rim ? h : -1);
+    const d = this.lift * 0.5;
+    const f = this.vertex(e, s, t, r(0), d);
+    let g = [];
+    for (let h = 1; h <= l; h++) {
+      const w = h / l;
+      const b = [];
+      for (let m = 0; m < o; m++) {
+        const p = (m / o) * Math.PI * 2;
+        b.push(
+          this.vertex(
+            e + Math.cos(p) * n * w,
+            s + Math.sin(p) * n * w,
+            t,
+            r(w),
+            d,
+          ),
+        );
+      }
+      for (let m = 0; m < o; m++) {
+        const p = (m + 1) % o;
+        if (h === 1) {
+          this.triangle(f, b[m], b[p]);
+        } else {
+          this.triangle(g[m], b[m], b[p]);
+          this.triangle(g[m], b[p], g[p]);
+        }
+      }
+      g = b;
+    }
+  }
+  polygon(e, s) {
+    if (e.length < 3) {
+      return;
+    }
+    let n = 0;
+    let t = 0;
+    for (const [r, d] of e) {
+      n += r;
+      t += d;
+    }
+    n /= e.length;
+    t /= e.length;
+    const i = this.lift * 0.5;
+    const l = this.vertex(n, t, s, -1, i);
+    const o = e.map(([r, d]) => this.vertex(r, d, s, -1, i));
+    for (let r = 0; r < o.length; r++) {
+      this.triangle(l, o[r], o[(r + 1) % o.length]);
+    }
+  }
+  grid(e, s, n, t, i, l, o, r = false) {
+    const d = this.lift * 0.5;
+    const f = new Int32Array((t + 1) * (i + 1)).fill(-1);
+    const g = (h, w) => {
+      const b = w * (t + 1) + h;
+      if (f[b] < 0) {
+        f[b] = this.vertex(
+          e + h * n,
+          s + w * n,
+          {
+            ...o,
+            a: l[b],
+          },
+          r ? -2 : -1,
+          d,
+        );
+      }
+      return f[b];
+    };
+    for (let h = 0; h < i; h++) {
+      for (let w = 0; w < t; w++) {
+        const b = t + 1;
+        if (
+          l[h * b + w] +
+            l[h * b + w + 1] +
+            l[(h + 1) * b + w] +
+            l[(h + 1) * b + w + 1] <=
+          0
+        ) {
+          continue;
+        }
+        const p = g(w, h);
+        const j = g(w + 1, h);
+        const v = g(w, h + 1);
+        const M = g(w + 1, h + 1);
+        this.triangle(p, v, j);
+        this.triangle(j, v, M);
+      }
+    }
+  }
+  set visible(e) {
+    this.group.visible = e;
+  }
+  dispose() {
+    this.lineGeometry.dispose();
+    this.fillGeometry.dispose();
+  }
+}
+const C = 8;
+const B = 10;
+let A = null;
+const Te = "M5.5 5.5l9 9M14.5 5.5l-9 9";
+function se({
+  anchor: a,
+  onClose: e,
+  label: s,
+  title: n,
+  aside: t,
+  closeTip: i,
+  className: l,
+  role: o = "dialog",
+  stays: r,
+  children: d,
+}) {
+  const f = R.useRef(null);
+  const g = R.useRef(e);
+  g.current = e;
+  R.useEffect(() => {
+    const h = {
+      close: () => g.current(),
+    };
+    const w = A;
+    A = h;
+    if (w != null) {
+      w.close();
+    }
+    return () => {
+      if (A === h) {
+        A = null;
+      }
+    };
+  }, []);
+  R.useEffect(() => {
+    const h = (b) => {
+      if (b.key === "Escape") {
+        g.current();
+      }
+    };
+    const w = (b) => {
+      var p;
+      const m = b.target;
+      if (
+        !r &&
+        !!(m instanceof Node) &&
+        ((p = a.current) == null || !p.contains(m))
+      ) {
+        g.current();
+      }
+    };
+    window.addEventListener("keydown", h);
+    window.addEventListener("pointerdown", w, true);
+    return () => {
+      window.removeEventListener("keydown", h);
+      window.removeEventListener("pointerdown", w, true);
+    };
+  }, [a, r]);
+  R.useLayoutEffect(() => {
+    const h = f.current;
+    const w = a.current;
+    if (!h || !w) {
+      return;
+    }
+    let b = false;
+    try {
+      if (!h.matches(":popover-open")) {
+        h.showPopover();
+      }
+      b = true;
+    } catch {}
+    const m = () => {
+      var N;
+      const v = w.getBoundingClientRect();
+      const M =
+        (N = w.closest(".deck")) == null
+          ? undefined
+          : N.getBoundingClientRect();
+      const x = M ? M.top : v.top;
+      h.style.setProperty("--room", `${Math.max(120, x - B - C)}px`);
+      if (b) {
+        const _ = h.offsetWidth;
+        const z = Math.max(
+          C,
+          Math.min(innerWidth - C - _, v.left + v.width / 2 - _ / 2),
+        );
+        h.style.setProperty("--x", `${Math.round(z)}px`);
+        h.style.setProperty("--y", `${Math.round(innerHeight - x + B)}px`);
+        return;
+      }
+      h.style.setProperty("--lift", `${Math.max(0, v.top - x) + B}px`);
+      h.style.setProperty("--shift", "0px");
+      const k = h.getBoundingClientRect();
+      const S =
+        k.left < C
+          ? C - k.left
+          : k.right > innerWidth - C
+            ? innerWidth - C - k.right
+            : 0;
+      h.style.setProperty("--shift", `${Math.round(S)}px`);
+    };
+    m();
+    const p =
+      typeof ResizeObserver === "undefined" ? null : new ResizeObserver(m);
+    if (p != null) {
+      p.observe(h);
+    }
+    if (p != null) {
+      p.observe(w);
+    }
+    const j = w.closest(".dock");
+    if (j) {
+      if (p != null) {
+        p.observe(j);
+      }
+    }
+    addEventListener("resize", m);
+    return () => {
+      if (p != null) {
+        p.disconnect();
+      }
+      removeEventListener("resize", m);
+    };
+  }, [a]);
+  return u.jsxs("div", {
+    ref: f,
+    popover: "manual",
+    className: `bd-pop pane${l ? ` ${l}` : ""}`,
+    role: o,
+    "aria-label": s,
+    children: [
+      n &&
+        u.jsxs("div", {
+          className: "bd-pop__head",
+          children: [
+            u.jsx("span", {
+              className: "bd-pop__title",
+              children: n,
+            }),
+            t != null &&
+              u.jsx("span", {
+                className: "bd-pop__aside",
+                children: t,
+              }),
+            u.jsx("button", {
+              type: "button",
+              className: "ctl ctl--icon bd-pop__close",
+              "aria-label": "Close",
+              "data-tip": i ?? "Close · Esc",
+              onClick: e,
+              children: u.jsx(E, {
+                d: Te,
+              }),
+            }),
+          ],
+        }),
+      d,
+    ],
+  });
+}
+const c = (a, e, s) => ({
+  min: a,
+  max: e,
+  step: s,
+});
+const Re = [
+  [
+    "Meadow",
+    [
+      [
+        "dryness",
+        "dryness",
+        c(0, 1, 0.01),
+        "How dry the meadow is overall: lush green (0) to straw (1)",
+      ],
+      [
+        "dryVariety",
+        "drifts",
+        c(0, 2, 0.01),
+        "How much the dryness varies in broad drifts across the board",
+      ],
+      [
+        "wetGreen",
+        "by water",
+        c(0, 1.5, 0.01),
+        "How much greener and lusher the meadow is near rivers and lakes",
+      ],
+      [
+        "heightDry",
+        "heights",
+        c(0, 1, 0.01),
+        "How much drier the meadow is on the high ground",
+      ],
+      [
+        "slopeDry",
+        "slopes",
+        c(0, 2, 0.01),
+        "How much drier the meadow is on slopes",
+      ],
+      [
+        "dryPatches",
+        "bare patches",
+        c(0, 1, 0.01),
+        "Patches of dry bare earth between the tufts",
+      ],
+      [
+        "clumpContrast",
+        "clumps",
+        c(0, 0.6, 0.01),
+        "How much the meadow’s clumps darken and lighten it",
+      ],
+      [
+        "fineContrast",
+        "tufts",
+        c(0, 0.6, 0.01),
+        "How much its tufts’ own texture shows close in",
+      ],
+      [
+        "flowers",
+        "flowers",
+        c(0, 1.5, 0.01),
+        "How many wildflowers (yellow, white, blue)",
+      ],
+      [
+        "flowerPatches",
+        "flower drifts",
+        c(0, 1, 0.01),
+        "How much of the meadow the wildflowers’ drifts cover",
+      ],
+    ],
+  ],
+  [
+    "Forest floor",
+    [
+      ["moss", "moss", c(0, 1, 0.01), "Moss on the forest floor"],
+      [
+        "canopyShade",
+        "canopy dark",
+        c(0, 1, 0.01),
+        "How much darker the floor is where the canopy is closest",
+      ],
+      [
+        "litterContrast",
+        "litter",
+        c(0, 1, 0.01),
+        "How much the leaf litter varies",
+      ],
+    ],
+  ],
+  [
+    "Rock",
+    [
+      [
+        "strataSpacing",
+        "bed spacing",
+        c(1, 30, 0.1),
+        "Metres between the rock’s beds",
+      ],
+      ["strata", "beds", c(0, 1, 0.01), "How much each bed’s tone differs"],
+      ["cracks", "cracks", c(0, 1, 0.01), "Dark cracks in the rock"],
+      ["lichen", "lichen", c(0, 1, 0.01), "Lichen on the flatter rock"],
+    ],
+  ],
+  [
+    "Banks and wear",
+    [
+      [
+        "bank",
+        "river banks",
+        c(0, 0.4, 0.001),
+        "How far up from a river its bank of gravel and sand reaches (acres)",
+      ],
+      [
+        "beach",
+        "lake shores",
+        c(0, 0.6, 0.001),
+        "How far up from a lake (or the sea) its bank of gravel and sand reaches (acres)",
+      ],
+      [
+        "wetMargin",
+        "wet margin",
+        c(0, 0.15, 0.001),
+        "How far up from the water its margin of wet dark mud reaches (acres)",
+      ],
+      [
+        "shoreWobble",
+        "shore wobble",
+        c(0, 0.06, 0.001),
+        "How much the water’s edge wanders in from where the land says (acres)",
+      ],
+      [
+        "wear",
+        "wear",
+        c(0, 1, 0.01),
+        "How much the roads’ and yards’ wear shows on the ground",
+      ],
+    ],
+  ],
+  [
+    "Ground detail",
+    [
+      [
+        "broadScale",
+        "broad (m)",
+        c(200, 4000, 10),
+        "Metres across the broadest noise (the dry and wet drifts)",
+      ],
+      [
+        "driftScale",
+        "drifts (m)",
+        c(40, 600, 1),
+        "Metres across the drifts’ noise",
+      ],
+      [
+        "clumpScale",
+        "clumps (m)",
+        c(5, 100, 0.5),
+        "Metres across the clumps’ noise",
+      ],
+      [
+        "fineScale",
+        "fine (m)",
+        c(0.5, 12, 0.05),
+        "Metres across the fine texture’s noise",
+      ],
+      [
+        "tuftScale",
+        "tufts (m)",
+        c(0.2, 4, 0.01),
+        "Metres across the tufts’ noise",
+      ],
+      [
+        "speckScale",
+        "speckle (m)",
+        c(0.5, 10, 0.05),
+        "Metres across the flowers’ and pebbles’ speckle",
+      ],
+      [
+        "relief",
+        "relief",
+        c(0, 3, 0.01),
+        "The detail normal’s strength overall (0 flat)",
+      ],
+      ["reliefMeadow", "on meadow", c(0, 2, 0.01), "The relief on the meadow"],
+      [
+        "reliefLitter",
+        "on litter",
+        c(0, 2, 0.01),
+        "The relief on the forest floor",
+      ],
+      ["reliefRock", "on rock", c(0, 3, 0.01), "The relief on rock"],
+      [
+        "reliefSand",
+        "on sand",
+        c(0, 2, 0.01),
+        "The relief on sand and the banks",
+      ],
+    ],
+  ],
+];
+const Q = {
+  lush: "The meadow at its lushest (by the water)",
+  green: "The meadow, a little drier",
+  olive: "The meadow, drier still",
+  straw: "The meadow at its driest",
+  soil: "Dry earth showing in the meadow",
+  flowerYellow: "Yellow wildflowers",
+  flowerWhite: "White wildflowers",
+  flowerBlue: "Blue wildflowers",
+  litter: "Leaf litter on the forest floor",
+  litterDark: "The forest floor’s darkest",
+  moss: "Moss on the forest floor",
+  rock: "Rock",
+  rockWarm: "Rock’s warmer beds",
+  rockDark: "Rock’s darker beds",
+  lichen: "Lichen on the rock",
+  sand: "Sand on the banks (more by the lakes)",
+  wetSand: "Wet sand at the water’s edge",
+  mud: "Wet mud along the water’s edge, the rivers’ and the lakes’",
+  gravel: "Gravel on the banks",
+  worn: "Trodden earth by the roads and yards",
+  bed: "The beds under the rivers’ and the lakes’ water",
+};
+const Ne = [
+  ["height", "height (m)", c(0.05, 2, 0.01), "A tuft’s height"],
+  [
+    "heightVariety",
+    "height varies",
+    c(0, 1, 0.01),
+    "How much tufts’ heights differ",
+  ],
+  [
+    "patchiness",
+    "patchiness",
+    c(0, 1, 0.01),
+    "How much the grass grows in taller and shorter patches",
+  ],
+  [
+    "width",
+    "blade width (m)",
+    c(0.01, 0.3, 0.005),
+    "A blade’s width at its foot",
+  ],
+  [
+    "spread",
+    "spread (m)",
+    c(0, 0.6, 0.01),
+    "How far a tuft’s blades spread at the foot",
+  ],
+  ["lean", "lean", c(0, 1.5, 0.01), "How far its blades lean out"],
+  ["wind", "wind", c(0, 1.5, 0.01), "How hard the wind blows the grass over"],
+  ["windSpeed", "sway speed", c(0, 6, 0.05), "How fast the grass sways"],
+  [
+    "windTurn",
+    "wind from",
+    c(0, 6.283, 0.01),
+    "Which way the wind blows (radians)",
+  ],
+  ["gustScale", "gust size (m)", c(5, 300, 1), "How big the gusts are"],
+  [
+    "gustSpeed",
+    "gust speed",
+    c(0, 30, 0.1),
+    "How fast the gusts cross the board (m/s)",
+  ],
+  ["tips", "tips", c(0, 1, 0.01), "Lighter, yellower blade tips"],
+  ["feet", "feet", c(0, 1, 0.01), "Darker at the blades’ feet"],
+  [
+    "jitter",
+    "colour varies",
+    c(0, 0.5, 0.01),
+    "How much tufts’ and blades’ colours differ",
+  ],
+  [
+    "flowers",
+    "flowers",
+    c(0, 1, 0.01),
+    "How many tufts flower where the ground has wildflowers",
+  ],
+  ["flowerSize", "flower size (m)", c(0.01, 0.3, 0.005), "A flower’s size"],
+  [
+    "flowerPixels",
+    "flowers from (px)",
+    c(2, 60, 1),
+    "Flowers only on tufts at least this many pixels tall, so far ones don’t sparkle",
+  ],
+  [
+    "worn",
+    "shorter worn",
+    c(0, 1, 0.01),
+    "How much shorter the grass is on worn ground",
+  ],
+  [
+    "minPixels",
+    "least width (px)",
+    c(0.3, 3, 0.05),
+    "A blade’s least width on the screen, so it never shimmers",
+  ],
+  [
+    "fadePixels",
+    "fade at (px)",
+    c(0.5, 12, 0.1),
+    "How many pixels tall a tuft fades out at",
+  ],
+];
+const He = [
+  [
+    "density",
+    "tufts a m²",
+    c(0.2, 8, 0.05),
+    "How many tufts a square metre close in",
+  ],
+  [
+    "full",
+    "full to (m)",
+    c(10, 400, 1),
+    "Out to this far from the camera every tuft’s drawn",
+  ],
+  ["thinning", "thinning", c(0, 4, 0.05), "How fast the tufts thin past that"],
+  [
+    "reach",
+    "reach (m)",
+    c(30, 800, 1),
+    "No grass further from the camera than this",
+  ],
+  ["blades", "blades", c(1, 12, 1), "Blades a tuft"],
+  [
+    "budget",
+    "budget (ms)",
+    c(0.5, 10, 0.5),
+    "Milliseconds a frame spent making tufts, at most",
+  ],
+];
+function Fe(a, e, s, n = "look") {
+  const t = e.look;
+  for (const [o, r] of Re) {
+    const d = a.section(n, `Ground: ${o.toLowerCase()}`);
+    for (const [f, g, h, w] of r) {
+      d.uniform(t.u[f], g, h, {
+        doc: w,
+      });
+    }
+  }
+  const i = a.section(n, "Ground: colours");
+  for (const o of Object.keys(Q)) {
+    i.bind(t.colours, o, {
+      doc: Q[o],
+      change: () => t.applyColours(),
+    });
+  }
+  if (!s) {
+    return;
+  }
+  const l = a.section(n, "Grass");
+  l.bind(s.settings, "enabled", {
+    label: "grass",
+    doc: "Tufts of grass near the camera",
+  });
+  for (const [o, r, d, f] of He) {
+    l.bind(s.settings, o, {
+      label: r,
+      range: d,
+      doc: f,
+      change: () => s.refresh(),
+    });
+  }
+  for (const [o, r, d, f] of Ne) {
+    l.uniform(s.u[o], r, d, {
+      doc: f,
+    });
+  }
+}
+const Ce = {
+  frame:
+    "M4 7.5V4h3.5M12.5 4H16v3.5M16 12.5V16h-3.5M7.5 16H4v-3.5M6.5 10 10 7.8l3.5 2.2-3.5 2.2z",
+  plan: "M10 2.8v6.6M7.4 6.9 10 9.5l2.6-2.6M3.5 14 10 11.5l6.5 2.5L10 16.5z",
+  measure: "M3 6.5v7M17 6.5v7M3 10h14M5.6 8 3.5 10l2.1 2M14.4 8l2.1 2-2.1 2",
+  photo:
+    "M2.5 15.5 7.6 8.6l3.3 4.4 2.2-2.7 4.4 5.2zM14.6 3.4a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 1 1 0-3.4",
+};
+const Ee =
+  "M2.5 10s2.8-4.8 7.5-4.8 7.5 4.8 7.5 4.8-2.8 4.8-7.5 4.8S2.5 10 2.5 10zM10 8a2 2 0 1 0 0 4 2 2 0 1 0 0-4";
+const _e = () => () => {};
+function We({ views: a, list: e }) {
+  R.useSyncExternalStore(
+    (a == null ? undefined : a.subscribe) ?? _e,
+    () => (a == null ? undefined : a.version) ?? 0,
+  );
+  const [s, n] = R.useState(false);
+  const t = R.useRef(null);
+  if (!a) {
+    return null;
+  }
+  const i = a.ready;
+  const l = e.filter(({ view: o }) => a.isOn(o));
+  return u.jsxs("span", {
+    className: "bd-pop-anchor bd-views",
+    ref: t,
+    children: [
+      u.jsx(ee, {
+        className: [
+          "bd-views__button",
+          s ? "is-open" : "",
+          l.length ? "is-held" : "",
+        ]
+          .filter(Boolean)
+          .join(" "),
+        icon: u.jsx(E, {
+          d: Ee,
+        }),
+        label: u.jsxs(u.Fragment, {
+          children: [
+            "View",
+            u.jsx("span", {
+              className: "pick__caret",
+              children: u.jsx(E, {
+                d: s ? Y.down : Y.up,
+              }),
+            }),
+          ],
+        }),
+        tip: s
+          ? undefined
+          : l.length
+            ? `View · ${l.map(({ name: o }) => o.toLowerCase()).join(", ")} on`
+            : "Views: frame the board, plan view, photo mode, measure",
+        "aria-label": "View",
+        disabled: !i,
+        "aria-haspopup": "menu",
+        "aria-expanded": s,
+        onClick: () => n((o) => !o),
+      }),
+      s &&
+        u.jsx(se, {
+          anchor: t,
+          onClose: () => n(false),
+          label: "View",
+          role: "menu",
+          className: "bd-views__list",
+          children: e.map(({ view: o, key: r }) => {
+            const d = a.isOn(o);
+            return u.jsxs(
+              "button",
+              {
+                type: "button",
+                role: "menuitem",
+                className: `ctl bd-pop__item${d ? " is-held" : ""}`,
+                "aria-pressed": o === "frame" ? undefined : d,
+                onClick: () => {
+                  a.run(o);
+                  if (o !== "measure") {
+                    n(false);
+                  }
+                },
+                children: [
+                  u.jsx(E, {
+                    d: Ce[o],
+                  }),
+                  u.jsx("span", {
+                    className: "bd-pop__name",
+                    children: a.tip(o),
+                  }),
+                  u.jsx("kbd", {
+                    children: r,
+                  }),
+                ],
+              },
+              o,
+            );
+          }),
+        }),
+    ],
+  });
+}
+const X = "M3.8 9.6 10 4.4l6.2 5.2M5.6 8.4v7.2h8.8V8.4M8.6 15.6v-3.8h2.8v3.8";
+const K =
+  "M7.2 3.6 4.4 16.4M12.8 3.6l2.8 12.8M10 4.4v1.8M10 9.1v1.8M10 13.8v1.8";
+const Le = "M2.6 8.6h14.8M3.6 8.6v7M16.4 8.6v7M6 15.6a4 4 0 0 1 8 0";
+const Pe =
+  "M2.6 16.2h14.8M3.8 16.2V9.4l3-2.2 3 2.2v6.8M9.8 16.2V6.2l3.2-2.4 3.2 2.4v10";
+const Ie =
+  "M2.8 15.6 7.4 4.4h5.2l4.6 11.2zM4.6 11.2h10.8M6.1 7.6h7.8M10 4.4v11.2";
+const Oe = "M10 16.4v-3.2M10 3.4l-4.8 9.8h9.6z";
+const T = (a, e, s = `${e}s`) => `${a.toLocaleString()} ${a === 1 ? e : s}`;
+function G(a) {
+  if (a.length < 2) {
+    return a[0] ?? "";
+  } else {
+    return `${a.slice(0, -1).join(", ")} and ${a[a.length - 1]}`;
+  }
+}
+const Ae = (a) =>
+  a >= 10000 ? `${Math.round(a / 1000)}k` : a.toLocaleString();
+function D({ d: a, value: e, unit: s }) {
+  return u.jsxs("span", {
+    className: "bd-tally__figure",
+    children: [
+      u.jsx(E, {
+        d: a,
+      }),
+      u.jsx(
+        "b",
+        {
+          children: e,
+        },
+        String(e),
+      ),
+      s &&
+        u.jsx("small", {
+          children: s,
+        }),
+    ],
+  });
+}
+function P({ d: a, head: e, sub: s }) {
+  return u.jsxs("li", {
+    className: "bd-tally__row",
+    children: [
+      u.jsx(E, {
+        d: a,
+      }),
+      u.jsxs("span", {
+        children: [
+          u.jsx("b", {
+            children: e,
+          }),
+          s &&
+            u.jsx("small", {
+              children: s,
+            }),
+        ],
+      }),
+    ],
+  });
+}
+function qe({ counts: a }) {
+  const [e, s] = R.useState(false);
+  const n = R.useRef(null);
+  const t = a;
+  const i = (t == null ? undefined : t.homes) ?? 0;
+  const l = (t == null ? undefined : t.buildings) ?? 0;
+  const o = i + l;
+  const r = (t == null ? undefined : t.km) ?? 0;
+  const d = (t == null ? undefined : t.bridges) ?? 0;
+  const f = t == null ? undefined : t.places;
+  const g = f ? f.town + f.village + f.hamlet : 0;
+  const h = o + r + ((t == null ? undefined : t.fields) ?? 0) > 0;
+  const w = f
+    ? [
+        f.town && T(f.town, "town"),
+        f.village && T(f.village, "village"),
+        f.hamlet && T(f.hamlet, "hamlet"),
+      ].filter((m) => m)
+    : [];
+  const b = t
+    ? [
+        t.roads && T(t.roads, "road"),
+        t.tracks && T(t.tracks, "track"),
+        d && T(d, "bridge"),
+      ].filter((m) => m)
+    : [];
+  R.useEffect(() => {
+    if (!h) {
+      s(false);
+    }
+  }, [h]);
+  if (h) {
+    return u.jsxs("span", {
+      className: "bd-pop-anchor",
+      ref: n,
+      children: [
+        u.jsxs("button", {
+          type: "button",
+          className: `ctl bd-tally${e ? " is-open" : ""}`,
+          "aria-expanded": e,
+          "aria-haspopup": "dialog",
+          "aria-label": `On the land: ${G([T(o, "home"), `${r.toFixed(1)} kilometres of road`, ...(d ? [T(d, "bridge")] : [])])}`,
+          "data-tip": e ? undefined : "On the land",
+          onClick: () => s((m) => !m),
+          children: [
+            u.jsx(D, {
+              d: X,
+              value: o.toLocaleString(),
+            }),
+            u.jsx(D, {
+              d: K,
+              value: r.toFixed(1),
+              unit: "km",
+            }),
+            d > 0 &&
+              u.jsx(D, {
+                d: Le,
+                value: d,
+              }),
+          ],
+        }),
+        e &&
+          u.jsx(se, {
+            anchor: n,
+            onClose: () => s(false),
+            label: "On the land",
+            title: "On the land",
+            className: "bd-tally__card",
+            children: u.jsxs("ul", {
+              className: "bd-tally__rows",
+              children: [
+                u.jsx(P, {
+                  d: X,
+                  head: T(o, "home"),
+                  sub: G(
+                    [
+                      i && T(i, "homestead"),
+                      l && `${l.toLocaleString()} in villages and towns`,
+                    ].filter((m) => m),
+                  ),
+                }),
+                g > 0 &&
+                  u.jsx(P, {
+                    d: Pe,
+                    head: T(g, "place"),
+                    sub: G(w),
+                  }),
+                ((t == null ? undefined : t.fields) ?? 0) > 0 &&
+                  u.jsx(P, {
+                    d: Ie,
+                    head: T(t.fields, "field"),
+                  }),
+                r > 0 &&
+                  u.jsx(P, {
+                    d: K,
+                    head: `${r.toFixed(1)} km of road`,
+                    sub: G(b),
+                  }),
+                u.jsx(P, {
+                  d: Oe,
+                  head: `${Ae((t == null ? undefined : t.trees) ?? 0)} trees`,
+                }),
+              ],
+            }),
+          }),
+      ],
+    });
+  } else {
+    return null;
+  }
+}
+const Ge = u.jsxs(E, {
+  children: [
+    u.jsx("rect", {
+      x: "4",
+      y: "4",
+      width: "12",
+      height: "12",
+      rx: "2.2",
+    }),
+    u.jsx("circle", {
+      cx: "7.4",
+      cy: "7.4",
+      r: "1.15",
+      className: "fill",
+    }),
+    u.jsx("circle", {
+      cx: "10",
+      cy: "10",
+      r: "1.15",
+      className: "fill",
+    }),
+    u.jsx("circle", {
+      cx: "12.6",
+      cy: "12.6",
+      r: "1.15",
+      className: "fill",
+    }),
+  ],
+});
+function Ye({ disabled: a, onClick: e }) {
+  return u.jsx(ee, {
+    className: "bd-dock-new",
+    icon: Ge,
+    label: "New land",
+    solid: true,
+    tip: "A new project on new land",
+    disabled: a,
+    onClick: e,
+  });
+}
+export {
+  Ve as G,
+  Ye as N,
+  se as P,
+  qe as T,
+  We as V,
+  te as a,
+  Fe as g,
+  Ue as u,
+};
