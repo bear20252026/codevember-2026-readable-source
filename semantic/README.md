@@ -1,21 +1,22 @@
-# Semantic naming sample · Day 17 Homing
+# Semantic naming layer · 16 works
 
 This folder is a **reading alias layer**, not a reconstruction and not the runtime.
 
-- Source: `readable/assets/homing-kWX1lWpQ.js` (Webcrack deobfuscation + Prettier).
-- Change: **62 top-level identifiers** renamed to domain names (`defineField`, `WorldState`, `PIGEON_PHYSICS`, `SPACE_PHYSICS`, `TIME_PRESETS`, `HomingDemo`, ...).
-- Not changed: every local variable (`l`, `t`, `s`, ...), all numbers, strings, imports, exports, asset URLs, statement order and control flow.
-- Original bytes: `originals/assets/homing-kWX1lWpQ.js` (SHA-256 `41b68b3c...`).
-- Goal: make the entry module navigable before deciding whether deeper local renaming is worth the risk.
+- Source: `readable/assets/<entry>` (Webcrack deobfuscation + Prettier).
+- Change: top-level identifiers only. 16 works, 243 aliases.
+- Not changed: local compiler names (`l`, `t`, `s`, ...), all numbers, strings, imports, exports, asset URLs, statement order and control flow.
+- Original bytes: `originals/assets/<entry>`; SHA-256 is in the manifest and in each file header.
+- Verification: every semantic file passes a Babel AST round-trip test (rename forward, then back, compare with the original AST). All 16 entry modules load in a copy of the original build with no page exceptions.
 
 ## What is still compressed
 
-Local names inside functions are still the build's short names. This sample raises
-top-level readability, not full editing comfort. A full pass needs per-function
-semantic naming with visual regression after each batch.
+Function-local names are still the build's short names. This layer makes state,
+configuration, classes and app entry points navigable; it is not a full
+per-function rename. Deeper naming should be done one function at a time with a
+visual check after each batch.
 
-## Verify
+## Files
 
-1. Serve the repository root with any static server.
-2. Open `index.html`, choose **DAY 17**, then switch the right pane to **语义命名**.
-3. Compare against **仅格式化** and **反混淆** for the same file.
+`assets/<entry>.js` mirrors the entry module name. `NAMES.md` lists every alias
+per work. The browser in `../index.html` switches any entry between
+**反混淆** and **语义命名** with the right-pane dropdown.

@@ -8,8 +8,8 @@ Karim Beyrouti 的 Codevember 2026 没有公开 `.ts` 源码，也没有附带 s
 - `originals/assets/`：从原站抓取的构建文件，逐字节保留；每个文件附 SHA-256。
 - `pretty/assets/`：原文件只做 Prettier 格式化（换行、缩进），语义不变。
 - `readable/assets/`：用 Webcrack 做反混淆与结构恢复，供阅读；不是运行时替代品。
-- `semantic/assets/`：Day 17 的语义命名样版，只改 62 个顶层标识符，局部短名不动；映射见 `semantic/NAMES.md`。
-- `index.html`：代码浏览器，左“仅格式化”、右“反混淆”；Day 17 可切到“语义命名”。
+- `semantic/assets/`：16 件作品的语义命名层，共 243 个顶层别名，局部短名不动；映射见 `semantic/NAMES.md`。
+- `index.html`：代码浏览器，左“仅格式化”、右“反混淆”；16 件入口都可切到“语义命名”。
 
 ## 可读性分级
 
@@ -18,7 +18,7 @@ Karim Beyrouti 的 Codevember 2026 没有公开 `.ts` 源码，也没有附带 s
 | `originals/` | 0 字节 | 对照原站、核对 SHA |
 | `pretty/` | 只换行/缩进 | 看文件结构、搜索代码 |
 | `readable/` | Webcrack 自动反混淆 | 读组件/类/函数边界 |
-| `semantic/` | Day17 另加 62 个顶层别名 | 找主状态、物理参数、时间预设 |
+| `semantic/` | 16 件共加 243 个顶层别名 | 找主状态、物理参数、时间预设 |
 
 `semantic/` 不是完整可编辑版：函数内部仍是 `l/t/s` 这类编译名，也没有类型与注释。
 它的作用是先把入口和关键对象叫出名字，再决定要不要往下逐函数命名。
@@ -55,6 +55,7 @@ Karim Beyrouti 的 Codevember 2026 没有公开 `.ts` 源码，也没有附带 s
 - `originals/assets/` 每个文件有 SHA-256，与抓取的原文件一致。
 - `pretty/assets/` 全部通过 Prettier Babel 解析。
 - `readable/assets/` 全部通过 Prettier Babel 解析；这是阅读版，不宣称运行时等价。
+- `semantic/assets/` 全部通过 Babel AST 往返校验；16 个入口在原始构建副本中逐个装载，无页面异常。
 - 代码浏览器不显示截图，只显示文本。
 
 ## 来源

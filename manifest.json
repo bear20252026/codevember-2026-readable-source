@@ -622,7 +622,7 @@
   },
   "note": "Original files are byte-for-byte copies of the published production build. pretty/ is Prettier formatting only; readable/ is Webcrack deobfuscation. Neither file is a Three.js reconstruction.",
   "semantic": {
-    "note": "Day 17 top-level identifier aliases only. Not a reconstruction; local compiler names remain. Original bytes unchanged.",
+    "note": "All 16 published works: top-level identifier aliases only. Not reconstructions; local compiler names remain. Original bytes unchanged.",
     "files": {
       "homing-kWX1lWpQ.js": {
         "bytes": 400869,
@@ -630,6 +630,174 @@
         "lines": 15086,
         "renamedTopLevel": 62,
         "base": "readable/assets/homing-kWX1lWpQ.js",
+        "mapping": "semantic/NAMES.md",
+        "day": 17,
+        "title": "Homing",
+        "entry": "homing-kWX1lWpQ.js"
+      },
+      "orrery-jIcW9b8l.js": {
+        "day": 11,
+        "title": "Orrery",
+        "entry": "orrery-jIcW9b8l.js",
+        "bytes": 16132,
+        "sha256": "1c88eb46cf6d6684a78f3cae232084fe97b5af6b3b9aaa87492e82588f879959",
+        "lines": 613,
+        "renamedTopLevel": 9,
+        "base": "readable/assets/orrery-jIcW9b8l.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "voxel-BkR6gdql.js": {
+        "day": 12,
+        "title": "Voxel valley",
+        "entry": "voxel-BkR6gdql.js",
+        "bytes": 10600,
+        "sha256": "5deae34cf9ac518aa2fe118bf1fab7653bb71dabd0bbf85455f7e637e43e5f87",
+        "lines": 436,
+        "renamedTopLevel": 8,
+        "base": "readable/assets/voxel-BkR6gdql.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "glass-CpAcbh5U.js": {
+        "day": 13,
+        "title": "Glass worlds",
+        "entry": "glass-CpAcbh5U.js",
+        "bytes": 27047,
+        "sha256": "612bf6c6429c7adc04514188a78c5332391002c3aab4885ac953f595b3605e7c",
+        "lines": 1122,
+        "renamedTopLevel": 15,
+        "base": "readable/assets/glass-CpAcbh5U.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "flight-DKvlOcIt.js": {
+        "day": 14,
+        "title": "Cloud flight",
+        "entry": "flight-DKvlOcIt.js",
+        "bytes": 22041,
+        "sha256": "3cd467b3c30d1f934710dbcd83aa8fb78cccc4dfbf6409a99766c3d4b2309170",
+        "lines": 819,
+        "renamedTopLevel": 7,
+        "base": "readable/assets/flight-DKvlOcIt.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "kitten-CDE4a3S-.js": {
+        "day": 15,
+        "title": "Kitten in the grass",
+        "entry": "kitten-CDE4a3S-.js",
+        "bytes": 105584,
+        "sha256": "926cfe3fac5e7afcc6ad151d1f8e6e3fa2a5c32c69a88f572a9f9a319a6e2f0b",
+        "lines": 3857,
+        "renamedTopLevel": 17,
+        "base": "readable/assets/kitten-CDE4a3S-.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "homesteads-Cfc_LU65.js": {
+        "day": 16,
+        "title": "Homesteads",
+        "entry": "homesteads-Cfc_LU65.js",
+        "bytes": 41092,
+        "sha256": "679b9fb424563170ae52574ed3493ecd8d047e5b6df4638067369d8137f62651",
+        "lines": 1603,
+        "renamedTopLevel": 14,
+        "base": "readable/assets/homesteads-Cfc_LU65.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "index-DggZJaXK.js": {
+        "day": 18,
+        "title": "Bonsai in the clouds",
+        "entry": "index-DggZJaXK.js",
+        "bytes": 193005,
+        "sha256": "ebda5e1e3dc4ea1ff72d2f3ef796249d880198fef2aae02da1cd1c7f9043b450",
+        "lines": 7558,
+        "renamedTopLevel": 16,
+        "base": "readable/assets/index-DggZJaXK.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "index-AKKK5Nok.js": {
+        "day": 19,
+        "title": "A Patch of Earth",
+        "entry": "index-AKKK5Nok.js",
+        "bytes": 392956,
+        "sha256": "cc297ed1282bb7b3ed15602b3029658790df698816c49cb3aea99b020e073eab",
+        "lines": 15428,
+        "renamedTopLevel": 14,
+        "base": "readable/assets/index-AKKK5Nok.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "woodblock-BYJmqUnw.js": {
+        "day": 20,
+        "title": "Thirty-six Views of a Patch of Earth",
+        "entry": "woodblock-BYJmqUnw.js",
+        "bytes": 13629,
+        "sha256": "d3e45335ea91185786b960d8c1d69616b70ae121c8d8d3f14ceacab0f4d45780",
+        "lines": 486,
+        "renamedTopLevel": 7,
+        "base": "readable/assets/woodblock-BYJmqUnw.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "theatre-3rq4-fYN.js": {
+        "day": 21,
+        "title": "Mœbius strip",
+        "entry": "theatre-3rq4-fYN.js",
+        "bytes": 127187,
+        "sha256": "50438b8b9ce47f36b007d58754b120e451e8536ce9f520e134f22d0b700e2f3e",
+        "lines": 4914,
+        "renamedTopLevel": 15,
+        "base": "readable/assets/theatre-3rq4-fYN.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "pull-4y9-TpUW.js": {
+        "day": 22,
+        "title": "Impressions",
+        "entry": "pull-4y9-TpUW.js",
+        "bytes": 192827,
+        "sha256": "cc9360f490c5698e0bed6058328ae87adb6397ccf522243e16e24d7c1b5ae65e",
+        "lines": 7214,
+        "renamedTopLevel": 15,
+        "base": "readable/assets/pull-4y9-TpUW.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "index-kK3pWuF_.js": {
+        "day": 23,
+        "title": "Fractal Voids",
+        "entry": "index-kK3pWuF_.js",
+        "bytes": 51792,
+        "sha256": "8f28c1af366117e9b0030045748faec3f1b1b08fec74e48d0dc6160efbc2fee0",
+        "lines": 1956,
+        "renamedTopLevel": 10,
+        "base": "readable/assets/index-kK3pWuF_.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "splinters-of-light-HDLlYzIq.js": {
+        "day": 24,
+        "title": "Splinters of Light",
+        "entry": "splinters-of-light-HDLlYzIq.js",
+        "bytes": 14911,
+        "sha256": "cf3b4712f54ca0c9dffa5cd525a8f35de6e9c2e23c2f23b54e25b6d3bb23b62c",
+        "lines": 577,
+        "renamedTopLevel": 11,
+        "base": "readable/assets/splinters-of-light-HDLlYzIq.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "index-BEp70CHX.js": {
+        "day": 25,
+        "title": "A Patch of Mœbius",
+        "entry": "index-BEp70CHX.js",
+        "bytes": 510039,
+        "sha256": "96635900a78d05d4fcdb4fb2318d70afea44dd9a704738ccbfee7963f3a9d00c",
+        "lines": 19775,
+        "renamedTopLevel": 13,
+        "base": "readable/assets/index-BEp70CHX.js",
+        "mapping": "semantic/NAMES.md"
+      },
+      "index-WW-9L0ZL.js": {
+        "day": 26,
+        "title": "The Babel Beacon",
+        "entry": "index-WW-9L0ZL.js",
+        "bytes": 231260,
+        "sha256": "51a9f065473d7872c21f977646ff9514216fe750c488a33a4a9f2821ebf2eb95",
+        "lines": 9146,
+        "renamedTopLevel": 10,
+        "base": "readable/assets/index-WW-9L0ZL.js",
         "mapping": "semantic/NAMES.md"
       }
     }
