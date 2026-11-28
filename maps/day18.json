@@ -1,0 +1,171 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/index-DggZJaXK.js",
+  "originalSha256": "de159bc506e71905ff91b02344736227d7f918b8f9f16c5fbc3398ad4bfc71ee",
+  "readableFile": "readable/assets/index-DggZJaXK.js",
+  "semanticFile": "semantic/assets/index-DggZJaXK.js",
+  "semanticSha256": "ebda5e1e3dc4ea1ff72d2f3ef796249d880198fef2aae02da1cd1c7f9043b450",
+  "symbols": [
+    {
+      "raw": "y",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 842,
+      "originalLine": 9,
+      "originalColumn": 4,
+      "readableLine": 43,
+      "semanticLine": 46
+    },
+    {
+      "raw": "Le",
+      "semantic": "smootherstep",
+      "kind": "var",
+      "originalOffset": 3884,
+      "originalLine": 208,
+      "originalColumn": 2,
+      "readableLine": 240,
+      "semanticLine": 243
+    },
+    {
+      "raw": "Vt",
+      "semantic": "lerp",
+      "kind": "var",
+      "originalOffset": 3933,
+      "originalLine": 209,
+      "originalColumn": 2,
+      "readableLine": 241,
+      "semanticLine": 244
+    },
+    {
+      "raw": "Xe",
+      "semantic": "NoiseField",
+      "kind": "class",
+      "originalOffset": 3974,
+      "originalLine": 210,
+      "originalColumn": 6,
+      "readableLine": 242,
+      "semanticLine": 245
+    },
+    {
+      "raw": "Rs",
+      "semantic": "GeometryBuilder",
+      "kind": "class",
+      "originalOffset": 5838,
+      "originalLine": 271,
+      "originalColumn": 6,
+      "readableLine": 345,
+      "semanticLine": 348
+    },
+    {
+      "raw": "Cs",
+      "semantic": "BONSAI_PARAMS",
+      "kind": "var",
+      "originalOffset": 10867,
+      "originalLine": 393,
+      "originalColumn": 6,
+      "readableLine": 536,
+      "semanticLine": 539
+    },
+    {
+      "raw": "Kt",
+      "semantic": "NoiseTexture",
+      "kind": "class",
+      "originalOffset": 11142,
+      "originalLine": 409,
+      "originalColumn": 6,
+      "readableLine": 552,
+      "semanticLine": 555
+    },
+    {
+      "raw": "me",
+      "semantic": "GARDEN_PARAMS",
+      "kind": "var",
+      "originalOffset": 42922,
+      "originalLine": 1336,
+      "originalColumn": 6,
+      "readableLine": 1846,
+      "semanticLine": 1849
+    },
+    {
+      "raw": "$",
+      "semantic": "GLOW_STATE",
+      "kind": "var",
+      "originalOffset": 57407,
+      "originalLine": 1782,
+      "originalColumn": 2,
+      "readableLine": 2470,
+      "semanticLine": 2473
+    },
+    {
+      "raw": "kt",
+      "semantic": "BARK_PARAMS",
+      "kind": "var",
+      "originalOffset": 57776,
+      "originalLine": 1793,
+      "originalColumn": 2,
+      "readableLine": 2481,
+      "semanticLine": 2485
+    },
+    {
+      "raw": "K",
+      "semantic": "CAMERA_ARC",
+      "kind": "var",
+      "originalOffset": 73438,
+      "originalLine": 2241,
+      "originalColumn": 6,
+      "readableLine": 3180,
+      "semanticLine": 3186
+    },
+    {
+      "raw": "st",
+      "semantic": "TIME_PRESETS",
+      "kind": "var",
+      "originalOffset": 86720,
+      "originalLine": 2672,
+      "originalColumn": 6,
+      "readableLine": 3795,
+      "semanticLine": 3801
+    },
+    {
+      "raw": "Ws",
+      "semantic": "TREE_LAYOUT",
+      "kind": "var",
+      "originalOffset": 88905,
+      "originalLine": 2764,
+      "originalColumn": 6,
+      "readableLine": 3941,
+      "semanticLine": 3947
+    },
+    {
+      "raw": "se",
+      "semantic": "BonsaiScene",
+      "kind": "var",
+      "originalOffset": 103367,
+      "originalLine": 3257,
+      "originalColumn": 2,
+      "readableLine": 4594,
+      "semanticLine": 4600
+    },
+    {
+      "raw": "Ue",
+      "semantic": "TOUR_SHOTS",
+      "kind": "var",
+      "originalOffset": 144266,
+      "originalLine": 4526,
+      "originalColumn": 6,
+      "readableLine": 6563,
+      "semanticLine": 6571
+    },
+    {
+      "raw": "Ta",
+      "semantic": "BonsaiApp",
+      "kind": "function",
+      "originalOffset": 159783,
+      "originalLine": 5005,
+      "originalColumn": 9,
+      "readableLine": 7260,
+      "semanticLine": 7268
+    }
+  ]
+}

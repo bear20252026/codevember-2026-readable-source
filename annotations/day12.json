@@ -1,0 +1,129 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 12,
+    "slug": "voxel",
+    "title": "Voxel valley",
+    "entry": "voxel-BkR6gdql.js",
+    "originalSha256": "3b7300986f01a721151355aa75dd6697c58375c03b48cfd3c26144d65463b9f5",
+    "readableFile": "readable/assets/voxel-BkR6gdql.js",
+    "semanticFile": "semantic/assets/voxel-BkR6gdql.js",
+    "semanticSha256": "5deae34cf9ac518aa2fe118bf1fab7653bb71dabd0bbf85455f7e637e43e5f87",
+    "semanticLines": 436,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "Voxel valley 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "VoxelApp",
+          "line": 128,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "VALLEYS",
+          "line": 39,
+          "what": "地形高度、体素块和山谷颜色"
+        },
+        {
+          "symbol": "VOXEL_HINTS",
+          "line": 108,
+          "what": "视角和操作提示"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "VoxelApp",
+      "raw": "xe",
+      "kind": "function",
+      "line": 128,
+      "role": "应用入口",
+      "calls": [
+        "VALLEYS",
+        "formatCount",
+        "formatLatitude",
+        "VOXEL_HINTS",
+        "SURFACE_NAMES"
+      ],
+      "calledBy": [],
+      "visual": "",
+      "evidence": "顶层 function，L128，被引用 1 次"
+    },
+    {
+      "name": "VALLEYS",
+      "raw": "u",
+      "kind": "var",
+      "line": 39,
+      "role": "山谷数据",
+      "calls": [
+        "VOXEL_SIZE"
+      ],
+      "calledBy": [
+        "VoxelApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L39，被引用 7 次"
+    },
+    {
+      "name": "VOXEL_SIZE",
+      "raw": "d",
+      "kind": "var",
+      "line": 38,
+      "role": "体素网格尺寸",
+      "calls": [],
+      "calledBy": [
+        "VALLEYS"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L38，被引用 6 次"
+    },
+    {
+      "name": "VOXEL_HINTS",
+      "raw": "le",
+      "kind": "var",
+      "line": 108,
+      "role": "操作提示",
+      "calls": [],
+      "calledBy": [
+        "VoxelApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L108，被引用 1 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "山谷/体素",
+      "line": 39,
+      "symbols": [
+        "VALLEYS",
+        "VOXEL_SIZE"
+      ],
+      "what": "地形高度、体素块和山谷颜色"
+    },
+    {
+      "part": "HUD",
+      "line": 108,
+      "symbols": [
+        "VOXEL_HINTS"
+      ],
+      "what": "视角和操作提示"
+    }
+  ],
+  "events": [],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

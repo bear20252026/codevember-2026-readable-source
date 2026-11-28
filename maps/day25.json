@@ -1,0 +1,141 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/index-BEp70CHX.js",
+  "originalSha256": "439173c35290782c7a311a11bf9c0f9ddcdbc0e39645eae90d0c1c47a15bed18",
+  "readableFile": "readable/assets/index-BEp70CHX.js",
+  "semanticFile": "semantic/assets/index-BEp70CHX.js",
+  "semanticSha256": "96635900a78d05d4fcdb4fb2318d70afea44dd9a704738ccbfee7963f3a9d00c",
+  "symbols": [
+    {
+      "raw": "b",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 865,
+      "originalLine": 9,
+      "originalColumn": 4,
+      "readableLine": 44,
+      "semanticLine": 47
+    },
+    {
+      "raw": "Ti",
+      "semantic": "TOUR_SETTINGS",
+      "kind": "var",
+      "originalOffset": 8259,
+      "originalLine": 385,
+      "originalColumn": 2,
+      "readableLine": 472,
+      "semanticLine": 475
+    },
+    {
+      "raw": "Js",
+      "semantic": "FLYER_TYPES",
+      "kind": "var",
+      "originalOffset": 11833,
+      "originalLine": 549,
+      "originalColumn": 6,
+      "readableLine": 655,
+      "semanticLine": 658
+    },
+    {
+      "raw": "Ai",
+      "semantic": "STRUCTURE_LABELS",
+      "kind": "var",
+      "originalOffset": 26794,
+      "originalLine": 1157,
+      "originalColumn": 2,
+      "readableLine": 1450,
+      "semanticLine": 1453
+    },
+    {
+      "raw": "Hs",
+      "semantic": "formatClock",
+      "kind": "function",
+      "originalOffset": 61623,
+      "originalLine": 2273,
+      "originalColumn": 9,
+      "readableLine": 3078,
+      "semanticLine": 3083
+    },
+    {
+      "raw": "Fi",
+      "semantic": "timeName",
+      "kind": "function",
+      "originalOffset": 61802,
+      "originalLine": 2279,
+      "originalColumn": 9,
+      "readableLine": 3083,
+      "semanticLine": 3088
+    },
+    {
+      "raw": "cn",
+      "semantic": "TIME_RINGS",
+      "kind": "var",
+      "originalOffset": 62247,
+      "originalLine": 2294,
+      "originalColumn": 2,
+      "readableLine": 3121,
+      "semanticLine": 3126
+    },
+    {
+      "raw": "Is",
+      "semantic": "DEFAULT_PALETTE",
+      "kind": "var",
+      "originalOffset": 173236,
+      "originalLine": 5583,
+      "originalColumn": 6,
+      "readableLine": 8089,
+      "semanticLine": 8097
+    },
+    {
+      "raw": "cs",
+      "semantic": "PALETTES",
+      "kind": "var",
+      "originalOffset": 174431,
+      "originalLine": 5635,
+      "originalColumn": 2,
+      "readableLine": 8141,
+      "semanticLine": 8149
+    },
+    {
+      "raw": "wt",
+      "semantic": "CRAFT_KINDS",
+      "kind": "var",
+      "originalOffset": 183543,
+      "originalLine": 5982,
+      "originalColumn": 2,
+      "readableLine": 8487,
+      "semanticLine": 8495
+    },
+    {
+      "raw": "L",
+      "semantic": "SURFACE_KINDS",
+      "kind": "var",
+      "originalOffset": 185321,
+      "originalLine": 6050,
+      "originalColumn": 2,
+      "readableLine": 8566,
+      "semanticLine": 8574
+    },
+    {
+      "raw": "N",
+      "semantic": "fixed1",
+      "kind": "var",
+      "originalOffset": 390175,
+      "originalLine": 12442,
+      "originalColumn": 6,
+      "readableLine": 18008,
+      "semanticLine": 18079
+    },
+    {
+      "raw": "Jm",
+      "semantic": "PatchOfMoebiusApp",
+      "kind": "function",
+      "originalOffset": 418223,
+      "originalLine": 13395,
+      "originalColumn": 9,
+      "readableLine": 19204,
+      "semanticLine": 19275
+    }
+  ]
+}

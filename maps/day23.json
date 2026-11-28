@@ -1,0 +1,111 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/index-kK3pWuF_.js",
+  "originalSha256": "906ba9d0d1cf18b2785fdc75587e1edcab5a595cf09d7d5c2397ac422deda379",
+  "readableFile": "readable/assets/index-kK3pWuF_.js",
+  "semanticFile": "semantic/assets/index-kK3pWuF_.js",
+  "semanticSha256": "8f28c1af366117e9b0030045748faec3f1b1b08fec74e48d0dc6160efbc2fee0",
+  "symbols": [
+    {
+      "raw": "o",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 523,
+      "originalLine": 9,
+      "originalColumn": 4,
+      "readableLine": 33,
+      "semanticLine": 36
+    },
+    {
+      "raw": "zt",
+      "semantic": "FORM_DEFAULTS",
+      "kind": "var",
+      "originalOffset": 1393,
+      "originalLine": 75,
+      "originalColumn": 6,
+      "readableLine": 95,
+      "semanticLine": 98
+    },
+    {
+      "raw": "ns",
+      "semantic": "FractalForm",
+      "kind": "class",
+      "originalOffset": 2466,
+      "originalLine": 121,
+      "originalColumn": 6,
+      "readableLine": 148,
+      "semanticLine": 151
+    },
+    {
+      "raw": "kt",
+      "semantic": "MATERIAL_PALETTES",
+      "kind": "var",
+      "originalOffset": 27593,
+      "originalLine": 762,
+      "originalColumn": 6,
+      "readableLine": 1150,
+      "semanticLine": 1153
+    },
+    {
+      "raw": "gt",
+      "semantic": "MATERIAL_KEYS",
+      "kind": "var",
+      "originalOffset": 29571,
+      "originalLine": 851,
+      "originalColumn": 2,
+      "readableLine": 1239,
+      "semanticLine": 1242
+    },
+    {
+      "raw": "X",
+      "semantic": "PORTAL_FORM",
+      "kind": "var",
+      "originalOffset": 29621,
+      "originalLine": 853,
+      "originalColumn": 2,
+      "readableLine": 1241,
+      "semanticLine": 1244
+    },
+    {
+      "raw": "Et",
+      "semantic": "FORM_PRESETS",
+      "kind": "var",
+      "originalOffset": 29736,
+      "originalLine": 861,
+      "originalColumn": 2,
+      "readableLine": 1249,
+      "semanticLine": 1252
+    },
+    {
+      "raw": "rt",
+      "semantic": "LOOP_FORMS",
+      "kind": "var",
+      "originalOffset": 30248,
+      "originalLine": 899,
+      "originalColumn": 2,
+      "readableLine": 1293,
+      "semanticLine": 1296
+    },
+    {
+      "raw": "tt",
+      "semantic": "hash3",
+      "kind": "function",
+      "originalOffset": 30299,
+      "originalLine": 901,
+      "originalColumn": 9,
+      "readableLine": 1294,
+      "semanticLine": 1297
+    },
+    {
+      "raw": "Ft",
+      "semantic": "cachedField",
+      "kind": "function",
+      "originalOffset": 30481,
+      "originalLine": 906,
+      "originalColumn": 9,
+      "readableLine": 1299,
+      "semanticLine": 1302
+    }
+  ]
+}

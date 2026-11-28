@@ -1,0 +1,160 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 19,
+    "slug": "patch-of-earth",
+    "title": "A Patch of Earth",
+    "entry": "index-AKKK5Nok.js",
+    "originalSha256": "a7f504bd73240f79084296004ca8d67ff2cd792e68b589ff40ab42edce0999c1",
+    "readableFile": "readable/assets/index-AKKK5Nok.js",
+    "semanticFile": "semantic/assets/index-AKKK5Nok.js",
+    "semanticSha256": "cc297ed1282bb7b3ed15602b3029658790df698816c49cb3aea99b020e073eab",
+    "semanticLines": 15428,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "A Patch of Earth 的入口模块解读：这里导出的是共享工具/数据，页面装配在相邻模块；下面是模块导出与配置，不改运行代码。",
+  "flows": [
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "HOMESTEAD_TABLE",
+          "line": 8344,
+          "what": "地形站点与时间环"
+        },
+        {
+          "symbol": "LONGITUDE",
+          "line": 4378,
+          "what": "经纬度与时间显示"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "HOMESTEAD_TABLE",
+      "raw": "le",
+      "kind": "var",
+      "line": 8344,
+      "role": "家园/站点表",
+      "calls": [],
+      "calledBy": [
+        "Te",
+        "oa",
+        "ra",
+        "la",
+        "xr"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L8344，被引用 11 次"
+    },
+    {
+      "name": "TIME_RINGS",
+      "raw": "ft",
+      "kind": "var",
+      "line": 2043,
+      "role": "时间环",
+      "calls": [],
+      "calledBy": [
+        "Eo",
+        "jo"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L2043，被引用 4 次"
+    },
+    {
+      "name": "LONGITUDE",
+      "raw": "B",
+      "kind": "var",
+      "line": 4378,
+      "role": "默认经度",
+      "calls": [],
+      "calledBy": [
+        "nr",
+        "cr"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L4378，被引用 30 次"
+    },
+    {
+      "name": "formatDuration",
+      "raw": "fe",
+      "kind": "var",
+      "line": 11029,
+      "role": "时长格式化",
+      "calls": [],
+      "calledBy": [
+        "wa",
+        "ul",
+        "ba",
+        "ml"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L11029，被引用 9 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "地形/时间",
+      "line": 8344,
+      "symbols": [
+        "HOMESTEAD_TABLE",
+        "TIME_RINGS"
+      ],
+      "what": "地形站点与时间环"
+    },
+    {
+      "part": "坐标/时长",
+      "line": 4378,
+      "symbols": [
+        "LONGITUDE",
+        "formatDuration"
+      ],
+      "what": "经纬度与时间显示"
+    }
+  ],
+  "events": [
+    {
+      "event": "keydown",
+      "handler": "n",
+      "effect": "键盘输入/快捷键",
+      "line": 554
+    },
+    {
+      "event": "pointerdown",
+      "handler": "i",
+      "effect": "指针/拖拽交互",
+      "line": 555
+    },
+    {
+      "event": "wheel",
+      "handler": "r",
+      "effect": "滚轮/缩放",
+      "line": 556
+    },
+    {
+      "event": "pointermove",
+      "handler": "o",
+      "effect": "指针/拖拽交互",
+      "line": 560
+    },
+    {
+      "event": "pointerleave",
+      "handler": "leave",
+      "effect": "指针/拖拽交互",
+      "line": 2742
+    },
+    {
+      "event": "pointerdown",
+      "handler": "inline handler",
+      "effect": "指针/拖拽交互",
+      "line": 3898
+    }
+  ],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "入口模块不是页面外壳；它导出共享工具/数据，页面装配在相邻模块。这里只解读入口模块。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

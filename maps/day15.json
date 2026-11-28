@@ -1,0 +1,181 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/kitten-CDE4a3S-.js",
+  "originalSha256": "b30913a96d4b06dafa082f11e276f13323ab3e2d40788016195bc21d46444d98",
+  "readableFile": "readable/assets/kitten-CDE4a3S-.js",
+  "semanticFile": "semantic/assets/kitten-CDE4a3S-.js",
+  "semanticSha256": "926cfe3fac5e7afcc6ad151d1f8e6e3fa2a5c32c69a88f572a9f9a319a6e2f0b",
+  "symbols": [
+    {
+      "raw": "y",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 158,
+      "originalLine": 8,
+      "originalColumn": 4,
+      "readableLine": 18,
+      "semanticLine": 21
+    },
+    {
+      "raw": "Ie",
+      "semantic": "scaledColor",
+      "kind": "var",
+      "originalOffset": 1207,
+      "originalLine": 90,
+      "originalColumn": 6,
+      "readableLine": 96,
+      "semanticLine": 99
+    },
+    {
+      "raw": "Cs",
+      "semantic": "color",
+      "kind": "var",
+      "originalOffset": 1257,
+      "originalLine": 91,
+      "originalColumn": 2,
+      "readableLine": 97,
+      "semanticLine": 100
+    },
+    {
+      "raw": "D",
+      "semantic": "ENVIRONMENT",
+      "kind": "var",
+      "originalOffset": 1292,
+      "originalLine": 92,
+      "originalColumn": 2,
+      "readableLine": 98,
+      "semanticLine": 101
+    },
+    {
+      "raw": "gt",
+      "semantic": "linearColor",
+      "kind": "var",
+      "originalOffset": 2290,
+      "originalLine": 118,
+      "originalColumn": 2,
+      "readableLine": 134,
+      "semanticLine": 139
+    },
+    {
+      "raw": "qt",
+      "semantic": "SHED_BOUNDS",
+      "kind": "var",
+      "originalOffset": 5098,
+      "originalLine": 190,
+      "originalColumn": 2,
+      "readableLine": 247,
+      "semanticLine": 256
+    },
+    {
+      "raw": "Bt",
+      "semantic": "KITTEN_ORIGIN",
+      "kind": "var",
+      "originalOffset": 21513,
+      "originalLine": 620,
+      "originalColumn": 6,
+      "readableLine": 951,
+      "semanticLine": 968
+    },
+    {
+      "raw": "at",
+      "semantic": "offsetPoint",
+      "kind": "var",
+      "originalOffset": 21538,
+      "originalLine": 621,
+      "originalColumn": 2,
+      "readableLine": 952,
+      "semanticLine": 969
+    },
+    {
+      "raw": "ws",
+      "semantic": "TAIL_PROFILE",
+      "kind": "var",
+      "originalOffset": 21593,
+      "originalLine": 622,
+      "originalColumn": 2,
+      "readableLine": 953,
+      "semanticLine": 974
+    },
+    {
+      "raw": "Ne",
+      "semantic": "SKELETON",
+      "kind": "var",
+      "originalOffset": 22056,
+      "originalLine": 640,
+      "originalColumn": 2,
+      "readableLine": 974,
+      "semanticLine": 995
+    },
+    {
+      "raw": "N",
+      "semantic": "BONE_INDEX",
+      "kind": "var",
+      "originalOffset": 24066,
+      "originalLine": 755,
+      "originalColumn": 2,
+      "readableLine": 1089,
+      "semanticLine": 1110
+    },
+    {
+      "raw": "Dt",
+      "semantic": "Spring",
+      "kind": "class",
+      "originalOffset": 55509,
+      "originalLine": 1604,
+      "originalColumn": 6,
+      "readableLine": 2466,
+      "semanticLine": 2542
+    },
+    {
+      "raw": "te",
+      "semantic": "APERTURE_PRESETS",
+      "kind": "var",
+      "originalOffset": 80301,
+      "originalLine": 2081,
+      "originalColumn": 2,
+      "readableLine": 3460,
+      "semanticLine": 3548
+    },
+    {
+      "raw": "Wt",
+      "semantic": "COLOR_GRADE",
+      "kind": "var",
+      "originalOffset": 80528,
+      "originalLine": 2098,
+      "originalColumn": 2,
+      "readableLine": 3482,
+      "semanticLine": 3570
+    },
+    {
+      "raw": "eo",
+      "semantic": "KITTEN_HINTS",
+      "kind": "var",
+      "originalOffset": 85643,
+      "originalLine": 2227,
+      "originalColumn": 6,
+      "readableLine": 3709,
+      "semanticLine": 3797
+    },
+    {
+      "raw": "no",
+      "semantic": "APERTURE_NAMES",
+      "kind": "var",
+      "originalOffset": 85834,
+      "originalLine": 2236,
+      "originalColumn": 2,
+      "readableLine": 3721,
+      "semanticLine": 3809
+    },
+    {
+      "raw": "ro",
+      "semantic": "KittenApp",
+      "kind": "function",
+      "originalOffset": 85870,
+      "originalLine": 2238,
+      "originalColumn": 9,
+      "readableLine": 3722,
+      "semanticLine": 3810
+    }
+  ]
+}

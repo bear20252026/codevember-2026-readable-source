@@ -1,0 +1,127 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 13,
+    "slug": "glass",
+    "title": "Glass worlds",
+    "entry": "glass-CpAcbh5U.js",
+    "originalSha256": "98d75c638387e1e14b7470c2abebdd7097ea8d511dc96448412dd12c395b06ee",
+    "readableFile": "readable/assets/glass-CpAcbh5U.js",
+    "semanticFile": "semantic/assets/glass-CpAcbh5U.js",
+    "semanticSha256": "612bf6c6429c7adc04514188a78c5332391002c3aab4885ac953f595b3605e7c",
+    "semanticLines": 1122,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "Glass worlds 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "GlassWorldsApp",
+          "line": 911,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "FLUID_KINDS",
+          "line": 56,
+          "what": "球内流体、玻璃色和折射"
+        },
+        {
+          "symbol": "MIST_PRESETS",
+          "line": 198,
+          "what": "雾浓度与世界种子"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "GlassWorldsApp",
+      "raw": "Ye",
+      "kind": "function",
+      "line": 911,
+      "role": "应用入口",
+      "calls": [
+        "worldForSeed",
+        "qe",
+        "readSeedFromHash",
+        "Pe",
+        "Be"
+      ],
+      "calledBy": [],
+      "visual": "",
+      "evidence": "顶层 function，L911，被引用 1 次"
+    },
+    {
+      "name": "FLUID_KINDS",
+      "raw": "$",
+      "kind": "var",
+      "line": 56,
+      "role": "流体种类",
+      "calls": [],
+      "calledBy": [
+        "buildWorld"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L56，被引用 4 次"
+    },
+    {
+      "name": "GLASS_TINTS",
+      "raw": "Z",
+      "kind": "var",
+      "line": 116,
+      "role": "玻璃色",
+      "calls": [],
+      "calledBy": [
+        "buildWorld"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L116，被引用 2 次"
+    },
+    {
+      "name": "MIST_PRESETS",
+      "raw": "ee",
+      "kind": "var",
+      "line": 198,
+      "role": "雾气预设",
+      "calls": [],
+      "calledBy": [
+        "buildWorld"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L198，被引用 2 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "玻璃球/流体",
+      "line": 56,
+      "symbols": [
+        "FLUID_KINDS",
+        "GLASS_TINTS"
+      ],
+      "what": "球内流体、玻璃色和折射"
+    },
+    {
+      "part": "雾/世界",
+      "line": 198,
+      "symbols": [
+        "MIST_PRESETS"
+      ],
+      "what": "雾浓度与世界种子"
+    }
+  ],
+  "events": [],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

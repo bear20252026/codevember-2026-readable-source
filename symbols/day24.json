@@ -1,0 +1,147 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 24,
+    "slug": "splinters-of-light",
+    "title": "Splinters of Light",
+    "entry": "splinters-of-light-HDLlYzIq.js",
+    "originalSha256": "a356719a2950bb7c3fcf767f8067626471cec1b10b8553c198da01b4cc090d48",
+    "readableFile": "readable/assets/splinters-of-light-HDLlYzIq.js",
+    "semanticFile": "semantic/assets/splinters-of-light-HDLlYzIq.js",
+    "semanticSha256": "cf3b4712f54ca0c9dffa5cd525a8f35de6e9c2e23c2f23b54e25b6d3bb23b62c"
+  },
+  "symbols": [
+    {
+      "raw": "c",
+      "semantic": "defineField",
+      "kind": "var",
+      "rawLine": 36,
+      "line": 39,
+      "refs": 16,
+      "originalLine": 9,
+      "originalColumn": 0,
+      "originalOffset": 611,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "S",
+      "semantic": "HAS_WEBGPU",
+      "kind": "var",
+      "rawLine": 63,
+      "line": 66,
+      "refs": 3,
+      "originalLine": 45,
+      "originalColumn": 0,
+      "originalOffset": 1233,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "k",
+      "semantic": "PIXEL_RATIO",
+      "kind": "var",
+      "rawLine": 64,
+      "line": 67,
+      "refs": 2,
+      "originalLine": 46,
+      "originalColumn": 0,
+      "originalOffset": 1244,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Q",
+      "semantic": "SplintersScene",
+      "kind": "class",
+      "rawLine": 69,
+      "line": 72,
+      "refs": 1,
+      "originalLine": 51,
+      "originalColumn": 0,
+      "originalOffset": 1308,
+      "role": "主场景"
+    },
+    {
+      "raw": "Z",
+      "semantic": "TITLE",
+      "kind": "var",
+      "rawLine": 344,
+      "line": 347,
+      "refs": 1,
+      "originalLine": 243,
+      "originalColumn": 0,
+      "originalOffset": 7295,
+      "role": "标题"
+    },
+    {
+      "raw": "L",
+      "semantic": "QUERY_KEYS",
+      "kind": "var",
+      "rawLine": 345,
+      "line": 348,
+      "refs": 2,
+      "originalLine": 244,
+      "originalColumn": 0,
+      "originalOffset": 7327,
+      "role": "URL 参数"
+    },
+    {
+      "raw": "J",
+      "semantic": "readBounces",
+      "kind": "var",
+      "rawLine": 346,
+      "line": 349,
+      "refs": 1,
+      "originalLine": 245,
+      "originalColumn": 0,
+      "originalOffset": 7363,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "$",
+      "semantic": "readSeed",
+      "kind": "function",
+      "rawLine": 347,
+      "line": 351,
+      "refs": 1,
+      "originalLine": 247,
+      "originalColumn": 0,
+      "originalOffset": 7429,
+      "role": "工具/更新函数"
+    },
+    {
+      "raw": "ee",
+      "semantic": "buildUrl",
+      "kind": "function",
+      "rawLine": 358,
+      "line": 362,
+      "refs": 1,
+      "originalLine": 259,
+      "originalColumn": 0,
+      "originalOffset": 7677,
+      "role": "工具/更新函数"
+    },
+    {
+      "raw": "te",
+      "semantic": "TAGLINE",
+      "kind": "var",
+      "rawLine": 370,
+      "line": 374,
+      "refs": 1,
+      "originalLine": 267,
+      "originalColumn": 0,
+      "originalOffset": 7897,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "ge",
+      "semantic": "SplintersApp",
+      "kind": "function",
+      "rawLine": 466,
+      "line": 470,
+      "refs": 1,
+      "originalLine": 330,
+      "originalColumn": 0,
+      "originalOffset": 10471,
+      "role": "应用入口"
+    }
+  ]
+}

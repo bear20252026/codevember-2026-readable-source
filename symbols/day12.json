@@ -1,0 +1,111 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 12,
+    "slug": "voxel",
+    "title": "Voxel valley",
+    "entry": "voxel-BkR6gdql.js",
+    "originalSha256": "3b7300986f01a721151355aa75dd6697c58375c03b48cfd3c26144d65463b9f5",
+    "readableFile": "readable/assets/voxel-BkR6gdql.js",
+    "semanticFile": "semantic/assets/voxel-BkR6gdql.js",
+    "semanticSha256": "5deae34cf9ac518aa2fe118bf1fab7653bb71dabd0bbf85455f7e637e43e5f87"
+  },
+  "symbols": [
+    {
+      "raw": "d",
+      "semantic": "VOXEL_SIZE",
+      "kind": "var",
+      "rawLine": 35,
+      "line": 38,
+      "refs": 6,
+      "originalLine": 28,
+      "originalColumn": 0,
+      "originalOffset": 458,
+      "role": "体素网格尺寸"
+    },
+    {
+      "raw": "u",
+      "semantic": "VALLEYS",
+      "kind": "var",
+      "rawLine": 36,
+      "line": 39,
+      "refs": 7,
+      "originalLine": 29,
+      "originalColumn": 0,
+      "originalOffset": 472,
+      "role": "山谷数据"
+    },
+    {
+      "raw": "b",
+      "semantic": "formatCount",
+      "kind": "var",
+      "rawLine": 102,
+      "line": 105,
+      "refs": 5,
+      "originalLine": 80,
+      "originalColumn": 0,
+      "originalOffset": 1820,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "W",
+      "semantic": "formatLatitude",
+      "kind": "var",
+      "rawLine": 103,
+      "line": 106,
+      "refs": 2,
+      "originalLine": 81,
+      "originalColumn": 0,
+      "originalOffset": 1870,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "le",
+      "semantic": "VOXEL_HINTS",
+      "kind": "var",
+      "rawLine": 104,
+      "line": 108,
+      "refs": 1,
+      "originalLine": 82,
+      "originalColumn": 0,
+      "originalOffset": 1931,
+      "role": "操作提示"
+    },
+    {
+      "raw": "ie",
+      "semantic": "SURFACE_NAMES",
+      "kind": "var",
+      "rawLine": 122,
+      "line": 126,
+      "refs": 1,
+      "originalLine": 95,
+      "originalColumn": 0,
+      "originalOffset": 2138,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "ce",
+      "semantic": "TIME_NAMES",
+      "kind": "var",
+      "rawLine": 123,
+      "line": 127,
+      "refs": 1,
+      "originalLine": 96,
+      "originalColumn": 0,
+      "originalOffset": 2165,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "xe",
+      "semantic": "VoxelApp",
+      "kind": "function",
+      "rawLine": 124,
+      "line": 128,
+      "refs": 1,
+      "originalLine": 98,
+      "originalColumn": 0,
+      "originalOffset": 2193,
+      "role": "应用入口"
+    }
+  ]
+}

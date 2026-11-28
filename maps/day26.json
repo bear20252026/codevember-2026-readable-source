@@ -1,0 +1,111 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/index-WW-9L0ZL.js",
+  "originalSha256": "229897c7ff2614e6f8f0d9b65c8829ae764db0f59267be3d9aa5e72a5803488b",
+  "readableFile": "readable/assets/index-WW-9L0ZL.js",
+  "semanticFile": "semantic/assets/index-WW-9L0ZL.js",
+  "semanticSha256": "51a9f065473d7872c21f977646ff9514216fe750c488a33a4a9f2821ebf2eb95",
+  "symbols": [
+    {
+      "raw": "d",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 584,
+      "originalLine": 9,
+      "originalColumn": 4,
+      "readableLine": 35,
+      "semanticLine": 38
+    },
+    {
+      "raw": "j",
+      "semantic": "CORE_CONFIG",
+      "kind": "var",
+      "originalOffset": 5469,
+      "originalLine": 194,
+      "originalColumn": 4,
+      "readableLine": 241,
+      "semanticLine": 244
+    },
+    {
+      "raw": "F",
+      "semantic": "TOWER_CONFIG",
+      "kind": "var",
+      "originalOffset": 5781,
+      "originalLine": 211,
+      "originalColumn": 4,
+      "readableLine": 258,
+      "semanticLine": 261
+    },
+    {
+      "raw": "ls",
+      "semantic": "HELIX_CONFIG",
+      "kind": "var",
+      "originalOffset": 5872,
+      "originalLine": 217,
+      "originalColumn": 4,
+      "readableLine": 264,
+      "semanticLine": 267
+    },
+    {
+      "raw": "Io",
+      "semantic": "WINDOW_LABELS",
+      "kind": "var",
+      "originalOffset": 9071,
+      "originalLine": 338,
+      "originalColumn": 4,
+      "readableLine": 400,
+      "semanticLine": 406
+    },
+    {
+      "raw": "mt",
+      "semantic": "MATERIAL_A",
+      "kind": "var",
+      "originalOffset": 164229,
+      "originalLine": 4918,
+      "originalColumn": 4,
+      "readableLine": 6390,
+      "semanticLine": 6405
+    },
+    {
+      "raw": "pt",
+      "semantic": "MATERIAL_B",
+      "kind": "var",
+      "originalOffset": 164322,
+      "originalLine": 4923,
+      "originalColumn": 4,
+      "readableLine": 6395,
+      "semanticLine": 6410
+    },
+    {
+      "raw": "xt",
+      "semantic": "AttractorPoint",
+      "kind": "class",
+      "originalOffset": 165295,
+      "originalLine": 4980,
+      "originalColumn": 6,
+      "readableLine": 6452,
+      "semanticLine": 6467
+    },
+    {
+      "raw": "Wn",
+      "semantic": "VILLAGE_TYPES",
+      "kind": "var",
+      "originalOffset": 194075,
+      "originalLine": 5775,
+      "originalColumn": 4,
+      "readableLine": 7667,
+      "semanticLine": 7720
+    },
+    {
+      "raw": "nu",
+      "semantic": "BabelBeaconApp",
+      "kind": "function",
+      "originalOffset": 228389,
+      "originalLine": 6734,
+      "originalColumn": 9,
+      "readableLine": 8949,
+      "semanticLine": 9004
+    }
+  ]
+}

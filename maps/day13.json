@@ -1,0 +1,161 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/glass-CpAcbh5U.js",
+  "originalSha256": "98d75c638387e1e14b7470c2abebdd7097ea8d511dc96448412dd12c395b06ee",
+  "readableFile": "readable/assets/glass-CpAcbh5U.js",
+  "semanticFile": "semantic/assets/glass-CpAcbh5U.js",
+  "semanticSha256": "612bf6c6429c7adc04514188a78c5332391002c3aab4885ac953f595b3605e7c",
+  "symbols": [
+    {
+      "raw": "de",
+      "semantic": "nativeDefineProperty",
+      "kind": "var",
+      "originalOffset": 4,
+      "originalLine": 1,
+      "originalColumn": 4,
+      "readableLine": 8,
+      "semanticLine": 11
+    },
+    {
+      "raw": "me",
+      "semantic": "definePropertyValue",
+      "kind": "var",
+      "originalOffset": 36,
+      "originalLine": 2,
+      "originalColumn": 4,
+      "readableLine": 9,
+      "semanticLine": 12
+    },
+    {
+      "raw": "n",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 158,
+      "originalLine": 8,
+      "originalColumn": 4,
+      "readableLine": 18,
+      "semanticLine": 21
+    },
+    {
+      "raw": "$",
+      "semantic": "FLUID_KINDS",
+      "kind": "var",
+      "originalOffset": 849,
+      "originalLine": 44,
+      "originalColumn": 2,
+      "readableLine": 52,
+      "semanticLine": 56
+    },
+    {
+      "raw": "Q",
+      "semantic": "FLUID_DENSITY",
+      "kind": "var",
+      "originalOffset": 917,
+      "originalLine": 45,
+      "originalColumn": 2,
+      "readableLine": 53,
+      "semanticLine": 65
+    },
+    {
+      "raw": "Z",
+      "semantic": "GLASS_TINTS",
+      "kind": "var",
+      "originalOffset": 2273,
+      "originalLine": 92,
+      "originalColumn": 2,
+      "readableLine": 104,
+      "semanticLine": 116
+    },
+    {
+      "raw": "K",
+      "semantic": "normalizeFluid",
+      "kind": "var",
+      "originalOffset": 3084,
+      "originalLine": 128,
+      "originalColumn": 2,
+      "readableLine": 177,
+      "semanticLine": 189
+    },
+    {
+      "raw": "ee",
+      "semantic": "MIST_PRESETS",
+      "kind": "var",
+      "originalOffset": 3224,
+      "originalLine": 137,
+      "originalColumn": 2,
+      "readableLine": 186,
+      "semanticLine": 198
+    },
+    {
+      "raw": "se",
+      "semantic": "WORLD_SEEDS",
+      "kind": "var",
+      "originalOffset": 4840,
+      "originalLine": 219,
+      "originalColumn": 2,
+      "readableLine": 276,
+      "semanticLine": 288
+    },
+    {
+      "raw": "U",
+      "semantic": "worldForSeed",
+      "kind": "function",
+      "originalOffset": 5052,
+      "originalLine": 221,
+      "originalColumn": 9,
+      "readableLine": 281,
+      "semanticLine": 293
+    },
+    {
+      "raw": "te",
+      "semantic": "buildWorld",
+      "kind": "function",
+      "originalOffset": 5174,
+      "originalLine": 228,
+      "originalColumn": 9,
+      "readableLine": 293,
+      "semanticLine": 305
+    },
+    {
+      "raw": "V",
+      "semantic": "IS_MOBILE_DEVICE",
+      "kind": "var",
+      "originalOffset": 9751,
+      "originalLine": 385,
+      "originalColumn": 6,
+      "readableLine": 502,
+      "semanticLine": 514
+    },
+    {
+      "raw": "Y",
+      "semantic": "MAX_PIXEL_RATIO",
+      "kind": "var",
+      "originalOffset": 9763,
+      "originalLine": 386,
+      "originalColumn": 2,
+      "readableLine": 503,
+      "semanticLine": 515
+    },
+    {
+      "raw": "ie",
+      "semantic": "readSeedFromHash",
+      "kind": "var",
+      "originalOffset": 17489,
+      "originalLine": 581,
+      "originalColumn": 6,
+      "readableLine": 835,
+      "semanticLine": 847
+    },
+    {
+      "raw": "Ye",
+      "semantic": "GlassWorldsApp",
+      "kind": "function",
+      "originalOffset": 18419,
+      "originalLine": 630,
+      "originalColumn": 9,
+      "readableLine": 899,
+      "semanticLine": 911
+    }
+  ]
+}

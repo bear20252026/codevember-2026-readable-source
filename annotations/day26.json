@@ -1,0 +1,188 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 26,
+    "slug": "babel-beacon",
+    "title": "The Babel Beacon",
+    "entry": "index-WW-9L0ZL.js",
+    "originalSha256": "229897c7ff2614e6f8f0d9b65c8829ae764db0f59267be3d9aa5e72a5803488b",
+    "readableFile": "readable/assets/index-WW-9L0ZL.js",
+    "semanticFile": "semantic/assets/index-WW-9L0ZL.js",
+    "semanticSha256": "51a9f065473d7872c21f977646ff9514216fe750c488a33a4a9f2821ebf2eb95",
+    "semanticLines": 9146,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "The Babel Beacon 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "BabelBeaconApp",
+          "line": 9004,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "TOWER_CONFIG",
+          "line": 261,
+          "what": "塔体、核心与螺旋结构"
+        },
+        {
+          "symbol": "WINDOW_LABELS",
+          "line": 406,
+          "what": "窗格标签与村落类型"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "BabelBeaconApp",
+      "raw": "nu",
+      "kind": "function",
+      "line": 9004,
+      "role": "应用入口",
+      "calls": [
+        "__vite__mapDeps",
+        "jr",
+        "Wr",
+        "Jr",
+        "sl"
+      ],
+      "calledBy": [
+        "hu"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L9004，被引用 1 次"
+    },
+    {
+      "name": "TOWER_CONFIG",
+      "raw": "F",
+      "kind": "var",
+      "line": 261,
+      "role": "塔体几何",
+      "calls": [],
+      "calledBy": [
+        "is",
+        "mn",
+        "bs",
+        "hn",
+        "pn"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L261，被引用 55 次"
+    },
+    {
+      "name": "CORE_CONFIG",
+      "raw": "j",
+      "kind": "var",
+      "line": 244,
+      "role": "核心几何",
+      "calls": [],
+      "calledBy": [
+        "Zl",
+        "ka",
+        "Ea",
+        "Pc",
+        "Lc"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L244，被引用 33 次"
+    },
+    {
+      "name": "WINDOW_LABELS",
+      "raw": "Io",
+      "kind": "var",
+      "line": 406,
+      "role": "窗格标签",
+      "calls": [],
+      "calledBy": [
+        "Jr"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L406，被引用 2 次"
+    },
+    {
+      "name": "VILLAGE_TYPES",
+      "raw": "Wn",
+      "kind": "var",
+      "line": 7720,
+      "role": "村落类型",
+      "calls": [],
+      "calledBy": [
+        "I0"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L7720，被引用 4 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "塔体/核心",
+      "line": 261,
+      "symbols": [
+        "TOWER_CONFIG",
+        "CORE_CONFIG"
+      ],
+      "what": "塔体、核心与螺旋结构"
+    },
+    {
+      "part": "窗格/村落",
+      "line": 406,
+      "symbols": [
+        "WINDOW_LABELS",
+        "VILLAGE_TYPES"
+      ],
+      "what": "窗格标签与村落类型"
+    }
+  ],
+  "events": [
+    {
+      "event": "keydown",
+      "handler": "inline handler",
+      "effect": "键盘输入/快捷键",
+      "line": 491
+    },
+    {
+      "event": "wheel",
+      "handler": "inline handler",
+      "effect": "滚轮/缩放",
+      "line": 513
+    },
+    {
+      "event": "pointerdown",
+      "handler": "inline handler",
+      "effect": "指针/拖拽交互",
+      "line": 3281
+    },
+    {
+      "event": "pointermove",
+      "handler": "inline handler",
+      "effect": "指针/拖拽交互",
+      "line": 3282
+    },
+    {
+      "event": "pointerup",
+      "handler": "inline handler",
+      "effect": "指针/拖拽交互",
+      "line": 3283
+    },
+    {
+      "event": "pointercancel",
+      "handler": "inline handler",
+      "effect": "指针/拖拽交互",
+      "line": 3284
+    }
+  ],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

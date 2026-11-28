@@ -1,0 +1,168 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 21,
+    "slug": "moebius-strip",
+    "title": "Mœbius strip",
+    "entry": "theatre-3rq4-fYN.js",
+    "originalSha256": "133715df95496c9c805c23b0a58c147d28f20e4c6fa82bc14b8b8950dc346c22",
+    "readableFile": "readable/assets/theatre-3rq4-fYN.js",
+    "semanticFile": "semantic/assets/theatre-3rq4-fYN.js",
+    "semanticSha256": "50438b8b9ce47f36b007d58754b120e451e8536ce9f520e134f22d0b700e2f3e",
+    "semanticLines": 4914,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "Mœbius strip 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "MoebiusApp",
+          "line": 4542,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "CHAPTER_IDS",
+          "line": 1086,
+          "what": "章节切换与标题"
+        },
+        {
+          "symbol": "HAS_HOVER",
+          "line": 4519,
+          "what": "悬停/指针反馈"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "MoebiusApp",
+      "raw": "Nn",
+      "kind": "function",
+      "line": 4542,
+      "role": "应用入口",
+      "calls": [
+        "nn",
+        "on",
+        "an",
+        "rn",
+        "CHAPTER_ICON"
+      ],
+      "calledBy": [],
+      "visual": "",
+      "evidence": "顶层 function，L4542，被引用 1 次"
+    },
+    {
+      "name": "CHAPTER_IDS",
+      "raw": "Lt",
+      "kind": "var",
+      "line": 1086,
+      "role": "章节列表",
+      "calls": [],
+      "calledBy": [
+        "Is",
+        "me",
+        "Gt",
+        "Ns",
+        "Os"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1086，被引用 6 次"
+    },
+    {
+      "name": "TITLE",
+      "raw": "Te",
+      "kind": "var",
+      "line": 4518,
+      "role": "标题",
+      "calls": [],
+      "calledBy": [
+        "MoebiusApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L4518，被引用 2 次"
+    },
+    {
+      "name": "HAS_HOVER",
+      "raw": "Ht",
+      "kind": "var",
+      "line": 4519,
+      "role": "悬停检测",
+      "calls": [],
+      "calledBy": [
+        "MoebiusApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L4519，被引用 4 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "剧场/章节",
+      "line": 1086,
+      "symbols": [
+        "CHAPTER_IDS",
+        "TITLE"
+      ],
+      "what": "章节切换与标题"
+    },
+    {
+      "part": "交互",
+      "line": 4519,
+      "symbols": [
+        "HAS_HOVER"
+      ],
+      "what": "悬停/指针反馈"
+    }
+  ],
+  "events": [
+    {
+      "event": "pointerdown",
+      "handler": "y",
+      "effect": "指针/拖拽交互",
+      "line": 4178
+    },
+    {
+      "event": "wheel",
+      "handler": "y",
+      "effect": "滚轮/缩放",
+      "line": 4179
+    },
+    {
+      "event": "keydown",
+      "handler": "y",
+      "effect": "键盘输入/快捷键",
+      "line": 4183
+    },
+    {
+      "event": "pointermove",
+      "handler": "T",
+      "effect": "指针/拖拽交互",
+      "line": 4184
+    },
+    {
+      "event": "pointerdown",
+      "handler": "c",
+      "effect": "指针/拖拽交互",
+      "line": 4187
+    },
+    {
+      "event": "pointermove",
+      "handler": "d",
+      "effect": "指针/拖拽交互",
+      "line": 4188
+    }
+  ],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

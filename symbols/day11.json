@@ -1,0 +1,123 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 11,
+    "slug": "orrery",
+    "title": "Orrery",
+    "entry": "orrery-jIcW9b8l.js",
+    "originalSha256": "60c6c166c10f050e929157fd9da45398d4974d75a6b530d2336ee5aaff62a4de",
+    "readableFile": "readable/assets/orrery-jIcW9b8l.js",
+    "semanticFile": "semantic/assets/orrery-jIcW9b8l.js",
+    "semanticSha256": "1c88eb46cf6d6684a78f3cae232084fe97b5af6b3b9aaa87492e82588f879959"
+  },
+  "symbols": [
+    {
+      "raw": "R",
+      "semantic": "nativeDefineProperty",
+      "kind": "var",
+      "rawLine": 8,
+      "line": 11,
+      "refs": 1,
+      "originalLine": 1,
+      "originalColumn": 0,
+      "originalOffset": 0,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "z",
+      "semantic": "definePropertyValue",
+      "kind": "var",
+      "rawLine": 9,
+      "line": 12,
+      "refs": 1,
+      "originalLine": 2,
+      "originalColumn": 0,
+      "originalOffset": 31,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "f",
+      "semantic": "defineField",
+      "kind": "var",
+      "rawLine": 18,
+      "line": 21,
+      "refs": 16,
+      "originalLine": 8,
+      "originalColumn": 0,
+      "originalOffset": 151,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "W",
+      "semantic": "ORBIT_FRAME",
+      "kind": "var",
+      "rawLine": 44,
+      "line": 48,
+      "refs": 2,
+      "originalLine": 46,
+      "originalColumn": 0,
+      "originalOffset": 718,
+      "role": "轨道相机范围"
+    },
+    {
+      "raw": "ot",
+      "semantic": "OrreryScene",
+      "kind": "class",
+      "rawLine": 50,
+      "line": 54,
+      "refs": 1,
+      "originalLine": 52,
+      "originalColumn": 0,
+      "originalOffset": 808,
+      "role": "主场景/轨道编排"
+    },
+    {
+      "raw": "nt",
+      "semantic": "orbitRing",
+      "kind": "function",
+      "rawLine": 331,
+      "line": 335,
+      "refs": 1,
+      "originalLine": 243,
+      "originalColumn": 0,
+      "originalOffset": 7391,
+      "role": "工具/更新函数"
+    },
+    {
+      "raw": "at",
+      "semantic": "formatCount",
+      "kind": "var",
+      "rawLine": 350,
+      "line": 354,
+      "refs": 1,
+      "originalLine": 262,
+      "originalColumn": 0,
+      "originalOffset": 7767,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "it",
+      "semantic": "ORBIT_HINTS",
+      "kind": "var",
+      "rawLine": 351,
+      "line": 355,
+      "refs": 1,
+      "originalLine": 263,
+      "originalColumn": 0,
+      "originalOffset": 7822,
+      "role": "操作/轨道提示"
+    },
+    {
+      "raw": "ut",
+      "semantic": "OrreryApp",
+      "kind": "function",
+      "rawLine": 377,
+      "line": 381,
+      "refs": 1,
+      "originalLine": 283,
+      "originalColumn": 0,
+      "originalOffset": 8129,
+      "role": "应用入口"
+    }
+  ]
+}

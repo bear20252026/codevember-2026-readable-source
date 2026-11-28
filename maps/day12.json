@@ -1,0 +1,91 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/voxel-BkR6gdql.js",
+  "originalSha256": "3b7300986f01a721151355aa75dd6697c58375c03b48cfd3c26144d65463b9f5",
+  "readableFile": "readable/assets/voxel-BkR6gdql.js",
+  "semanticFile": "semantic/assets/voxel-BkR6gdql.js",
+  "semanticSha256": "5deae34cf9ac518aa2fe118bf1fab7653bb71dabd0bbf85455f7e637e43e5f87",
+  "symbols": [
+    {
+      "raw": "d",
+      "semantic": "VOXEL_SIZE",
+      "kind": "var",
+      "originalOffset": 464,
+      "originalLine": 28,
+      "originalColumn": 6,
+      "readableLine": 35,
+      "semanticLine": 38
+    },
+    {
+      "raw": "u",
+      "semantic": "VALLEYS",
+      "kind": "var",
+      "originalOffset": 474,
+      "originalLine": 29,
+      "originalColumn": 2,
+      "readableLine": 36,
+      "semanticLine": 39
+    },
+    {
+      "raw": "b",
+      "semantic": "formatCount",
+      "kind": "var",
+      "originalOffset": 1822,
+      "originalLine": 80,
+      "originalColumn": 2,
+      "readableLine": 102,
+      "semanticLine": 105
+    },
+    {
+      "raw": "W",
+      "semantic": "formatLatitude",
+      "kind": "var",
+      "originalOffset": 1872,
+      "originalLine": 81,
+      "originalColumn": 2,
+      "readableLine": 103,
+      "semanticLine": 106
+    },
+    {
+      "raw": "le",
+      "semantic": "VOXEL_HINTS",
+      "kind": "var",
+      "originalOffset": 1933,
+      "originalLine": 82,
+      "originalColumn": 2,
+      "readableLine": 104,
+      "semanticLine": 108
+    },
+    {
+      "raw": "ie",
+      "semantic": "SURFACE_NAMES",
+      "kind": "var",
+      "originalOffset": 2140,
+      "originalLine": 95,
+      "originalColumn": 2,
+      "readableLine": 122,
+      "semanticLine": 126
+    },
+    {
+      "raw": "ce",
+      "semantic": "TIME_NAMES",
+      "kind": "var",
+      "originalOffset": 2167,
+      "originalLine": 96,
+      "originalColumn": 2,
+      "readableLine": 123,
+      "semanticLine": 127
+    },
+    {
+      "raw": "xe",
+      "semantic": "VoxelApp",
+      "kind": "function",
+      "originalOffset": 2202,
+      "originalLine": 98,
+      "originalColumn": 9,
+      "readableLine": 124,
+      "semanticLine": 128
+    }
+  ]
+}

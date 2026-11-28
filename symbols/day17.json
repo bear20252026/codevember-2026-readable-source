@@ -18,7 +18,7 @@
       "rawLine": 8,
       "line": 11,
       "refs": 1,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 1,
       "originalColumn": 4,
       "originalOffset": 4
@@ -30,7 +30,7 @@
       "rawLine": 9,
       "line": 12,
       "refs": 1,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 2,
       "originalColumn": 4,
       "originalOffset": 36
@@ -42,7 +42,7 @@
       "rawLine": 18,
       "line": 21,
       "refs": 573,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 8,
       "originalColumn": 4,
       "originalOffset": 158
@@ -54,7 +54,7 @@
       "rawLine": 126,
       "line": 130,
       "refs": 1,
-      "role": "自动飞行提示",
+      "role": "工具/更新函数",
       "originalLine": 131,
       "originalColumn": 0,
       "originalOffset": 1747
@@ -66,7 +66,7 @@
       "rawLine": 154,
       "line": 158,
       "refs": 1,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 150,
       "originalColumn": 6,
       "originalOffset": 2277
@@ -78,7 +78,7 @@
       "rawLine": 155,
       "line": 159,
       "refs": 1,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 151,
       "originalColumn": 2,
       "originalOffset": 2295
@@ -90,7 +90,7 @@
       "rawLine": 156,
       "line": 160,
       "refs": 3,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 153,
       "originalColumn": 0,
       "originalOffset": 2305
@@ -102,7 +102,7 @@
       "rawLine": 163,
       "line": 167,
       "refs": 1,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 158,
       "originalColumn": 0,
       "originalOffset": 2418
@@ -114,7 +114,7 @@
       "rawLine": 173,
       "line": 177,
       "refs": 11,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 166,
       "originalColumn": 6,
       "originalOffset": 2652
@@ -126,7 +126,7 @@
       "rawLine": 174,
       "line": 178,
       "refs": 1,
-      "role": "屏幕上的拟声词字幕（CRASH、THWAK 等）",
+      "role": "屏幕拟声词字幕",
       "originalLine": 168,
       "originalColumn": 0,
       "originalOffset": 2677
@@ -138,7 +138,7 @@
       "rawLine": 375,
       "line": 387,
       "refs": 3,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 338,
       "originalColumn": 0,
       "originalOffset": 7436
@@ -150,7 +150,7 @@
       "rawLine": 383,
       "line": 395,
       "refs": 10,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 342,
       "originalColumn": 6,
       "originalOffset": 7645
@@ -162,7 +162,7 @@
       "rawLine": 384,
       "line": 396,
       "refs": 4,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 343,
       "originalColumn": 2,
       "originalOffset": 7657
@@ -174,7 +174,7 @@
       "rawLine": 385,
       "line": 397,
       "refs": 3,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 345,
       "originalColumn": 0,
       "originalOffset": 7667
@@ -186,7 +186,7 @@
       "rawLine": 400,
       "line": 412,
       "refs": 2,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 359,
       "originalColumn": 0,
       "originalOffset": 7916
@@ -198,7 +198,7 @@
       "rawLine": 413,
       "line": 426,
       "refs": 4,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 368,
       "originalColumn": 6,
       "originalOffset": 8229
@@ -210,7 +210,7 @@
       "rawLine": 417,
       "line": 430,
       "refs": 14,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 372,
       "originalColumn": 2,
       "originalOffset": 8322
@@ -222,7 +222,7 @@
       "rawLine": 422,
       "line": 435,
       "refs": 11,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 377,
       "originalColumn": 2,
       "originalOffset": 8387
@@ -246,7 +246,7 @@
       "rawLine": 461,
       "line": 474,
       "refs": 1,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 405,
       "originalColumn": 0,
       "originalOffset": 9207
@@ -258,7 +258,7 @@
       "rawLine": 476,
       "line": 489,
       "refs": 1,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 414,
       "originalColumn": 6,
       "originalOffset": 9465
@@ -270,7 +270,7 @@
       "rawLine": 477,
       "line": 490,
       "refs": 5,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 415,
       "originalColumn": 2,
       "originalOffset": 9475
@@ -282,7 +282,7 @@
       "rawLine": 478,
       "line": 491,
       "refs": 1,
-      "role": "找山脊高度",
+      "role": "工具/更新函数",
       "originalLine": 417,
       "originalColumn": 0,
       "originalOffset": 9486
@@ -294,7 +294,7 @@
       "rawLine": 512,
       "line": 525,
       "refs": 18,
-      "role": "起始地形参数",
+      "role": "配置/预设",
       "originalLine": 442,
       "originalColumn": 6,
       "originalOffset": 10047
@@ -330,7 +330,7 @@
       "rawLine": 1243,
       "line": 1256,
       "refs": 2,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 1168,
       "originalColumn": 6,
       "originalOffset": 25059
@@ -342,7 +342,7 @@
       "rawLine": 1244,
       "line": 1257,
       "refs": 1,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 1170,
       "originalColumn": 0,
       "originalOffset": 25070
@@ -354,7 +354,7 @@
       "rawLine": 1251,
       "line": 1264,
       "refs": 3,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 1174,
       "originalColumn": 0,
       "originalOffset": 25159
@@ -366,7 +366,7 @@
       "rawLine": 1300,
       "line": 1313,
       "refs": 15,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 1215,
       "originalColumn": 6,
       "originalOffset": 26216
@@ -390,7 +390,7 @@
       "rawLine": 1344,
       "line": 1357,
       "refs": 2,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 1235,
       "originalColumn": 6,
       "originalOffset": 27325
@@ -402,7 +402,7 @@
       "rawLine": 1345,
       "line": 1358,
       "refs": 5,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 1236,
       "originalColumn": 2,
       "originalOffset": 27371
@@ -426,7 +426,7 @@
       "rawLine": 1360,
       "line": 1373,
       "refs": 3,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 1247,
       "originalColumn": 6,
       "originalOffset": 27634
@@ -462,7 +462,7 @@
       "rawLine": 1566,
       "line": 1579,
       "refs": 10,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 1364,
       "originalColumn": 6,
       "originalOffset": 32490
@@ -474,7 +474,7 @@
       "rawLine": 1567,
       "line": 1580,
       "refs": 1,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 1365,
       "originalColumn": 2,
       "originalOffset": 32502
@@ -486,7 +486,7 @@
       "rawLine": 1568,
       "line": 1581,
       "refs": 1,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 1366,
       "originalColumn": 2,
       "originalOffset": 32514
@@ -498,7 +498,7 @@
       "rawLine": 1569,
       "line": 1582,
       "refs": 5,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 1367,
       "originalColumn": 2,
       "originalOffset": 32526
@@ -510,7 +510,7 @@
       "rawLine": 1570,
       "line": 1583,
       "refs": 3,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 1368,
       "originalColumn": 2,
       "originalOffset": 32542
@@ -534,7 +534,7 @@
       "rawLine": 1737,
       "line": 1756,
       "refs": 1,
-      "role": "鸽子地面飞行物理",
+      "role": "鸽子低空飞行物理：速度、俯仰、碰撞、落地",
       "originalLine": 1508,
       "originalColumn": 0,
       "originalOffset": 35501
@@ -570,7 +570,7 @@
       "rawLine": 2579,
       "line": 2606,
       "refs": 1,
-      "role": "自动飞行规划器",
+      "role": "未操作时的自动飞行规划器",
       "originalLine": 2040,
       "originalColumn": 0,
       "originalOffset": 53716
@@ -582,7 +582,7 @@
       "rawLine": 3426,
       "line": 3456,
       "refs": 42,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 2541,
       "originalColumn": 6,
       "originalOffset": 72815
@@ -594,7 +594,7 @@
       "rawLine": 5502,
       "line": 5536,
       "refs": 15,
-      "role": "",
+      "role": "配置/预设",
       "originalLine": 3950,
       "originalColumn": 6,
       "originalOffset": 117783
@@ -630,7 +630,7 @@
       "rawLine": 11397,
       "line": 11431,
       "refs": 23,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 7657,
       "originalColumn": 2,
       "originalOffset": 251507
@@ -642,7 +642,7 @@
       "rawLine": 11398,
       "line": 11432,
       "refs": 24,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 7658,
       "originalColumn": 2,
       "originalOffset": 251542
@@ -654,7 +654,7 @@
       "rawLine": 11399,
       "line": 11433,
       "refs": 4,
-      "role": "",
+      "role": "常量/资源",
       "originalLine": 7659,
       "originalColumn": 2,
       "originalOffset": 251591
@@ -678,7 +678,7 @@
       "rawLine": 11526,
       "line": 11560,
       "refs": 1,
-      "role": "主场景编排器",
+      "role": "主场景编排器：地形、天空、相机、飞行、太空转场",
       "originalLine": 7754,
       "originalColumn": 0,
       "originalOffset": 254485
@@ -702,7 +702,7 @@
       "rawLine": 14058,
       "line": 14124,
       "refs": 1,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 9055,
       "originalColumn": 0,
       "originalOffset": 316174
@@ -714,7 +714,7 @@
       "rawLine": 14224,
       "line": 14294,
       "refs": 1,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 9158,
       "originalColumn": 0,
       "originalOffset": 319900
@@ -738,7 +738,7 @@
       "rawLine": 14580,
       "line": 14650,
       "refs": 2,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 9415,
       "originalColumn": 0,
       "originalOffset": 327832
@@ -750,7 +750,7 @@
       "rawLine": 14617,
       "line": 14687,
       "refs": 1,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 9444,
       "originalColumn": 0,
       "originalOffset": 328459
@@ -762,7 +762,7 @@
       "rawLine": 14667,
       "line": 14737,
       "refs": 1,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 9483,
       "originalColumn": 0,
       "originalOffset": 329525
@@ -774,7 +774,7 @@
       "rawLine": 14866,
       "line": 14936,
       "refs": 2,
-      "role": "",
+      "role": "工具/更新函数",
       "originalLine": 9601,
       "originalColumn": 0,
       "originalOffset": 332873

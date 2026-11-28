@@ -1,0 +1,135 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 23,
+    "slug": "fractal-voids",
+    "title": "Fractal Voids",
+    "entry": "index-kK3pWuF_.js",
+    "originalSha256": "906ba9d0d1cf18b2785fdc75587e1edcab5a595cf09d7d5c2397ac422deda379",
+    "readableFile": "readable/assets/index-kK3pWuF_.js",
+    "semanticFile": "semantic/assets/index-kK3pWuF_.js",
+    "semanticSha256": "8f28c1af366117e9b0030045748faec3f1b1b08fec74e48d0dc6160efbc2fee0"
+  },
+  "symbols": [
+    {
+      "raw": "o",
+      "semantic": "defineField",
+      "kind": "var",
+      "rawLine": 33,
+      "line": 36,
+      "refs": 114,
+      "originalLine": 9,
+      "originalColumn": 0,
+      "originalOffset": 519,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "zt",
+      "semantic": "FORM_DEFAULTS",
+      "kind": "var",
+      "rawLine": 95,
+      "line": 98,
+      "refs": 3,
+      "originalLine": 75,
+      "originalColumn": 0,
+      "originalOffset": 1387,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "ns",
+      "semantic": "FractalForm",
+      "kind": "class",
+      "rawLine": 148,
+      "line": 151,
+      "refs": 2,
+      "originalLine": 121,
+      "originalColumn": 0,
+      "originalOffset": 2460,
+      "role": "分形形状类"
+    },
+    {
+      "raw": "kt",
+      "semantic": "MATERIAL_PALETTES",
+      "kind": "var",
+      "rawLine": 1150,
+      "line": 1153,
+      "refs": 4,
+      "originalLine": 762,
+      "originalColumn": 0,
+      "originalOffset": 27587,
+      "role": "材质配色"
+    },
+    {
+      "raw": "gt",
+      "semantic": "MATERIAL_KEYS",
+      "kind": "var",
+      "rawLine": 1239,
+      "line": 1242,
+      "refs": 4,
+      "originalLine": 851,
+      "originalColumn": 0,
+      "originalOffset": 29569,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "X",
+      "semantic": "PORTAL_FORM",
+      "kind": "var",
+      "rawLine": 1241,
+      "line": 1244,
+      "refs": 7,
+      "originalLine": 853,
+      "originalColumn": 0,
+      "originalOffset": 29619,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Et",
+      "semantic": "FORM_PRESETS",
+      "kind": "var",
+      "rawLine": 1249,
+      "line": 1252,
+      "refs": 4,
+      "originalLine": 861,
+      "originalColumn": 0,
+      "originalOffset": 29734,
+      "role": "形状预设"
+    },
+    {
+      "raw": "rt",
+      "semantic": "LOOP_FORMS",
+      "kind": "var",
+      "rawLine": 1293,
+      "line": 1296,
+      "refs": 4,
+      "originalLine": 899,
+      "originalColumn": 0,
+      "originalOffset": 30246,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "tt",
+      "semantic": "hash3",
+      "kind": "function",
+      "rawLine": 1294,
+      "line": 1297,
+      "refs": 6,
+      "originalLine": 901,
+      "originalColumn": 0,
+      "originalOffset": 30290,
+      "role": "工具/更新函数"
+    },
+    {
+      "raw": "Ft",
+      "semantic": "cachedField",
+      "kind": "function",
+      "rawLine": 1299,
+      "line": 1302,
+      "refs": 3,
+      "originalLine": 906,
+      "originalColumn": 0,
+      "originalOffset": 30472,
+      "role": "工具/更新函数"
+    }
+  ]
+}

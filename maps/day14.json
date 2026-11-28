@@ -1,0 +1,81 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/flight-DKvlOcIt.js",
+  "originalSha256": "19915375c7d59fa5f962d2abf610d2cc3bff8f30857f9c0dd7c13d01c5ac1b23",
+  "readableFile": "readable/assets/flight-DKvlOcIt.js",
+  "semanticFile": "semantic/assets/flight-DKvlOcIt.js",
+  "semanticSha256": "3cd467b3c30d1f934710dbcd83aa8fb78cccc4dfbf6409a99766c3d4b2309170",
+  "symbols": [
+    {
+      "raw": "a",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 155,
+      "originalLine": 8,
+      "originalColumn": 4,
+      "readableLine": 18,
+      "semanticLine": 21
+    },
+    {
+      "raw": "u",
+      "semantic": "scaledColor",
+      "kind": "var",
+      "originalOffset": 829,
+      "originalLine": 57,
+      "originalColumn": 2,
+      "readableLine": 63,
+      "semanticLine": 66
+    },
+    {
+      "raw": "R",
+      "semantic": "sphericalDirection",
+      "kind": "var",
+      "originalOffset": 877,
+      "originalLine": 58,
+      "originalColumn": 2,
+      "readableLine": 64,
+      "semanticLine": 67
+    },
+    {
+      "raw": "M",
+      "semantic": "TIME_PRESETS",
+      "kind": "var",
+      "originalOffset": 967,
+      "originalLine": 59,
+      "originalColumn": 2,
+      "readableLine": 66,
+      "semanticLine": 69
+    },
+    {
+      "raw": "L",
+      "semantic": "TIME_INDEX",
+      "kind": "var",
+      "originalOffset": 2004,
+      "originalLine": 105,
+      "originalColumn": 2,
+      "readableLine": 117,
+      "semanticLine": 120
+    },
+    {
+      "raw": "_",
+      "semantic": "formatDistance",
+      "kind": "var",
+      "originalOffset": 15371,
+      "originalLine": 445,
+      "originalColumn": 6,
+      "readableLine": 661,
+      "semanticLine": 668
+    },
+    {
+      "raw": "St",
+      "semantic": "CloudFlightApp",
+      "kind": "function",
+      "originalOffset": 15845,
+      "originalLine": 468,
+      "originalColumn": 9,
+      "readableLine": 687,
+      "semanticLine": 695
+    }
+  ]
+}

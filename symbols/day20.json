@@ -1,0 +1,99 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 20,
+    "slug": "woodblock",
+    "title": "Thirty-six Views of a Patch of Earth",
+    "entry": "woodblock-BYJmqUnw.js",
+    "originalSha256": "d0d416a556056d53eadc59efcacb14f021df63bf8abda8de9e84cd3c85e1fa04",
+    "readableFile": "readable/assets/woodblock-BYJmqUnw.js",
+    "semanticFile": "semantic/assets/woodblock-BYJmqUnw.js",
+    "semanticSha256": "d3e45335ea91185786b960d8c1d69616b70ae121c8d8d3f14ceacab0f4d45780"
+  },
+  "symbols": [
+    {
+      "raw": "Z",
+      "semantic": "WOODBLOCK_HINTS",
+      "kind": "var",
+      "rawLine": 40,
+      "line": 43,
+      "refs": 1,
+      "originalLine": 38,
+      "originalColumn": 0,
+      "originalOffset": 682,
+      "role": "木刻操作提示"
+    },
+    {
+      "raw": "J",
+      "semantic": "TOUR_CAPTION",
+      "kind": "var",
+      "rawLine": 61,
+      "line": 64,
+      "refs": 1,
+      "originalLine": 54,
+      "originalColumn": 0,
+      "originalOffset": 968,
+      "role": "导览字幕"
+    },
+    {
+      "raw": "X",
+      "semantic": "ABOUT_CONTENT",
+      "kind": "var",
+      "rawLine": 62,
+      "line": 66,
+      "refs": 1,
+      "originalLine": 55,
+      "originalColumn": 0,
+      "originalOffset": 1040,
+      "role": "说明内容"
+    },
+    {
+      "raw": "ee",
+      "semantic": "TITLE",
+      "kind": "var",
+      "rawLine": 220,
+      "line": 224,
+      "refs": 1,
+      "originalLine": 140,
+      "originalColumn": 0,
+      "originalOffset": 5370,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "te",
+      "semantic": "TOUR_ICON",
+      "kind": "var",
+      "rawLine": 221,
+      "line": 225,
+      "refs": 1,
+      "originalLine": 141,
+      "originalColumn": 0,
+      "originalOffset": 5417,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "E",
+      "semantic": "readSeed",
+      "kind": "function",
+      "rawLine": 227,
+      "line": 231,
+      "refs": 2,
+      "originalLine": 148,
+      "originalColumn": 0,
+      "originalOffset": 5528,
+      "role": "工具/更新函数"
+    },
+    {
+      "raw": "fe",
+      "semantic": "WoodblockApp",
+      "kind": "function",
+      "rawLine": 235,
+      "line": 239,
+      "refs": 1,
+      "originalLine": 153,
+      "originalColumn": 0,
+      "originalOffset": 5662,
+      "role": "应用入口"
+    }
+  ]
+}

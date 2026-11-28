@@ -1,0 +1,183 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 19,
+    "slug": "patch-of-earth",
+    "title": "A Patch of Earth",
+    "entry": "index-AKKK5Nok.js",
+    "originalSha256": "a7f504bd73240f79084296004ca8d67ff2cd792e68b589ff40ab42edce0999c1",
+    "readableFile": "readable/assets/index-AKKK5Nok.js",
+    "semanticFile": "semantic/assets/index-AKKK5Nok.js",
+    "semanticSha256": "cc297ed1282bb7b3ed15602b3029658790df698816c49cb3aea99b020e073eab"
+  },
+  "symbols": [
+    {
+      "raw": "g",
+      "semantic": "defineField",
+      "kind": "var",
+      "rawLine": 44,
+      "line": 47,
+      "refs": 303,
+      "originalLine": 9,
+      "originalColumn": 0,
+      "originalOffset": 864,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "wt",
+      "semantic": "HS_INSTRUMENTS_EVENT",
+      "kind": "var",
+      "rawLine": 1395,
+      "line": 1398,
+      "refs": 5,
+      "originalLine": 1036,
+      "originalColumn": 0,
+      "originalOffset": 28166,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "oe",
+      "semantic": "FIXED_STEP",
+      "kind": "var",
+      "rawLine": 1940,
+      "line": 1943,
+      "refs": 12,
+      "originalLine": 1491,
+      "originalColumn": 0,
+      "originalOffset": 41424,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Oe",
+      "semantic": "DEGREES",
+      "kind": "var",
+      "rawLine": 2037,
+      "line": 2040,
+      "refs": 5,
+      "originalLine": 1538,
+      "originalColumn": 0,
+      "originalOffset": 43001,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Me",
+      "semantic": "HOURS_PER_DAY",
+      "kind": "var",
+      "rawLine": 2038,
+      "line": 2041,
+      "refs": 7,
+      "originalLine": 1539,
+      "originalColumn": 0,
+      "originalOffset": 43023,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "ee",
+      "semantic": "MINUTES_PER_MONTH",
+      "kind": "var",
+      "rawLine": 2039,
+      "line": 2042,
+      "refs": 15,
+      "originalLine": 1540,
+      "originalColumn": 0,
+      "originalOffset": 43034,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "ft",
+      "semantic": "TIME_RINGS",
+      "kind": "var",
+      "rawLine": 2040,
+      "line": 2043,
+      "refs": 4,
+      "originalLine": 1541,
+      "originalColumn": 0,
+      "originalOffset": 43050,
+      "role": "时间环"
+    },
+    {
+      "raw": "U",
+      "semantic": "formatCoordinate",
+      "kind": "var",
+      "rawLine": 2077,
+      "line": 2080,
+      "refs": 22,
+      "originalLine": 1574,
+      "originalColumn": 0,
+      "originalOffset": 43563,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "I",
+      "semantic": "createSvgElement",
+      "kind": "var",
+      "rawLine": 3440,
+      "line": 3461,
+      "refs": 39,
+      "originalLine": 2478,
+      "originalColumn": 0,
+      "originalOffset": 75618,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "B",
+      "semantic": "LONGITUDE",
+      "kind": "var",
+      "rawLine": 4357,
+      "line": 4378,
+      "refs": 30,
+      "originalLine": 2988,
+      "originalColumn": 0,
+      "originalOffset": 94386,
+      "role": "默认经度"
+    },
+    {
+      "raw": "le",
+      "semantic": "HOMESTEAD_TABLE",
+      "kind": "var",
+      "rawLine": 8308,
+      "line": 8344,
+      "refs": 11,
+      "originalLine": 5490,
+      "originalColumn": 0,
+      "originalOffset": 179128,
+      "role": "家园/站点表"
+    },
+    {
+      "raw": "fe",
+      "semantic": "formatDuration",
+      "kind": "var",
+      "rawLine": 10992,
+      "line": 11029,
+      "refs": 9,
+      "originalLine": 7597,
+      "originalColumn": 0,
+      "originalOffset": 238792,
+      "role": "时长格式化"
+    },
+    {
+      "raw": "q",
+      "semantic": "AppError",
+      "kind": "class",
+      "rawLine": 12478,
+      "line": 12515,
+      "refs": 22,
+      "originalLine": 8475,
+      "originalColumn": 0,
+      "originalOffset": 269584,
+      "role": "场景/状态类"
+    },
+    {
+      "raw": "ae",
+      "semantic": "getStorage",
+      "kind": "function",
+      "rawLine": 13101,
+      "line": 13138,
+      "refs": 13,
+      "originalLine": 8918,
+      "originalColumn": 0,
+      "originalOffset": 281190,
+      "role": "工具/更新函数"
+    }
+  ]
+}

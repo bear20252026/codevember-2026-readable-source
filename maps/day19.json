@@ -1,0 +1,151 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/index-AKKK5Nok.js",
+  "originalSha256": "a7f504bd73240f79084296004ca8d67ff2cd792e68b589ff40ab42edce0999c1",
+  "readableFile": "readable/assets/index-AKKK5Nok.js",
+  "semanticFile": "semantic/assets/index-AKKK5Nok.js",
+  "semanticSha256": "cc297ed1282bb7b3ed15602b3029658790df698816c49cb3aea99b020e073eab",
+  "symbols": [
+    {
+      "raw": "g",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 868,
+      "originalLine": 9,
+      "originalColumn": 4,
+      "readableLine": 44,
+      "semanticLine": 47
+    },
+    {
+      "raw": "wt",
+      "semantic": "HS_INSTRUMENTS_EVENT",
+      "kind": "var",
+      "originalOffset": 28168,
+      "originalLine": 1036,
+      "originalColumn": 2,
+      "readableLine": 1395,
+      "semanticLine": 1398
+    },
+    {
+      "raw": "oe",
+      "semantic": "FIXED_STEP",
+      "kind": "var",
+      "originalOffset": 41426,
+      "originalLine": 1491,
+      "originalColumn": 2,
+      "readableLine": 1940,
+      "semanticLine": 1943
+    },
+    {
+      "raw": "Oe",
+      "semantic": "DEGREES",
+      "kind": "var",
+      "originalOffset": 43003,
+      "originalLine": 1538,
+      "originalColumn": 2,
+      "readableLine": 2037,
+      "semanticLine": 2040
+    },
+    {
+      "raw": "Me",
+      "semantic": "HOURS_PER_DAY",
+      "kind": "var",
+      "originalOffset": 43025,
+      "originalLine": 1539,
+      "originalColumn": 2,
+      "readableLine": 2038,
+      "semanticLine": 2041
+    },
+    {
+      "raw": "ee",
+      "semantic": "MINUTES_PER_MONTH",
+      "kind": "var",
+      "originalOffset": 43036,
+      "originalLine": 1540,
+      "originalColumn": 2,
+      "readableLine": 2039,
+      "semanticLine": 2042
+    },
+    {
+      "raw": "ft",
+      "semantic": "TIME_RINGS",
+      "kind": "var",
+      "originalOffset": 43052,
+      "originalLine": 1541,
+      "originalColumn": 2,
+      "readableLine": 2040,
+      "semanticLine": 2043
+    },
+    {
+      "raw": "U",
+      "semantic": "formatCoordinate",
+      "kind": "var",
+      "originalOffset": 43565,
+      "originalLine": 1574,
+      "originalColumn": 2,
+      "readableLine": 2077,
+      "semanticLine": 2080
+    },
+    {
+      "raw": "I",
+      "semantic": "createSvgElement",
+      "kind": "var",
+      "originalOffset": 75620,
+      "originalLine": 2478,
+      "originalColumn": 2,
+      "readableLine": 3440,
+      "semanticLine": 3461
+    },
+    {
+      "raw": "B",
+      "semantic": "LONGITUDE",
+      "kind": "var",
+      "originalOffset": 94392,
+      "originalLine": 2988,
+      "originalColumn": 6,
+      "readableLine": 4357,
+      "semanticLine": 4378
+    },
+    {
+      "raw": "le",
+      "semantic": "HOMESTEAD_TABLE",
+      "kind": "var",
+      "originalOffset": 179134,
+      "originalLine": 5490,
+      "originalColumn": 6,
+      "readableLine": 8308,
+      "semanticLine": 8344
+    },
+    {
+      "raw": "fe",
+      "semantic": "formatDuration",
+      "kind": "var",
+      "originalOffset": 238794,
+      "originalLine": 7597,
+      "originalColumn": 2,
+      "readableLine": 10992,
+      "semanticLine": 11029
+    },
+    {
+      "raw": "q",
+      "semantic": "AppError",
+      "kind": "class",
+      "originalOffset": 269590,
+      "originalLine": 8475,
+      "originalColumn": 6,
+      "readableLine": 12478,
+      "semanticLine": 12515
+    },
+    {
+      "raw": "ae",
+      "semantic": "getStorage",
+      "kind": "function",
+      "originalOffset": 281199,
+      "originalLine": 8918,
+      "originalColumn": 9,
+      "readableLine": 13101,
+      "semanticLine": 13138
+    }
+  ]
+}

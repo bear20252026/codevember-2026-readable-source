@@ -1,0 +1,101 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/orrery-jIcW9b8l.js",
+  "originalSha256": "60c6c166c10f050e929157fd9da45398d4974d75a6b530d2336ee5aaff62a4de",
+  "readableFile": "readable/assets/orrery-jIcW9b8l.js",
+  "semanticFile": "semantic/assets/orrery-jIcW9b8l.js",
+  "semanticSha256": "1c88eb46cf6d6684a78f3cae232084fe97b5af6b3b9aaa87492e82588f879959",
+  "symbols": [
+    {
+      "raw": "R",
+      "semantic": "nativeDefineProperty",
+      "kind": "var",
+      "originalOffset": 4,
+      "originalLine": 1,
+      "originalColumn": 4,
+      "readableLine": 8,
+      "semanticLine": 11
+    },
+    {
+      "raw": "z",
+      "semantic": "definePropertyValue",
+      "kind": "var",
+      "originalOffset": 35,
+      "originalLine": 2,
+      "originalColumn": 4,
+      "readableLine": 9,
+      "semanticLine": 12
+    },
+    {
+      "raw": "f",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 155,
+      "originalLine": 8,
+      "originalColumn": 4,
+      "readableLine": 18,
+      "semanticLine": 21
+    },
+    {
+      "raw": "W",
+      "semantic": "ORBIT_FRAME",
+      "kind": "var",
+      "originalOffset": 724,
+      "originalLine": 46,
+      "originalColumn": 6,
+      "readableLine": 44,
+      "semanticLine": 48
+    },
+    {
+      "raw": "ot",
+      "semantic": "OrreryScene",
+      "kind": "class",
+      "originalOffset": 814,
+      "originalLine": 52,
+      "originalColumn": 6,
+      "readableLine": 50,
+      "semanticLine": 54
+    },
+    {
+      "raw": "nt",
+      "semantic": "orbitRing",
+      "kind": "function",
+      "originalOffset": 7400,
+      "originalLine": 243,
+      "originalColumn": 9,
+      "readableLine": 331,
+      "semanticLine": 335
+    },
+    {
+      "raw": "at",
+      "semantic": "formatCount",
+      "kind": "var",
+      "originalOffset": 7773,
+      "originalLine": 262,
+      "originalColumn": 6,
+      "readableLine": 350,
+      "semanticLine": 354
+    },
+    {
+      "raw": "it",
+      "semantic": "ORBIT_HINTS",
+      "kind": "var",
+      "originalOffset": 7824,
+      "originalLine": 263,
+      "originalColumn": 2,
+      "readableLine": 351,
+      "semanticLine": 355
+    },
+    {
+      "raw": "ut",
+      "semantic": "OrreryApp",
+      "kind": "function",
+      "originalOffset": 8138,
+      "originalLine": 283,
+      "originalColumn": 9,
+      "readableLine": 377,
+      "semanticLine": 381
+    }
+  ]
+}

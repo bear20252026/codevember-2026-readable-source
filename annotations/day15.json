@@ -1,0 +1,139 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 15,
+    "slug": "kitten",
+    "title": "Kitten in the grass",
+    "entry": "kitten-CDE4a3S-.js",
+    "originalSha256": "b30913a96d4b06dafa082f11e276f13323ab3e2d40788016195bc21d46444d98",
+    "readableFile": "readable/assets/kitten-CDE4a3S-.js",
+    "semanticFile": "semantic/assets/kitten-CDE4a3S-.js",
+    "semanticSha256": "926cfe3fac5e7afcc6ad151d1f8e6e3fa2a5c32c69a88f572a9f9a319a6e2f0b",
+    "semanticLines": 3857,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "Kitten in the grass 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "KittenApp",
+          "line": 3810,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "ENVIRONMENT",
+          "line": 101,
+          "what": "草地环境、猫骨骼和姿态"
+        },
+        {
+          "symbol": "APERTURE_PRESETS",
+          "line": 3548,
+          "what": "景深/光圈和画面调色"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "KittenApp",
+      "raw": "ro",
+      "kind": "function",
+      "line": 3810,
+      "role": "应用入口",
+      "calls": [
+        "Yn",
+        "Js",
+        "jn",
+        "Xn",
+        "Oe"
+      ],
+      "calledBy": [],
+      "visual": "",
+      "evidence": "顶层 function，L3810，被引用 1 次"
+    },
+    {
+      "name": "ENVIRONMENT",
+      "raw": "D",
+      "kind": "var",
+      "line": 101,
+      "role": "草地环境",
+      "calls": [
+        "color"
+      ],
+      "calledBy": [
+        "$s",
+        "cs",
+        "fs",
+        "hn",
+        "dn"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L101，被引用 51 次"
+    },
+    {
+      "name": "SKELETON",
+      "raw": "Ne",
+      "kind": "var",
+      "line": 995,
+      "role": "猫骨骼",
+      "calls": [
+        "offsetPoint",
+        "dt",
+        "Et"
+      ],
+      "calledBy": [
+        "Ss",
+        "ne"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L995，被引用 2 次"
+    },
+    {
+      "name": "APERTURE_PRESETS",
+      "raw": "te",
+      "kind": "var",
+      "line": 3548,
+      "role": "光圈/景深预设",
+      "calls": [],
+      "calledBy": [
+        "so",
+        "APERTURE_NAMES"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3548，被引用 3 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "猫/草地",
+      "line": 101,
+      "symbols": [
+        "ENVIRONMENT",
+        "SKELETON"
+      ],
+      "what": "草地环境、猫骨骼和姿态"
+    },
+    {
+      "part": "镜头",
+      "line": 3548,
+      "symbols": [
+        "APERTURE_PRESETS"
+      ],
+      "what": "景深/光圈和画面调色"
+    }
+  ],
+  "events": [],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

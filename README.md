@@ -9,10 +9,10 @@ Karim Beyrouti 的 Codevember 2026 没有公开 `.ts` 源码，也没有附带 s
 - `pretty/assets/`：原文件只做 Prettier 格式化（换行、缩进），语义不变。
 - `readable/assets/`：用 Webcrack 做反混淆与结构恢复，供阅读；不是运行时替代品。
 - `semantic/assets/`：16 件作品的语义命名层，共 243 个顶层别名，局部短名不动；映射见 `semantic/NAMES.md`。
-- `symbols/day17.json`：Day17 的符号表，记录原名、语义名、类型、行号、引用数、角色。
-- `annotations/day17.json`：Day17 的只读解读层，记录运行流程、调用链、画面映射和事件。
-- `maps/day17.json`：符号级回溯源，把 65 个顶层符号映射回原构建的字节位置（不是完整 token source map）。
-- `index.html`：代码浏览器，左“仅格式化”、右“反混淆”；16 件入口都可切到“语义命名”，Day17 还可切到“解读模式”。
+- `symbols/day11.json` … `symbols/day26.json`：16 件的顶层符号表，记录原名、语义名、类型、行号、引用数。
+- `annotations/day11.json` … `annotations/day26.json`：16 件的只读解读层，记录流程、调用链、画面映射和可自动抽取的事件。
+- `maps/day11.json` … `maps/day26.json`：16 件的符号级回溯源，把顶层符号映射回原构建的字节位置（不是完整 token source map）。
+- `index.html`：代码浏览器，左“仅格式化”、右“反混淆”；16 件入口都可切到“语义命名”和“解读模式”。
 
 ## 可读性分级
 
@@ -22,11 +22,12 @@ Karim Beyrouti 的 Codevember 2026 没有公开 `.ts` 源码，也没有附带 s
 | `pretty/` | 只换行/缩进 | 看文件结构、搜索代码 |
 | `readable/` | Webcrack 自动反混淆 | 读组件/类/函数边界 |
 | `semantic/` | 16 件共加 243 个顶层别名 | 找主状态、物理参数、时间预设 |
-| `annotations/` | Day17 只读注释，不改源码 | 看启动/输入/每帧/太空/UI 流程 |
-| `maps/` | Day17 符号级字节回溯 | 从语义名查回原构建位置 |
+| `annotations/` | 16 件只读注释，不改源码 | 看入口/主类/配置与关键画面 |
+| `maps/` | 16 件符号级字节回溯 | 从语义名查回原构建位置 |
 
-`semantic/` 不是完整可编辑版：函数内部仍是 `l/t/s` 这类编译名，也没有类型与注释。Day17 的 `annotations/` 是可丢弃的解读层，不进入运行时。
+`semantic/` 不是完整可编辑版：函数内部仍是 `l/t/s` 这类编译名，也没有类型与注释。`annotations/` 是可丢弃的解读层，不进入运行时。
 它的作用是先把入口和关键对象叫出名字，再决定要不要往下逐函数命名。解读模式只读 `annotations/`，不修改 `originals/`、`pretty/` 或 `readable/`。
+Day17 保留人工深注释；其余 15 件是同一 schema 的顶层自动骨架，已带真实调用边和画面映射，尚未逐函数深注。
 
 ## 先说明边界
 

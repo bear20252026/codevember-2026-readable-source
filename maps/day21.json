@@ -1,0 +1,161 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/theatre-3rq4-fYN.js",
+  "originalSha256": "133715df95496c9c805c23b0a58c147d28f20e4c6fa82bc14b8b8950dc346c22",
+  "readableFile": "readable/assets/theatre-3rq4-fYN.js",
+  "semanticFile": "semantic/assets/theatre-3rq4-fYN.js",
+  "semanticSha256": "50438b8b9ce47f36b007d58754b120e451e8536ce9f520e134f22d0b700e2f3e",
+  "symbols": [
+    {
+      "raw": "w",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 158,
+      "originalLine": 8,
+      "originalColumn": 4,
+      "readableLine": 18,
+      "semanticLine": 21
+    },
+    {
+      "raw": "kt",
+      "semantic": "GATE_WIDTH",
+      "kind": "var",
+      "originalOffset": 1611,
+      "originalLine": 100,
+      "originalColumn": 2,
+      "readableLine": 100,
+      "semanticLine": 103
+    },
+    {
+      "raw": "Oe",
+      "semantic": "GATE_HEIGHT",
+      "kind": "var",
+      "originalOffset": 1622,
+      "originalLine": 101,
+      "originalColumn": 2,
+      "readableLine": 101,
+      "semanticLine": 104
+    },
+    {
+      "raw": "Ae",
+      "semantic": "GATE_DEPTH",
+      "kind": "var",
+      "originalOffset": 1635,
+      "originalLine": 102,
+      "originalColumn": 2,
+      "readableLine": 102,
+      "semanticLine": 105
+    },
+    {
+      "raw": "Ce",
+      "semantic": "GATE_SKEW",
+      "kind": "var",
+      "originalOffset": 1660,
+      "originalLine": 104,
+      "originalColumn": 2,
+      "readableLine": 104,
+      "semanticLine": 107
+    },
+    {
+      "raw": "_e",
+      "semantic": "GATE_LIFT",
+      "kind": "var",
+      "originalOffset": 1673,
+      "originalLine": 105,
+      "originalColumn": 2,
+      "readableLine": 105,
+      "semanticLine": 108
+    },
+    {
+      "raw": "Lt",
+      "semantic": "CHAPTER_IDS",
+      "kind": "var",
+      "originalOffset": 22888,
+      "originalLine": 771,
+      "originalColumn": 6,
+      "readableLine": 1083,
+      "semanticLine": 1086
+    },
+    {
+      "raw": "ft",
+      "semantic": "sinCos",
+      "kind": "var",
+      "originalOffset": 23221,
+      "originalLine": 782,
+      "originalColumn": 6,
+      "readableLine": 1095,
+      "semanticLine": 1105
+    },
+    {
+      "raw": "U",
+      "semantic": "DEGREES",
+      "kind": "var",
+      "originalOffset": 38110,
+      "originalLine": 1301,
+      "originalColumn": 6,
+      "readableLine": 1803,
+      "semanticLine": 1813
+    },
+    {
+      "raw": "lt",
+      "semantic": "smootherstep",
+      "kind": "var",
+      "originalOffset": 38623,
+      "originalLine": 1331,
+      "originalColumn": 2,
+      "readableLine": 1833,
+      "semanticLine": 1843
+    },
+    {
+      "raw": "ee",
+      "semantic": "CHAPTER_ICON",
+      "kind": "var",
+      "originalOffset": 96064,
+      "originalLine": 2872,
+      "originalColumn": 2,
+      "readableLine": 4418,
+      "semanticLine": 4428
+    },
+    {
+      "raw": "Te",
+      "semantic": "TITLE",
+      "kind": "var",
+      "originalOffset": 97943,
+      "originalLine": 2948,
+      "originalColumn": 6,
+      "readableLine": 4508,
+      "semanticLine": 4518
+    },
+    {
+      "raw": "Ht",
+      "semantic": "HAS_HOVER",
+      "kind": "var",
+      "originalOffset": 97966,
+      "originalLine": 2949,
+      "originalColumn": 2,
+      "readableLine": 4509,
+      "semanticLine": 4519
+    },
+    {
+      "raw": "Ee",
+      "semantic": "readSeed",
+      "kind": "function",
+      "originalOffset": 98095,
+      "originalLine": 2955,
+      "originalColumn": 9,
+      "readableLine": 4515,
+      "semanticLine": 4525
+    },
+    {
+      "raw": "Nn",
+      "semantic": "MoebiusApp",
+      "kind": "function",
+      "originalOffset": 98390,
+      "originalLine": 2966,
+      "originalColumn": 9,
+      "readableLine": 4532,
+      "semanticLine": 4542
+    }
+  ]
+}

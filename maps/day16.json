@@ -1,0 +1,151 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/homesteads-Cfc_LU65.js",
+  "originalSha256": "cbd58f44a9fd4aee02ee8a267aedc794e92d2b1858106c087dc55d4d2cfddb6e",
+  "readableFile": "readable/assets/homesteads-Cfc_LU65.js",
+  "semanticFile": "semantic/assets/homesteads-Cfc_LU65.js",
+  "semanticSha256": "679b9fb424563170ae52574ed3493ecd8d047e5b6df4638067369d8137f62651",
+  "symbols": [
+    {
+      "raw": "u",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 475,
+      "originalLine": 9,
+      "originalColumn": 4,
+      "readableLine": 31,
+      "semanticLine": 34
+    },
+    {
+      "raw": "F",
+      "semantic": "CAMERA_FOCUS",
+      "kind": "var",
+      "originalOffset": 1988,
+      "originalLine": 97,
+      "originalColumn": 6,
+      "readableLine": 122,
+      "semanticLine": 125
+    },
+    {
+      "raw": "G",
+      "semantic": "TIME_PRESETS",
+      "kind": "var",
+      "originalOffset": 2041,
+      "originalLine": 101,
+      "originalColumn": 2,
+      "readableLine": 126,
+      "semanticLine": 129
+    },
+    {
+      "raw": "D",
+      "semantic": "WEATHER_PRESETS",
+      "kind": "var",
+      "originalOffset": 2198,
+      "originalLine": 114,
+      "originalColumn": 2,
+      "readableLine": 144,
+      "semanticLine": 147
+    },
+    {
+      "raw": "N",
+      "semantic": "DEVICE",
+      "kind": "var",
+      "originalOffset": 2326,
+      "originalLine": 124,
+      "originalColumn": 2,
+      "readableLine": 158,
+      "semanticLine": 161
+    },
+    {
+      "raw": "ys",
+      "semantic": "NIGHT_SKY",
+      "kind": "var",
+      "originalOffset": 2358,
+      "originalLine": 126,
+      "originalColumn": 2,
+      "readableLine": 160,
+      "semanticLine": 163
+    },
+    {
+      "raw": "L",
+      "semantic": "smoothstep",
+      "kind": "var",
+      "originalOffset": 2633,
+      "originalLine": 135,
+      "originalColumn": 6,
+      "readableLine": 168,
+      "semanticLine": 177
+    },
+    {
+      "raw": "$",
+      "semantic": "REDUCED_MOTION",
+      "kind": "var",
+      "originalOffset": 2904,
+      "originalLine": 148,
+      "originalColumn": 2,
+      "readableLine": 181,
+      "semanticLine": 190
+    },
+    {
+      "raw": "V",
+      "semantic": "easeInOut",
+      "kind": "var",
+      "originalOffset": 2993,
+      "originalLine": 149,
+      "originalColumn": 2,
+      "readableLine": 184,
+      "semanticLine": 193
+    },
+    {
+      "raw": "K",
+      "semantic": "SMOKE_PUFFS",
+      "kind": "var",
+      "originalOffset": 4756,
+      "originalLine": 206,
+      "originalColumn": 2,
+      "readableLine": 267,
+      "semanticLine": 277
+    },
+    {
+      "raw": "gs",
+      "semantic": "FLIES_COUNT",
+      "kind": "var",
+      "originalOffset": 4783,
+      "originalLine": 208,
+      "originalColumn": 2,
+      "readableLine": 269,
+      "semanticLine": 279
+    },
+    {
+      "raw": "R",
+      "semantic": "HAS_WEBGPU",
+      "kind": "var",
+      "originalOffset": 4794,
+      "originalLine": 209,
+      "originalColumn": 2,
+      "readableLine": 270,
+      "semanticLine": 280
+    },
+    {
+      "raw": "Ms",
+      "semantic": "CLOUD_STORAGE_KEY",
+      "kind": "var",
+      "originalOffset": 26367,
+      "originalLine": 739,
+      "originalColumn": 2,
+      "readableLine": 1231,
+      "semanticLine": 1247
+    },
+    {
+      "raw": "It",
+      "semantic": "HomesteadsApp",
+      "kind": "function",
+      "originalOffset": 28656,
+      "originalLine": 855,
+      "originalColumn": 9,
+      "readableLine": 1365,
+      "semanticLine": 1383
+    }
+  ]
+}

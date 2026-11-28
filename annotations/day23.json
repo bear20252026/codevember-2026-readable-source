@@ -1,0 +1,152 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 23,
+    "slug": "fractal-voids",
+    "title": "Fractal Voids",
+    "entry": "index-kK3pWuF_.js",
+    "originalSha256": "906ba9d0d1cf18b2785fdc75587e1edcab5a595cf09d7d5c2397ac422deda379",
+    "readableFile": "readable/assets/index-kK3pWuF_.js",
+    "semanticFile": "semantic/assets/index-kK3pWuF_.js",
+    "semanticSha256": "8f28c1af366117e9b0030045748faec3f1b1b08fec74e48d0dc6160efbc2fee0",
+    "semanticLines": 1956,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "Fractal Voids 的顶层解读骨架：主类、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "main",
+      "title": "主场景 / 状态",
+      "steps": [
+        {
+          "symbol": "FractalForm",
+          "line": 151,
+          "what": "主类/状态容器；承载画面更新与交互。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "FractalForm",
+          "line": 151,
+          "what": "空洞形状与预设"
+        },
+        {
+          "symbol": "MATERIAL_PALETTES",
+          "line": 1153,
+          "what": "材质配色"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "FractalForm",
+      "raw": "ns",
+      "kind": "class",
+      "line": 151,
+      "role": "分形形状类",
+      "calls": [
+        "defineField",
+        "FORM_DEFAULTS",
+        "Ct"
+      ],
+      "calledBy": [
+        "Jt",
+        "ze"
+      ],
+      "visual": "",
+      "evidence": "顶层 class，L151，被引用 2 次"
+    },
+    {
+      "name": "FORM_PRESETS",
+      "raw": "Et",
+      "kind": "var",
+      "line": 1252,
+      "role": "形状预设",
+      "calls": [
+        "PORTAL_FORM"
+      ],
+      "calledBy": [
+        "LOOP_FORMS",
+        "he",
+        "ze"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1252，被引用 4 次"
+    },
+    {
+      "name": "MATERIAL_PALETTES",
+      "raw": "kt",
+      "kind": "var",
+      "line": 1153,
+      "role": "材质配色",
+      "calls": [],
+      "calledBy": [
+        "ze",
+        "Ve"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1153，被引用 4 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "分形/形状",
+      "line": 151,
+      "symbols": [
+        "FractalForm",
+        "FORM_PRESETS"
+      ],
+      "what": "空洞形状与预设"
+    },
+    {
+      "part": "材质",
+      "line": 1153,
+      "symbols": [
+        "MATERIAL_PALETTES"
+      ],
+      "what": "材质配色"
+    }
+  ],
+  "events": [
+    {
+      "event": "pointerdown",
+      "handler": "h",
+      "effect": "指针/拖拽交互",
+      "line": 1554
+    },
+    {
+      "event": "pointermove",
+      "handler": "r",
+      "effect": "指针/拖拽交互",
+      "line": 1555
+    },
+    {
+      "event": "pointerup",
+      "handler": "d",
+      "effect": "指针/拖拽交互",
+      "line": 1556
+    },
+    {
+      "event": "pointercancel",
+      "handler": "d",
+      "effect": "指针/拖拽交互",
+      "line": 1557
+    },
+    {
+      "event": "wheel",
+      "handler": "c",
+      "effect": "滚轮/缩放",
+      "line": 1558
+    }
+  ],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "入口模块不是页面外壳；它导出共享工具/数据，页面装配在相邻模块。这里只解读入口模块。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

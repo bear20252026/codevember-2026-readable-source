@@ -1,0 +1,135 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 26,
+    "slug": "babel-beacon",
+    "title": "The Babel Beacon",
+    "entry": "index-WW-9L0ZL.js",
+    "originalSha256": "229897c7ff2614e6f8f0d9b65c8829ae764db0f59267be3d9aa5e72a5803488b",
+    "readableFile": "readable/assets/index-WW-9L0ZL.js",
+    "semanticFile": "semantic/assets/index-WW-9L0ZL.js",
+    "semanticSha256": "51a9f065473d7872c21f977646ff9514216fe750c488a33a4a9f2821ebf2eb95"
+  },
+  "symbols": [
+    {
+      "raw": "d",
+      "semantic": "defineField",
+      "kind": "var",
+      "rawLine": 35,
+      "line": 38,
+      "refs": 305,
+      "originalLine": 9,
+      "originalColumn": 0,
+      "originalOffset": 580,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "j",
+      "semantic": "CORE_CONFIG",
+      "kind": "var",
+      "rawLine": 241,
+      "line": 244,
+      "refs": 33,
+      "originalLine": 194,
+      "originalColumn": 0,
+      "originalOffset": 5465,
+      "role": "核心几何"
+    },
+    {
+      "raw": "F",
+      "semantic": "TOWER_CONFIG",
+      "kind": "var",
+      "rawLine": 258,
+      "line": 261,
+      "refs": 55,
+      "originalLine": 211,
+      "originalColumn": 0,
+      "originalOffset": 5777,
+      "role": "塔体几何"
+    },
+    {
+      "raw": "ls",
+      "semantic": "HELIX_CONFIG",
+      "kind": "var",
+      "rawLine": 264,
+      "line": 267,
+      "refs": 9,
+      "originalLine": 217,
+      "originalColumn": 0,
+      "originalOffset": 5868,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Io",
+      "semantic": "WINDOW_LABELS",
+      "kind": "var",
+      "rawLine": 400,
+      "line": 406,
+      "refs": 2,
+      "originalLine": 338,
+      "originalColumn": 0,
+      "originalOffset": 9067,
+      "role": "窗格标签"
+    },
+    {
+      "raw": "mt",
+      "semantic": "MATERIAL_A",
+      "kind": "var",
+      "rawLine": 6390,
+      "line": 6405,
+      "refs": 18,
+      "originalLine": 4918,
+      "originalColumn": 0,
+      "originalOffset": 164225,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "pt",
+      "semantic": "MATERIAL_B",
+      "kind": "var",
+      "rawLine": 6395,
+      "line": 6410,
+      "refs": 18,
+      "originalLine": 4923,
+      "originalColumn": 0,
+      "originalOffset": 164318,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "xt",
+      "semantic": "AttractorPoint",
+      "kind": "class",
+      "rawLine": 6452,
+      "line": 6467,
+      "refs": 17,
+      "originalLine": 4980,
+      "originalColumn": 0,
+      "originalOffset": 165289,
+      "role": "场景/状态类"
+    },
+    {
+      "raw": "Wn",
+      "semantic": "VILLAGE_TYPES",
+      "kind": "var",
+      "rawLine": 7667,
+      "line": 7720,
+      "refs": 4,
+      "originalLine": 5775,
+      "originalColumn": 0,
+      "originalOffset": 194071,
+      "role": "村落类型"
+    },
+    {
+      "raw": "nu",
+      "semantic": "BabelBeaconApp",
+      "kind": "function",
+      "rawLine": 8949,
+      "line": 9004,
+      "refs": 1,
+      "originalLine": 6734,
+      "originalColumn": 0,
+      "originalOffset": 228380,
+      "role": "应用入口"
+    }
+  ]
+}

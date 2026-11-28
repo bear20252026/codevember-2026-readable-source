@@ -1,0 +1,99 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 14,
+    "slug": "flight",
+    "title": "Cloud flight",
+    "entry": "flight-DKvlOcIt.js",
+    "originalSha256": "19915375c7d59fa5f962d2abf610d2cc3bff8f30857f9c0dd7c13d01c5ac1b23",
+    "readableFile": "readable/assets/flight-DKvlOcIt.js",
+    "semanticFile": "semantic/assets/flight-DKvlOcIt.js",
+    "semanticSha256": "3cd467b3c30d1f934710dbcd83aa8fb78cccc4dfbf6409a99766c3d4b2309170"
+  },
+  "symbols": [
+    {
+      "raw": "a",
+      "semantic": "defineField",
+      "kind": "var",
+      "rawLine": 18,
+      "line": 21,
+      "refs": 39,
+      "originalLine": 8,
+      "originalColumn": 0,
+      "originalOffset": 151,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "u",
+      "semantic": "scaledColor",
+      "kind": "var",
+      "rawLine": 63,
+      "line": 66,
+      "refs": 24,
+      "originalLine": 57,
+      "originalColumn": 0,
+      "originalOffset": 827,
+      "role": "颜色缩放"
+    },
+    {
+      "raw": "R",
+      "semantic": "sphericalDirection",
+      "kind": "var",
+      "rawLine": 64,
+      "line": 67,
+      "refs": 4,
+      "originalLine": 58,
+      "originalColumn": 0,
+      "originalOffset": 875,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "M",
+      "semantic": "TIME_PRESETS",
+      "kind": "var",
+      "rawLine": 66,
+      "line": 69,
+      "refs": 7,
+      "originalLine": 59,
+      "originalColumn": 0,
+      "originalOffset": 965,
+      "role": "时间预设"
+    },
+    {
+      "raw": "L",
+      "semantic": "TIME_INDEX",
+      "kind": "var",
+      "rawLine": 117,
+      "line": 120,
+      "refs": 5,
+      "originalLine": 105,
+      "originalColumn": 0,
+      "originalOffset": 2002,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "_",
+      "semantic": "formatDistance",
+      "kind": "var",
+      "rawLine": 661,
+      "line": 668,
+      "refs": 2,
+      "originalLine": 445,
+      "originalColumn": 0,
+      "originalOffset": 15365,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "St",
+      "semantic": "CloudFlightApp",
+      "kind": "function",
+      "rawLine": 687,
+      "line": 695,
+      "refs": 1,
+      "originalLine": 468,
+      "originalColumn": 0,
+      "originalOffset": 15836,
+      "role": "应用入口"
+    }
+  ]
+}

@@ -33,3 +33,35 @@
 - `maps/day17.json`：65 条符号级回溯源，记录 originalOffset / originalLine / semanticLine。
 - 浏览器“解读模式”：21 张符号卡、6 条流程正常渲染，页面异常 0；点击卡片可跳到左侧语义源码对应行。
 - 解读模式只读取 `annotations/` 和 `semantic/`；`originals/`、`pretty/`、`readable/` 未改动。
+
+## 16 件解读层
+
+| Day | 作品 | 顶层别名 | 解读卡 | 流程 | 画面映射 | 事件 |
+|---|---|---|---|---|---|---|
+| 11 | Orrery | 9 | 4 | 3 | 2 | 1 |
+| 12 | Voxel valley | 8 | 4 | 2 | 2 | 0 |
+| 13 | Glass worlds | 15 | 4 | 2 | 2 | 0 |
+| 14 | Cloud flight | 7 | 3 | 2 | 2 | 0 |
+| 15 | Kitten in the grass | 17 | 4 | 2 | 2 | 0 |
+| 16 | Homesteads | 14 | 3 | 2 | 2 | 1 |
+| 17 | Homing | 65 | 21 | 6 | 6 | 6 |
+| 18 | Bonsai in the clouds | 16 | 6 | 3 | 2 | 4 |
+| 19 | A Patch of Earth | 14 | 4 | 1 | 2 | 6 |
+| 20 | Thirty-six Views of a Patch of Earth | 7 | 4 | 2 | 2 | 1 |
+| 21 | Mœbius strip | 15 | 4 | 2 | 2 | 6 |
+| 22 | Impressions | 15 | 5 | 2 | 2 | 6 |
+| 23 | Fractal Voids | 10 | 3 | 2 | 2 | 5 |
+| 24 | Splinters of Light | 11 | 4 | 3 | 2 | 5 |
+| 25 | A Patch of Mœbius | 13 | 5 | 2 | 2 | 6 |
+| 26 | The Babel Beacon | 10 | 5 | 2 | 2 | 6 |
+
+- 16 件 `symbols/` 全部由 `semantic/NAMES.md` 的 243 条别名抽取；每件的原始行、语义行、字节偏移都能回溯。
+- 16 件 `annotations/` 已装入浏览器；逐日切换后卡片、流程、画面映射正常渲染。
+- Day17 是人工深注释；其余 15 件是同 schema 的顶层自动骨架。两者都不进入运行时。
+
+### 浏览器检查
+
+- 本地 Chromium 逐日测试 15 件（Day11–16、18–26）：解读卡 3–6 张、流程 1–3 条，全部加载成功。
+- 页面异常 0；唯一控制台错误是站点根目录缺 `favicon.ico` 的 404，与解读层无关。
+- 点击符号卡的 `Lxxx` 会滚动左侧 `semantic` 源码到对应行。
+- 普通模式仍默认显示 `pretty`；切到语义/解读只改浏览器呈现，不加载改过的运行文件。

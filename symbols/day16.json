@@ -1,0 +1,183 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 16,
+    "slug": "homesteads",
+    "title": "Homesteads",
+    "entry": "homesteads-Cfc_LU65.js",
+    "originalSha256": "cbd58f44a9fd4aee02ee8a267aedc794e92d2b1858106c087dc55d4d2cfddb6e",
+    "readableFile": "readable/assets/homesteads-Cfc_LU65.js",
+    "semanticFile": "semantic/assets/homesteads-Cfc_LU65.js",
+    "semanticSha256": "679b9fb424563170ae52574ed3493ecd8d047e5b6df4638067369d8137f62651"
+  },
+  "symbols": [
+    {
+      "raw": "u",
+      "semantic": "defineField",
+      "kind": "var",
+      "rawLine": 31,
+      "line": 34,
+      "refs": 29,
+      "originalLine": 9,
+      "originalColumn": 0,
+      "originalOffset": 471,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "F",
+      "semantic": "CAMERA_FOCUS",
+      "kind": "var",
+      "rawLine": 122,
+      "line": 125,
+      "refs": 5,
+      "originalLine": 97,
+      "originalColumn": 0,
+      "originalOffset": 1982,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "G",
+      "semantic": "TIME_PRESETS",
+      "kind": "var",
+      "rawLine": 126,
+      "line": 129,
+      "refs": 4,
+      "originalLine": 101,
+      "originalColumn": 0,
+      "originalOffset": 2039,
+      "role": "时间预设"
+    },
+    {
+      "raw": "D",
+      "semantic": "WEATHER_PRESETS",
+      "kind": "var",
+      "rawLine": 144,
+      "line": 147,
+      "refs": 5,
+      "originalLine": 114,
+      "originalColumn": 0,
+      "originalOffset": 2196,
+      "role": "天气预设"
+    },
+    {
+      "raw": "N",
+      "semantic": "DEVICE",
+      "kind": "var",
+      "rawLine": 158,
+      "line": 161,
+      "refs": 9,
+      "originalLine": 124,
+      "originalColumn": 0,
+      "originalOffset": 2324,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "ys",
+      "semantic": "NIGHT_SKY",
+      "kind": "var",
+      "rawLine": 160,
+      "line": 163,
+      "refs": 2,
+      "originalLine": 126,
+      "originalColumn": 0,
+      "originalOffset": 2356,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "L",
+      "semantic": "smoothstep",
+      "kind": "var",
+      "rawLine": 168,
+      "line": 177,
+      "refs": 10,
+      "originalLine": 135,
+      "originalColumn": 0,
+      "originalOffset": 2627,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "$",
+      "semantic": "REDUCED_MOTION",
+      "kind": "var",
+      "rawLine": 181,
+      "line": 190,
+      "refs": 4,
+      "originalLine": 148,
+      "originalColumn": 0,
+      "originalOffset": 2902,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "V",
+      "semantic": "easeInOut",
+      "kind": "var",
+      "rawLine": 184,
+      "line": 193,
+      "refs": 4,
+      "originalLine": 149,
+      "originalColumn": 0,
+      "originalOffset": 2991,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "K",
+      "semantic": "SMOKE_PUFFS",
+      "kind": "var",
+      "rawLine": 267,
+      "line": 277,
+      "refs": 4,
+      "originalLine": 206,
+      "originalColumn": 0,
+      "originalOffset": 4754,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "gs",
+      "semantic": "FLIES_COUNT",
+      "kind": "var",
+      "rawLine": 269,
+      "line": 279,
+      "refs": 2,
+      "originalLine": 208,
+      "originalColumn": 0,
+      "originalOffset": 4781,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "R",
+      "semantic": "HAS_WEBGPU",
+      "kind": "var",
+      "rawLine": 270,
+      "line": 280,
+      "refs": 5,
+      "originalLine": 209,
+      "originalColumn": 0,
+      "originalOffset": 4792,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Ms",
+      "semantic": "CLOUD_STORAGE_KEY",
+      "kind": "var",
+      "rawLine": 1231,
+      "line": 1247,
+      "refs": 2,
+      "originalLine": 739,
+      "originalColumn": 0,
+      "originalOffset": 26365,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "It",
+      "semantic": "HomesteadsApp",
+      "kind": "function",
+      "rawLine": 1365,
+      "line": 1383,
+      "refs": 1,
+      "originalLine": 855,
+      "originalColumn": 0,
+      "originalOffset": 28647,
+      "role": "应用入口"
+    }
+  ]
+}

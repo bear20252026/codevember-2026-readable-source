@@ -1,18 +1,20 @@
 # Read-only interpretation layer
 
-`day17.json` is a sidecar, not source code. It is never loaded by the runtime.
+`day11.json` … `day26.json` are sidecars, not source code. They are never loaded by the runtime.
 
-- `work.originalSha256` binds the note to the published build.
-- `symbols[]` describes classes, configs, functions and UI components.
-- `flows[]` describes boot, input, per-frame, space, auto and UI order.
+- `work.originalSha256` binds each note to the published build.
+- `symbols[]` describes the entry, main class, configs and UI components.
+- `flows[]` describes the boot / main / config order.
 - `visualMap[]` maps code symbols to visible parts.
-- `events[]` maps browser events to handlers.
-- `line` numbers refer to `semantic/assets/homing-kWX1lWpQ.js`; the browser
-  switches the left pane to that file in interpretation mode.
+- `events[]` lists browser events that could be extracted from the semantic entry.
+- `line` numbers refer to `semantic/assets/<entry>`; the browser switches the left pane to that file in interpretation mode.
 
-`../symbols/day17.json` is the alias table with raw/semantic names and lines.
-`../maps/day17.json` maps each top-level alias back to a byte offset in
-`originals/assets/homing-kWX1lWpQ.js`.
+`../symbols/dayX.json` is the alias table with raw/semantic names and lines.
+`../maps/dayX.json` maps each top-level alias back to a byte offset in
+`originals/assets/<entry>`.
+
+Day17 keeps the deeper manual annotation: 21 symbols, 6 flows, 6 visual maps and 6 events.
+The other 15 use the same schema as a top-level auto-extracted skeleton; function bodies still keep compiler short names. No annotation changes the runtime.
 
 If the original or semantic file changes, regenerate the JSON instead of
 editing annotations by hand.

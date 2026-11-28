@@ -1,0 +1,205 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 18,
+    "slug": "bonsai",
+    "title": "Bonsai in the clouds",
+    "entry": "index-DggZJaXK.js",
+    "originalSha256": "de159bc506e71905ff91b02344736227d7f918b8f9f16c5fbc3398ad4bfc71ee",
+    "readableFile": "readable/assets/index-DggZJaXK.js",
+    "semanticFile": "semantic/assets/index-DggZJaXK.js",
+    "semanticSha256": "ebda5e1e3dc4ea1ff72d2f3ef796249d880198fef2aae02da1cd1c7f9043b450",
+    "semanticLines": 7558,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "Bonsai in the clouds 的顶层解读骨架：入口、主类、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "BonsaiApp",
+          "line": 7268,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "main",
+      "title": "主场景 / 状态",
+      "steps": [
+        {
+          "symbol": "BonsaiScene",
+          "line": 4600,
+          "what": "主类/状态容器；承载画面更新与交互。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "BONSAI_PARAMS",
+          "line": 539,
+          "what": "盆栽造型与庭院布局"
+        },
+        {
+          "symbol": "GLOW_STATE",
+          "line": 2473,
+          "what": "发光状态与树皮材质"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "BonsaiApp",
+      "raw": "Ta",
+      "kind": "function",
+      "line": 7268,
+      "role": "应用入口",
+      "calls": [
+        "__vite__mapDeps",
+        "ye",
+        "Qo",
+        "Se",
+        "Oe"
+      ],
+      "calledBy": [
+        "Da"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L7268，被引用 1 次"
+    },
+    {
+      "name": "BonsaiScene",
+      "raw": "se",
+      "kind": "var",
+      "line": 4600,
+      "role": "主场景",
+      "calls": [
+        "__vite__mapDeps",
+        "defineField",
+        "ro",
+        "BONSAI_PARAMS",
+        "Ae"
+      ],
+      "calledBy": [
+        "Oe"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L4600，被引用 3 次"
+    },
+    {
+      "name": "BONSAI_PARAMS",
+      "raw": "Cs",
+      "kind": "var",
+      "line": 539,
+      "role": "盆栽参数",
+      "calls": [],
+      "calledBy": [
+        "uo",
+        "BonsaiScene"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L539，被引用 2 次"
+    },
+    {
+      "name": "GARDEN_PARAMS",
+      "raw": "me",
+      "kind": "var",
+      "line": 1849,
+      "role": "庭院布局",
+      "calls": [],
+      "calledBy": [
+        "wo",
+        "BonsaiScene"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1849，被引用 4 次"
+    },
+    {
+      "name": "GLOW_STATE",
+      "raw": "$",
+      "kind": "var",
+      "line": 2473,
+      "role": "发光状态",
+      "calls": [],
+      "calledBy": [
+        "Mo",
+        "ko",
+        "cs",
+        "Gs",
+        "ae"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L2473，被引用 21 次"
+    },
+    {
+      "name": "BARK_PARAMS",
+      "raw": "kt",
+      "kind": "var",
+      "line": 2485,
+      "role": "树皮材质",
+      "calls": [],
+      "calledBy": [
+        "zo",
+        "BonsaiScene"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L2485，被引用 10 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "盆栽/云",
+      "line": 539,
+      "symbols": [
+        "BONSAI_PARAMS",
+        "GARDEN_PARAMS"
+      ],
+      "what": "盆栽造型与庭院布局"
+    },
+    {
+      "part": "发光/树皮",
+      "line": 2473,
+      "symbols": [
+        "GLOW_STATE",
+        "BARK_PARAMS"
+      ],
+      "what": "发光状态与树皮材质"
+    }
+  ],
+  "events": [
+    {
+      "event": "pointerdown",
+      "handler": "down",
+      "effect": "指针/拖拽交互",
+      "line": 4495
+    },
+    {
+      "event": "pointermove",
+      "handler": "move",
+      "effect": "指针/拖拽交互",
+      "line": 4496
+    },
+    {
+      "event": "pointerup",
+      "handler": "up",
+      "effect": "指针/拖拽交互",
+      "line": 4497
+    },
+    {
+      "event": "wheel",
+      "handler": "wheel",
+      "effect": "滚轮/缩放",
+      "line": 4498
+    }
+  ],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

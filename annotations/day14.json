@@ -1,0 +1,117 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 14,
+    "slug": "flight",
+    "title": "Cloud flight",
+    "entry": "flight-DKvlOcIt.js",
+    "originalSha256": "19915375c7d59fa5f962d2abf610d2cc3bff8f30857f9c0dd7c13d01c5ac1b23",
+    "readableFile": "readable/assets/flight-DKvlOcIt.js",
+    "semanticFile": "semantic/assets/flight-DKvlOcIt.js",
+    "semanticSha256": "3cd467b3c30d1f934710dbcd83aa8fb78cccc4dfbf6409a99766c3d4b2309170",
+    "semanticLines": 819,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "Cloud flight 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "CloudFlightApp",
+          "line": 695,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "TIME_PRESETS",
+          "line": 69,
+          "what": "天空、云海和飞行光照"
+        },
+        {
+          "symbol": "scaledColor",
+          "line": 66,
+          "what": "云层和地形的颜色缩放"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "CloudFlightApp",
+      "raw": "St",
+      "kind": "function",
+      "line": 695,
+      "role": "应用入口",
+      "calls": [
+        "ht",
+        "D",
+        "B",
+        "TIME_INDEX",
+        "mt"
+      ],
+      "calledBy": [],
+      "visual": "",
+      "evidence": "顶层 function，L695，被引用 1 次"
+    },
+    {
+      "name": "TIME_PRESETS",
+      "raw": "M",
+      "kind": "var",
+      "line": 69,
+      "role": "时间预设",
+      "calls": [
+        "scaledColor",
+        "sphericalDirection"
+      ],
+      "calledBy": [
+        "mt",
+        "wt"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L69，被引用 7 次"
+    },
+    {
+      "name": "scaledColor",
+      "raw": "u",
+      "kind": "var",
+      "line": 66,
+      "role": "颜色缩放",
+      "calls": [],
+      "calledBy": [
+        "TIME_PRESETS"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L66，被引用 24 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "云海/飞行",
+      "line": 69,
+      "symbols": [
+        "TIME_PRESETS"
+      ],
+      "what": "天空、云海和飞行光照"
+    },
+    {
+      "part": "颜色",
+      "line": 66,
+      "symbols": [
+        "scaledColor"
+      ],
+      "what": "云层和地形的颜色缩放"
+    }
+  ],
+  "events": [],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

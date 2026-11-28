@@ -1,0 +1,206 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 22,
+    "slug": "impressions",
+    "title": "Impressions",
+    "entry": "pull-4y9-TpUW.js",
+    "originalSha256": "0b8171adf0a15187fb84b00642f1fdbc535011c82c5fb2d286f2a612282d3bea",
+    "readableFile": "readable/assets/pull-4y9-TpUW.js",
+    "semanticFile": "semantic/assets/pull-4y9-TpUW.js",
+    "semanticSha256": "cc9360f490c5698e0bed6058328ae87adb6397ccf522243e16e24d7c1b5ae65e",
+    "semanticLines": 7214,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "Impressions 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "ImpressionsApp",
+          "line": 6580,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "STYLE_DEFINITIONS",
+          "line": 3031,
+          "what": "印象派风格与画面参数"
+        },
+        {
+          "symbol": "STYLE_ORDER",
+          "line": 3722,
+          "what": "风格顺序与调色"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "ImpressionsApp",
+      "raw": "so",
+      "kind": "function",
+      "line": 6580,
+      "role": "应用入口",
+      "calls": [
+        "Na",
+        "IS_PAINTER",
+        "STYLE_DEFINITIONS",
+        "STYLE_META",
+        "STYLE_ORDER"
+      ],
+      "calledBy": [],
+      "visual": "",
+      "evidence": "顶层 function，L6580，被引用 1 次"
+    },
+    {
+      "name": "STYLE_DEFINITIONS",
+      "raw": "xe",
+      "kind": "var",
+      "line": 3031,
+      "role": "风格定义",
+      "calls": [
+        "Is",
+        "Ps",
+        "Ga",
+        "As",
+        "zs"
+      ],
+      "calledBy": [
+        "Cs",
+        "ns",
+        "os",
+        "STYLE_META",
+        "kn"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3031，被引用 21 次"
+    },
+    {
+      "name": "STYLE_META",
+      "raw": "Ae",
+      "kind": "var",
+      "line": 3690,
+      "role": "风格元数据",
+      "calls": [
+        "STYLE_DEFINITIONS",
+        "an",
+        "nn",
+        "on",
+        "ln"
+      ],
+      "calledBy": [
+        "STYLE_TITLES",
+        "kn",
+        "Pn",
+        "ImpressionsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3690，被引用 16 次"
+    },
+    {
+      "name": "STYLE_ORDER",
+      "raw": "mt",
+      "kind": "var",
+      "line": 3722,
+      "role": "风格顺序",
+      "calls": [
+        "STYLE_KEYS"
+      ],
+      "calledBy": [
+        "hn",
+        "En",
+        "Pn",
+        "ImpressionsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3722，被引用 6 次"
+    },
+    {
+      "name": "paletteFor",
+      "raw": "Ss",
+      "kind": "var",
+      "line": 6395,
+      "role": "风格配色",
+      "calls": [
+        "IS_PAINTER",
+        "os",
+        "Rs"
+      ],
+      "calledBy": [
+        "ImpressionsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L6395，被引用 2 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "风格/画面",
+      "line": 3031,
+      "symbols": [
+        "STYLE_DEFINITIONS",
+        "STYLE_META"
+      ],
+      "what": "印象派风格与画面参数"
+    },
+    {
+      "part": "顺序/配色",
+      "line": 3722,
+      "symbols": [
+        "STYLE_ORDER",
+        "paletteFor"
+      ],
+      "what": "风格顺序与调色"
+    }
+  ],
+  "events": [
+    {
+      "event": "pointerdown",
+      "handler": "a",
+      "effect": "指针/拖拽交互",
+      "line": 4752
+    },
+    {
+      "event": "pointermove",
+      "handler": "i",
+      "effect": "指针/拖拽交互",
+      "line": 4753
+    },
+    {
+      "event": "pointerup",
+      "handler": "h",
+      "effect": "指针/拖拽交互",
+      "line": 4754
+    },
+    {
+      "event": "pointercancel",
+      "handler": "h",
+      "effect": "指针/拖拽交互",
+      "line": 4755
+    },
+    {
+      "event": "pointerleave",
+      "handler": "u",
+      "effect": "指针/拖拽交互",
+      "line": 4756
+    },
+    {
+      "event": "wheel",
+      "handler": "m",
+      "effect": "滚轮/缩放",
+      "line": 4759
+    }
+  ],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

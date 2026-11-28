@@ -1,0 +1,171 @@
+{
+  "schema": "codevember.symbols.v1",
+  "work": {
+    "day": 25,
+    "slug": "patch-of-moebius",
+    "title": "A Patch of Mœbius",
+    "entry": "index-BEp70CHX.js",
+    "originalSha256": "439173c35290782c7a311a11bf9c0f9ddcdbc0e39645eae90d0c1c47a15bed18",
+    "readableFile": "readable/assets/index-BEp70CHX.js",
+    "semanticFile": "semantic/assets/index-BEp70CHX.js",
+    "semanticSha256": "96635900a78d05d4fcdb4fb2318d70afea44dd9a704738ccbfee7963f3a9d00c"
+  },
+  "symbols": [
+    {
+      "raw": "b",
+      "semantic": "defineField",
+      "kind": "var",
+      "rawLine": 44,
+      "line": 47,
+      "refs": 331,
+      "originalLine": 9,
+      "originalColumn": 0,
+      "originalOffset": 861,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "Ti",
+      "semantic": "TOUR_SETTINGS",
+      "kind": "var",
+      "rawLine": 472,
+      "line": 475,
+      "refs": 2,
+      "originalLine": 385,
+      "originalColumn": 0,
+      "originalOffset": 8257,
+      "role": "导览设置"
+    },
+    {
+      "raw": "Js",
+      "semantic": "FLYER_TYPES",
+      "kind": "var",
+      "rawLine": 655,
+      "line": 658,
+      "refs": 4,
+      "originalLine": 549,
+      "originalColumn": 0,
+      "originalOffset": 11827,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Ai",
+      "semantic": "STRUCTURE_LABELS",
+      "kind": "var",
+      "rawLine": 1450,
+      "line": 1453,
+      "refs": 2,
+      "originalLine": 1157,
+      "originalColumn": 0,
+      "originalOffset": 26792,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Hs",
+      "semantic": "formatClock",
+      "kind": "function",
+      "rawLine": 3078,
+      "line": 3083,
+      "refs": 5,
+      "originalLine": 2273,
+      "originalColumn": 0,
+      "originalOffset": 61614,
+      "role": "工具/更新函数"
+    },
+    {
+      "raw": "Fi",
+      "semantic": "timeName",
+      "kind": "function",
+      "rawLine": 3083,
+      "line": 3088,
+      "refs": 2,
+      "originalLine": 2279,
+      "originalColumn": 0,
+      "originalOffset": 61793,
+      "role": "工具/更新函数"
+    },
+    {
+      "raw": "cn",
+      "semantic": "TIME_RINGS",
+      "kind": "var",
+      "rawLine": 3121,
+      "line": 3126,
+      "refs": 4,
+      "originalLine": 2294,
+      "originalColumn": 0,
+      "originalOffset": 62245,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "Is",
+      "semantic": "DEFAULT_PALETTE",
+      "kind": "var",
+      "rawLine": 8089,
+      "line": 8097,
+      "refs": 5,
+      "originalLine": 5583,
+      "originalColumn": 0,
+      "originalOffset": 173230,
+      "role": "配置/预设"
+    },
+    {
+      "raw": "cs",
+      "semantic": "PALETTES",
+      "kind": "var",
+      "rawLine": 8141,
+      "line": 8149,
+      "refs": 6,
+      "originalLine": 5635,
+      "originalColumn": 0,
+      "originalOffset": 174429,
+      "role": "配色"
+    },
+    {
+      "raw": "wt",
+      "semantic": "CRAFT_KINDS",
+      "kind": "var",
+      "rawLine": 8487,
+      "line": 8495,
+      "refs": 27,
+      "originalLine": 5982,
+      "originalColumn": 0,
+      "originalOffset": 183541,
+      "role": "飞行器类型"
+    },
+    {
+      "raw": "L",
+      "semantic": "SURFACE_KINDS",
+      "kind": "var",
+      "rawLine": 8566,
+      "line": 8574,
+      "refs": 103,
+      "originalLine": 6050,
+      "originalColumn": 0,
+      "originalOffset": 185319,
+      "role": "地表类型"
+    },
+    {
+      "raw": "N",
+      "semantic": "fixed1",
+      "kind": "var",
+      "rawLine": 18008,
+      "line": 18079,
+      "refs": 101,
+      "originalLine": 12442,
+      "originalColumn": 0,
+      "originalOffset": 390169,
+      "role": "常量/资源"
+    },
+    {
+      "raw": "Jm",
+      "semantic": "PatchOfMoebiusApp",
+      "kind": "function",
+      "rawLine": 19204,
+      "line": 19275,
+      "refs": 1,
+      "originalLine": 13395,
+      "originalColumn": 0,
+      "originalOffset": 418214,
+      "role": "应用入口"
+    }
+  ]
+}

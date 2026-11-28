@@ -1,0 +1,186 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 25,
+    "slug": "patch-of-moebius",
+    "title": "A Patch of Mœbius",
+    "entry": "index-BEp70CHX.js",
+    "originalSha256": "439173c35290782c7a311a11bf9c0f9ddcdbc0e39645eae90d0c1c47a15bed18",
+    "readableFile": "readable/assets/index-BEp70CHX.js",
+    "semanticFile": "semantic/assets/index-BEp70CHX.js",
+    "semanticSha256": "96635900a78d05d4fcdb4fb2318d70afea44dd9a704738ccbfee7963f3a9d00c",
+    "semanticLines": 19775,
+    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+  },
+  "intro": "A Patch of Mœbius 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "入口 / 装配",
+      "steps": [
+        {
+          "symbol": "PatchOfMoebiusApp",
+          "line": 19275,
+          "what": "应用入口；从这里挂载场景、状态与 UI。"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "title": "配置 / 画面",
+      "steps": [
+        {
+          "symbol": "SURFACE_KINDS",
+          "line": 8574,
+          "what": "地表类型与配色"
+        },
+        {
+          "symbol": "CRAFT_KINDS",
+          "line": 8495,
+          "what": "飞行器与导览点"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "PatchOfMoebiusApp",
+      "raw": "Jm",
+      "kind": "function",
+      "line": 19275,
+      "role": "应用入口",
+      "calls": [
+        "__vite__mapDeps",
+        "os",
+        "$i",
+        "is",
+        "Li"
+      ],
+      "calledBy": [
+        "hf"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L19275，被引用 1 次"
+    },
+    {
+      "name": "SURFACE_KINDS",
+      "raw": "L",
+      "kind": "var",
+      "line": 8574,
+      "role": "地表类型",
+      "calls": [],
+      "calledBy": [
+        "Ld"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L8574，被引用 103 次"
+    },
+    {
+      "name": "PALETTES",
+      "raw": "cs",
+      "kind": "var",
+      "line": 8149,
+      "role": "配色",
+      "calls": [],
+      "calledBy": [
+        "la",
+        "xn",
+        "Ld",
+        "Lu",
+        "Ym"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L8149，被引用 6 次"
+    },
+    {
+      "name": "CRAFT_KINDS",
+      "raw": "wt",
+      "kind": "var",
+      "line": 8495,
+      "role": "飞行器类型",
+      "calls": [],
+      "calledBy": [
+        "Ld",
+        "Ad"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L8495，被引用 27 次"
+    },
+    {
+      "name": "TOUR_SETTINGS",
+      "raw": "Ti",
+      "kind": "var",
+      "line": 475,
+      "role": "导览设置",
+      "calls": [],
+      "calledBy": [
+        "Xc",
+        "Th"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L475，被引用 2 次"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "沙漠/地表",
+      "line": 8574,
+      "symbols": [
+        "SURFACE_KINDS",
+        "PALETTES"
+      ],
+      "what": "地表类型与配色"
+    },
+    {
+      "part": "飞行器/导览",
+      "line": 8495,
+      "symbols": [
+        "CRAFT_KINDS",
+        "TOUR_SETTINGS"
+      ],
+      "what": "飞行器与导览点"
+    }
+  ],
+  "events": [
+    {
+      "event": "keydown",
+      "handler": "n",
+      "effect": "键盘输入/快捷键",
+      "line": 1780
+    },
+    {
+      "event": "pointerdown",
+      "handler": "o",
+      "effect": "指针/拖拽交互",
+      "line": 1781
+    },
+    {
+      "event": "wheel",
+      "handler": "i",
+      "effect": "滚轮/缩放",
+      "line": 1782
+    },
+    {
+      "event": "pointermove",
+      "handler": "r",
+      "effect": "指针/拖拽交互",
+      "line": 1786
+    },
+    {
+      "event": "pointerleave",
+      "handler": "leave",
+      "effect": "指针/拖拽交互",
+      "line": 3811
+    },
+    {
+      "event": "pointerleave",
+      "handler": "n",
+      "effect": "指针/拖拽交互",
+      "line": 4510
+    }
+  ],
+  "notes": [
+    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "原站仍加载 originals/；本文件不参与运行。"
+  ]
+}

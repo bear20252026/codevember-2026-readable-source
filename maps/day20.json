@@ -1,0 +1,81 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Each offset points at the raw identifier start.",
+  "originalFile": "originals/assets/woodblock-BYJmqUnw.js",
+  "originalSha256": "d0d416a556056d53eadc59efcacb14f021df63bf8abda8de9e84cd3c85e1fa04",
+  "readableFile": "readable/assets/woodblock-BYJmqUnw.js",
+  "semanticFile": "semantic/assets/woodblock-BYJmqUnw.js",
+  "semanticSha256": "d3e45335ea91185786b960d8c1d69616b70ae121c8d8d3f14ceacab0f4d45780",
+  "symbols": [
+    {
+      "raw": "Z",
+      "semantic": "WOODBLOCK_HINTS",
+      "kind": "var",
+      "originalOffset": 688,
+      "originalLine": 38,
+      "originalColumn": 6,
+      "readableLine": 40,
+      "semanticLine": 43
+    },
+    {
+      "raw": "J",
+      "semantic": "TOUR_CAPTION",
+      "kind": "var",
+      "originalOffset": 970,
+      "originalLine": 54,
+      "originalColumn": 2,
+      "readableLine": 61,
+      "semanticLine": 64
+    },
+    {
+      "raw": "X",
+      "semantic": "ABOUT_CONTENT",
+      "kind": "var",
+      "originalOffset": 1042,
+      "originalLine": 55,
+      "originalColumn": 2,
+      "readableLine": 62,
+      "semanticLine": 66
+    },
+    {
+      "raw": "ee",
+      "semantic": "TITLE",
+      "kind": "var",
+      "originalOffset": 5372,
+      "originalLine": 140,
+      "originalColumn": 2,
+      "readableLine": 220,
+      "semanticLine": 224
+    },
+    {
+      "raw": "te",
+      "semantic": "TOUR_ICON",
+      "kind": "var",
+      "originalOffset": 5419,
+      "originalLine": 141,
+      "originalColumn": 2,
+      "readableLine": 221,
+      "semanticLine": 225
+    },
+    {
+      "raw": "E",
+      "semantic": "readSeed",
+      "kind": "function",
+      "originalOffset": 5537,
+      "originalLine": 148,
+      "originalColumn": 9,
+      "readableLine": 227,
+      "semanticLine": 231
+    },
+    {
+      "raw": "fe",
+      "semantic": "WoodblockApp",
+      "kind": "function",
+      "originalOffset": 5671,
+      "originalLine": 153,
+      "originalColumn": 9,
+      "readableLine": 235,
+      "semanticLine": 239
+    }
+  ]
+}
