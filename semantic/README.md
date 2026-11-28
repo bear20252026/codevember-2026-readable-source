@@ -19,4 +19,5 @@ visual check after each batch.
 
 `assets/<entry>.js` mirrors the entry module name. `NAMES.md` lists every alias
 per work. The browser in `../index.html` switches any entry between
-**反混淆** and **语义命名** with the right-pane dropdown.
+**反混淆** and **语义命名** with the right-pane dropdown. Day17 also reads
+`../annotations/day17.json` for the read-only **解读模式**.

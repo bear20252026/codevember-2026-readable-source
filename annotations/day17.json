@@ -1,0 +1,574 @@
+{
+  "schema": "codevember.annotation.v1",
+  "work": {
+    "day": 17,
+    "slug": "homing",
+    "title": "Homing",
+    "entry": "homing-kWX1lWpQ.js",
+    "originalSha256": "41b68b3c994ec87140439af55f091c21da029832ea67ac43f8adbc7fd6f559a7",
+    "readableFile": "readable/assets/homing-kWX1lWpQ.js",
+    "semanticFile": "semantic/assets/homing-kWX1lWpQ.js",
+    "semanticSha256": "390fe010eb6079d85d1282e9613d6736377c8c9e6b04af67886a7962fc8a61f7",
+    "semanticLines": 15086,
+    "sourceNote": "注释只描述原构建的行为，不改变任何代码；行号对应 semantic/assets/homing-kWX1lWpQ.js。"
+  },
+  "intro": "这是从发布构建反编译出来的 Homing。下面不是重写方案，而是把现有代码的角色、调用链和画面映射标出来：先看流程，再看符号，最后看画面。",
+  "flows": [
+    {
+      "id": "boot",
+      "title": "启动与挂载",
+      "steps": [
+        {
+          "symbol": "HomingDemo",
+          "line": 14953,
+          "what": "React 入口。用 Or(...) 挂载舞台，创建 HomingScene，接 onReady/onFacts/onSwoops/onWord 回调。"
+        },
+        {
+          "symbol": "HomingScene",
+          "line": 11560,
+          "what": "主场景构造：创建 sea/meadow/space、鸟、地形、灯光，并注册输入。"
+        },
+        {
+          "symbol": "HomingDemo",
+          "line": 14953,
+          "what": "onReady 后隐藏 loading，显示 HUD 和教学卡。"
+        }
+      ]
+    },
+    {
+      "id": "input",
+      "title": "输入到飞行",
+      "steps": [
+        {
+          "symbol": "HomingScene.listen",
+          "line": 12184,
+          "what": "pointerdown/move/up 与 keydown/keyup 绑定；第一次触摸会停止自动飞行。"
+        },
+        {
+          "symbol": "HomingScene.asked",
+          "line": 12235,
+          "what": "把按键和指针位置折算成 hold / steer。"
+        },
+        {
+          "symbol": "PigeonFlight",
+          "line": 1756,
+          "what": "PigeonFlight.step 用 hold/steer 推进低空飞行、俯仰、碰撞。"
+        },
+        {
+          "symbol": "PigeonFlight",
+          "line": 1756,
+          "what": "当高度足够，转场进入太空，由 WorldState 接管。"
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "title": "每帧顺序",
+      "steps": [
+        {
+          "symbol": "HomingScene.frame",
+          "line": 13807,
+          "what": "每帧入口：stun/jolt 衰减、startAuto、toSpace、climb、moveLight、fly、drift、place。"
+        },
+        {
+          "symbol": "HomingScene.fly",
+          "line": 12341,
+          "what": "把输入交给地面飞行或太空轨道，处理 crash/land/bounce 等事件。"
+        },
+        {
+          "symbol": "HomingScene.frame",
+          "line": 13807,
+          "what": "之后更新 flock/herd/cosmonauts/balloons/ufo/steads/flecks/thermals/starlings。"
+        },
+        {
+          "symbol": "HomingScene.frame",
+          "line": 13807,
+          "what": "最后更新相机、HUD 数据和渲染；不改动任何值，只是读取已有状态。"
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "title": "太空与抓附",
+      "steps": [
+        {
+          "symbol": "WorldState",
+          "line": 2151,
+          "what": "保存 bodies/setup/home/sun/x/y/vx/vy/hooked/state；构造时按轨道参数 place()。"
+        },
+        {
+          "symbol": "WorldState.sub",
+          "line": 2313,
+          "what": "每步先推进时间并 place()，再根据 hold 找最近天体 hook；松开则 unhook。"
+        },
+        {
+          "symbol": "WorldState.sub",
+          "line": 2313,
+          "what": "hook 后绕天体摆荡；满足 land/home 条件时发 arrive/home 事件，交给场景做转场。"
+        },
+        {
+          "symbol": "HomingScene.fly",
+          "line": 12341,
+          "what": "消费这些事件：puff、crash 字幕、镜头抖动、落地/回家状态。"
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "title": "自动飞行",
+      "steps": [
+        {
+          "symbol": "HomingScene.startAuto",
+          "line": 13688,
+          "what": "如果长时间未触摸，创建 AutoPilot（nh），由它接管 hold/steer。"
+        },
+        {
+          "symbol": "AutoPilot",
+          "line": 2606,
+          "what": "AutoPilot 内部维护 trip/plan/been/sheep/thermal，决定下一次抓附或航线。"
+        },
+        {
+          "symbol": "HomingScene.stopAuto",
+          "line": 13698,
+          "what": "用户第一次输入时清掉 auto，把控制权还给玩家。"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "HUD 与字幕",
+      "steps": [
+        {
+          "symbol": "HomingHud",
+          "line": 14737,
+          "what": "HUD 显示 height/speed/highest/mostSlings 和时间盘，数据来自 onFacts/onSwoops。"
+        },
+        {
+          "symbol": "HowToPlay",
+          "line": 14334,
+          "what": "教学卡：Hold / Let go / Steer；autoIn 回调用于自动演示。"
+        },
+        {
+          "symbol": "CrashCaption",
+          "line": 178,
+          "what": "onWord 产生的屏幕字幕，投影到鸽子的屏幕位置。"
+        }
+      ]
+    }
+  ],
+  "symbols": [
+    {
+      "name": "HomingDemo",
+      "raw": "HomingDemo",
+      "kind": "function",
+      "line": 14953,
+      "role": "应用入口：挂载场景、接回调、渲染 HUD/教学/字幕",
+      "calls": [
+        "HomingScene",
+        "HomingHud",
+        "HowToPlay",
+        "CrashCaption"
+      ],
+      "calledBy": [
+        "route mount"
+      ],
+      "visual": "整个页面的装配：loading → HUD → 教学 → 字幕",
+      "evidence": "useEffect 里 Or(...) 创建 xl；onReady/onFacts/onSwoops/onWord 都从这里接出。"
+    },
+    {
+      "name": "HomingScene",
+      "raw": "xl",
+      "kind": "class",
+      "line": 11560,
+      "role": "主场景编排器：地形、天空、相机、飞行、太空转场",
+      "calls": [
+        "PigeonFlight",
+        "WorldState",
+        "LandMass",
+        "DistantHills",
+        "HomingHud"
+      ],
+      "calledBy": [
+        "HomingDemo"
+      ],
+      "visual": "所有 3D 画面的总调度",
+      "evidence": "构造函数创建 sea/meadow/space/bird/flock/flight；frame() 每帧调用 fly/place/更新。"
+    },
+    {
+      "name": "WorldState",
+      "raw": "Tt",
+      "kind": "class",
+      "line": 2151,
+      "role": "太空轨道/抓附状态机：hook、swing、land、home",
+      "calls": [
+        "SPACE_PHYSICS"
+      ],
+      "calledBy": [
+        "HomingScene.fly"
+      ],
+      "visual": "进入太空后的绕行、抓附、落地/回家",
+      "evidence": "state 字段在 fly/entered/home/escaped 间切换；hook/unhook/rehome 维护当前天体。"
+    },
+    {
+      "name": "PigeonFlight",
+      "raw": "oh",
+      "kind": "class",
+      "line": 1756,
+      "role": "鸽子低空飞行物理：速度、俯仰、碰撞、落地",
+      "calls": [
+        "PIGEON_PHYSICS"
+      ],
+      "calledBy": [
+        "HomingScene.fly"
+      ],
+      "visual": "鸽子的前进、俯冲、擦地、撞树",
+      "evidence": "step() 固定 0.0083s 子步；sub() 处理 yaw、lift、ground、heap、tumble。"
+    },
+    {
+      "name": "AutoPilot",
+      "raw": "nh",
+      "kind": "class",
+      "line": 2606,
+      "role": "未操作时的自动飞行规划器",
+      "calls": [
+        "PigeonFlight"
+      ],
+      "calledBy": [
+        "HomingScene.startAuto"
+      ],
+      "visual": "无人操作时的自动演示航线",
+      "evidence": "plan/ask/see/trip/been 维护目标与访问过的站点。"
+    },
+    {
+      "name": "PIGEON_PHYSICS",
+      "raw": "mt",
+      "kind": "const",
+      "line": 1716,
+      "role": "鸽子飞行参数：巡航、转向、俯冲、碰撞",
+      "calls": [],
+      "calledBy": [
+        "PigeonFlight",
+        "HomingScene"
+      ],
+      "visual": "飞行手感：速度、转向、落地、羽屑",
+      "evidence": "被 PigeonFlight.sub 和 crash/land 分支直接读取；改这里会改手感。"
+    },
+    {
+      "name": "SPACE_PHYSICS",
+      "raw": "Z",
+      "kind": "const",
+      "line": 2077,
+      "role": "太空物理参数：引力、抓附、摆荡、落地",
+      "calls": [],
+      "calledBy": [
+        "WorldState"
+      ],
+      "visual": "太空轨道速度、抓附半径、落地/回家",
+      "evidence": "WorldState 的 place/nearest/sub/hook 都引用这些常量。"
+    },
+    {
+      "name": "TIME_PRESETS",
+      "raw": "at",
+      "kind": "const",
+      "line": 11447,
+      "role": "四个时间段的天空/光照预设",
+      "calls": [],
+      "calledBy": [
+        "HomingScene.setTime",
+        "HomingHud"
+      ],
+      "visual": "Dawn / Day / Dusk / Night 的天空、光、星星、雾",
+      "evidence": "setTime(t) 取 TIME_PRESETS[t].light，lerp from/to；HUD 显示 name。"
+    },
+    {
+      "name": "LAND_PRESETS",
+      "raw": "Js",
+      "kind": "const",
+      "line": 564,
+      "role": "各地形 biomes 的颜色、空气、雾",
+      "calls": [],
+      "calledBy": [
+        "HomingScene.applyWorld",
+        "buildLandRelief"
+      ],
+      "visual": "山谷、草地、沙漠、月球等地面配色与雾",
+      "evidence": "setTime/applyWorld 读 biome.air/mist/light；地形网格按 biome 生成。"
+    },
+    {
+      "name": "LandMass",
+      "raw": "Hr",
+      "kind": "class",
+      "line": 1374,
+      "role": "近景地形网格与热流",
+      "calls": [
+        "buildLandRelief"
+      ],
+      "calledBy": [
+        "HomingScene"
+      ],
+      "visual": "近处山坡与可交互热气流",
+      "evidence": "构造函数接收地形参数；update 在 frame 中驱动。"
+    },
+    {
+      "name": "DistantHills",
+      "raw": "Yr",
+      "kind": "class",
+      "line": 1503,
+      "role": "远景山脊/剪影",
+      "calls": [],
+      "calledBy": [
+        "HomingScene"
+      ],
+      "visual": "地平线远山与层次",
+      "evidence": "与 LandMass 分开，避免近景细节影响远景轮廓。"
+    },
+    {
+      "name": "HomingHud",
+      "raw": "Hud",
+      "kind": "function",
+      "line": 14737,
+      "role": "HUD 仪表盘",
+      "calls": [
+        "SwoopCounter",
+        "formatHeight"
+      ],
+      "calledBy": [
+        "HomingDemo"
+      ],
+      "visual": "左上高度/速度/最高/抓附数，右侧时间盘",
+      "evidence": "props 来自 onFacts/onSwoops；TIME_PRESETS.map 生成时间盘。"
+    },
+    {
+      "name": "HowToPlay",
+      "raw": "Al",
+      "kind": "function",
+      "line": 14334,
+      "role": "教学卡：Hold / Let go / Steer",
+      "calls": [
+        "autoIn"
+      ],
+      "calledBy": [
+        "HomingDemo"
+      ],
+      "visual": "首屏三块教学面板",
+      "evidence": "文本与键盘/指针图示直接写在 JSX。"
+    },
+    {
+      "name": "CrashCaption",
+      "raw": "Ur",
+      "kind": "function",
+      "line": 178,
+      "role": "屏幕拟声词字幕",
+      "calls": [],
+      "calledBy": [
+        "HomingDemo"
+      ],
+      "visual": "CRASH / THWACK / BOING 等飘字",
+      "evidence": "onWord 用 onScreen() 投影到屏幕坐标后生成。"
+    },
+    {
+      "name": "buildLandRelief",
+      "raw": "qr",
+      "kind": "function",
+      "line": 1317,
+      "role": "把 biome 参数写成地形网格",
+      "calls": [
+        "findRidge",
+        "fnv1a"
+      ],
+      "calledBy": [
+        "HomingScene.applyWorld"
+      ],
+      "visual": "地形起伏与山谷轮廓",
+      "evidence": "输入 meadow/space/cover，输出地形高度/颜色。"
+    },
+    {
+      "name": "configureSky",
+      "raw": "Dr",
+      "kind": "function",
+      "line": 1359,
+      "role": "按时间预设配置天空/雾/星星",
+      "calls": [
+        "TIME_PRESETS"
+      ],
+      "calledBy": [
+        "HomingScene.applyLight"
+      ],
+      "visual": "天空渐变、星星、雾的浓度",
+      "evidence": "setTime 后 applyLight 调它，from/to 做插值。"
+    },
+    {
+      "name": "findSite",
+      "raw": "qi",
+      "kind": "function",
+      "line": 436,
+      "role": "在地形格子里找可放置物",
+      "calls": [
+        "findRidge",
+        "fnv1a"
+      ],
+      "calledBy": [
+        "HomingScene.place"
+      ],
+      "visual": "草、树、房子、羊群等落点",
+      "evidence": "按 SITE_CELL/CELL_SIZE 分格，返回稳定站点。"
+    },
+    {
+      "name": "fnv1a",
+      "raw": "$a",
+      "kind": "function",
+      "line": 1245,
+      "role": "稳定哈希：给地形格子/站点定种子",
+      "calls": [],
+      "calledBy": [
+        "findSite",
+        "buildLandRelief"
+      ],
+      "visual": "同一地形每次刷新位置一致",
+      "evidence": "FNV-1a 变体，输入字符串/坐标得到确定性整数。"
+    },
+    {
+      "name": "IS_MOBILE",
+      "raw": "Ut",
+      "kind": "const",
+      "line": 11391,
+      "role": "移动端降级开关",
+      "calls": [],
+      "calledBy": [
+        "HomingScene"
+      ],
+      "visual": "移动端减少热流/远山/像素比",
+      "evidence": "be() 设备判断；影响 thermals、fireflies、maxPixelRatio。"
+    },
+    {
+      "name": "PREFERS_REDUCED_MOTION",
+      "raw": "Ce",
+      "kind": "const",
+      "line": 11400,
+      "role": "减少动画偏好",
+      "calls": [],
+      "calledBy": [
+        "HomingScene.fly"
+      ],
+      "visual": "关闭 crash 抖动/眩晕等强动画",
+      "evidence": "matchMedia prefers-reduced-motion；crash 分支跳过 stun/jolt。"
+    },
+    {
+      "name": "DEBUG_MODE",
+      "raw": "Na",
+      "kind": "const",
+      "line": 14074,
+      "role": "调试面板开关",
+      "calls": [
+        "DebugPanel"
+      ],
+      "calledBy": [
+        "HomingDemo"
+      ],
+      "visual": "调试 UI，仅特定 query 打开",
+      "evidence": "HomingDemo 里 DEBUG_MODE && e && DebugPanel。"
+    }
+  ],
+  "visualMap": [
+    {
+      "part": "天空 / 时间",
+      "line": 11447,
+      "symbols": [
+        "TIME_PRESETS",
+        "configureSky"
+      ],
+      "what": "TIME_PRESETS 决定天空、星星、雾和光的 from/to；setTime 只改索引并触发 lerp。"
+    },
+    {
+      "part": "地形 / 山谷",
+      "line": 1317,
+      "symbols": [
+        "LAND_PRESETS",
+        "buildLandRelief",
+        "LandMass",
+        "DistantHills"
+      ],
+      "what": "biome 决定颜色/空气/雾；buildLandRelief 写近景网格，DistantHills 保持远景轮廓。"
+    },
+    {
+      "part": "鸽子 / 手感",
+      "line": 1716,
+      "symbols": [
+        "PIGEON_PHYSICS",
+        "PigeonFlight"
+      ],
+      "what": "PigeonFlight.sub 读取 PIGEON_PHYSICS 的 cruise/yaw/least/land；这里决定俯冲、擦地和撞树。"
+    },
+    {
+      "part": "太空 / 抓附",
+      "line": 2077,
+      "symbols": [
+        "SPACE_PHYSICS",
+        "WorldState"
+      ],
+      "what": "WorldState 用 SPACE_PHYSICS 的引力、reach、close、land 做轨道与抓附；不改渲染。"
+    },
+    {
+      "part": "HUD / 时间盘",
+      "line": 14737,
+      "symbols": [
+        "HomingHud",
+        "TIME_PRESETS"
+      ],
+      "what": "HUD 只读 onFacts/onSwoops 的数据；时间盘图标由 TIME_PRESETS 名称生成。"
+    },
+    {
+      "part": "字幕 / 教学",
+      "line": 14334,
+      "symbols": [
+        "HowToPlay",
+        "CrashCaption",
+        "AutoPigeonNotice"
+      ],
+      "what": "教学卡是首屏覆盖层；CrashCaption 把 onWord 的屏幕坐标变成飘字。"
+    }
+  ],
+  "events": [
+    {
+      "event": "pointerdown",
+      "handler": "HomingScene.listen",
+      "line": 12184,
+      "effect": "setPointerCapture、held=true、stopAuto、按 x 位置算 steer。"
+    },
+    {
+      "event": "pointermove",
+      "handler": "HomingScene.listen",
+      "line": 12184,
+      "effect": "鼠标或按住拖动时更新 steer。"
+    },
+    {
+      "event": "keydown",
+      "handler": "HomingScene.listen",
+      "line": 12184,
+      "effect": "Space/S 为 hold；←/→/A/D 为 steer；preventDefault。"
+    },
+    {
+      "event": "keyup / blur",
+      "handler": "HomingScene.listen",
+      "line": 12184,
+      "effect": "清除按键与 held，避免卡住输入。"
+    },
+    {
+      "event": "idle",
+      "handler": "HomingScene.startAuto",
+      "line": 13688,
+      "effect": "长时间无输入后创建 AutoPilot；首次输入 stopAuto。"
+    },
+    {
+      "event": "onWord",
+      "handler": "HomingDemo",
+      "line": 14953,
+      "effect": "把场景投影后的拟声词加入字幕列表；同类只留最近一条。"
+    }
+  ],
+  "notes": [
+    "这是解读层，不是运行时替换：原站仍然加载 originals/。",
+    "行号对应 semantic 文件；左侧在解读模式会切到 semantic，点击卡片可跳到对应行。",
+    "别名只改顶层名字；函数内部仍是编译短名。"
+  ]
+}

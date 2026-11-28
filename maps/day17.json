@@ -1,0 +1,661 @@
+{
+  "schema": "codevember.symbol-map.v1",
+  "note": "Symbol-level provenance map, not a full token source map. Maps each top-level alias back to the exact byte offset in the published build.",
+  "originalFile": "originals/assets/homing-kWX1lWpQ.js",
+  "originalSha256": "41b68b3c994ec87140439af55f091c21da029832ea67ac43f8adbc7fd6f559a7",
+  "readableFile": "readable/assets/homing-kWX1lWpQ.js",
+  "semanticFile": "semantic/assets/homing-kWX1lWpQ.js",
+  "semanticSha256": "390fe010eb6079d85d1282e9613d6736377c8c9e6b04af67886a7962fc8a61f7",
+  "symbols": [
+    {
+      "raw": "nr",
+      "semantic": "nativeDefineProperty",
+      "kind": "var",
+      "originalOffset": 4,
+      "originalLine": 1,
+      "originalColumn": 4,
+      "readableLine": 8,
+      "semanticLine": 11
+    },
+    {
+      "raw": "ar",
+      "semantic": "definePropertyValue",
+      "kind": "var",
+      "originalOffset": 36,
+      "originalLine": 2,
+      "originalColumn": 4,
+      "readableLine": 9,
+      "semanticLine": 12
+    },
+    {
+      "raw": "c",
+      "semantic": "defineField",
+      "kind": "var",
+      "originalOffset": 158,
+      "originalLine": 8,
+      "originalColumn": 4,
+      "readableLine": 18,
+      "semanticLine": 21
+    },
+    {
+      "raw": "Rr",
+      "semantic": "AutoPigeonNotice",
+      "kind": "function",
+      "originalOffset": 1747,
+      "originalLine": 131,
+      "originalColumn": 0,
+      "readableLine": 126,
+      "semanticLine": 130
+    },
+    {
+      "raw": "Pr",
+      "semantic": "INK",
+      "kind": "var",
+      "originalOffset": 2277,
+      "originalLine": 150,
+      "originalColumn": 6,
+      "readableLine": 154,
+      "semanticLine": 158
+    },
+    {
+      "raw": "$r",
+      "semantic": "LONG_WORD_LIMIT",
+      "kind": "var",
+      "originalOffset": 2295,
+      "originalLine": 151,
+      "originalColumn": 2,
+      "readableLine": 155,
+      "semanticLine": 159
+    },
+    {
+      "raw": "Ei",
+      "semantic": "isLongWord",
+      "kind": "function",
+      "originalOffset": 2305,
+      "originalLine": 153,
+      "originalColumn": 0,
+      "readableLine": 156,
+      "semanticLine": 160
+    },
+    {
+      "raw": "_r",
+      "semantic": "createSeededRandom",
+      "kind": "function",
+      "originalOffset": 2418,
+      "originalLine": 158,
+      "originalColumn": 0,
+      "readableLine": 163,
+      "semanticLine": 167
+    },
+    {
+      "raw": "cs",
+      "semantic": "fixed1",
+      "kind": "var",
+      "originalOffset": 2652,
+      "originalLine": 166,
+      "originalColumn": 6,
+      "readableLine": 173,
+      "semanticLine": 177
+    },
+    {
+      "raw": "Ur",
+      "semantic": "CrashCaption",
+      "kind": "function",
+      "originalOffset": 2677,
+      "originalLine": 168,
+      "originalColumn": 0,
+      "readableLine": 174,
+      "semanticLine": 178
+    },
+    {
+      "raw": "Vi",
+      "semantic": "createCellRandom",
+      "kind": "function",
+      "originalOffset": 7436,
+      "originalLine": 338,
+      "originalColumn": 0,
+      "readableLine": 375,
+      "semanticLine": 387
+    },
+    {
+      "raw": "gs",
+      "semantic": "CELL_SIZE",
+      "kind": "var",
+      "originalOffset": 7645,
+      "originalLine": 342,
+      "originalColumn": 6,
+      "readableLine": 383,
+      "semanticLine": 395
+    },
+    {
+      "raw": "Eo",
+      "semantic": "CELL_HEIGHT",
+      "kind": "var",
+      "originalOffset": 7657,
+      "originalLine": 343,
+      "originalColumn": 2,
+      "readableLine": 384,
+      "semanticLine": 396
+    },
+    {
+      "raw": "Bi",
+      "semantic": "findAmbient",
+      "kind": "function",
+      "originalOffset": 7667,
+      "originalLine": 345,
+      "originalColumn": 0,
+      "readableLine": 385,
+      "semanticLine": 397
+    },
+    {
+      "raw": "Pa",
+      "semantic": "findAmbientAt",
+      "kind": "function",
+      "originalOffset": 7916,
+      "originalLine": 359,
+      "originalColumn": 0,
+      "readableLine": 400,
+      "semanticLine": 412
+    },
+    {
+      "raw": "No",
+      "semantic": "smooth01",
+      "kind": "var",
+      "originalOffset": 8229,
+      "originalLine": 368,
+      "originalColumn": 6,
+      "readableLine": 413,
+      "semanticLine": 426
+    },
+    {
+      "raw": "Yt",
+      "semantic": "SCENE_DENSITY",
+      "kind": "var",
+      "originalOffset": 8322,
+      "originalLine": 372,
+      "originalColumn": 2,
+      "readableLine": 417,
+      "semanticLine": 430
+    },
+    {
+      "raw": "ds",
+      "semantic": "SITE_CELL",
+      "kind": "var",
+      "originalOffset": 8387,
+      "originalLine": 377,
+      "originalColumn": 2,
+      "readableLine": 422,
+      "semanticLine": 435
+    },
+    {
+      "raw": "qi",
+      "semantic": "findSite",
+      "kind": "function",
+      "originalOffset": 8397,
+      "originalLine": 379,
+      "originalColumn": 0,
+      "readableLine": 423,
+      "semanticLine": 436
+    },
+    {
+      "raw": "Wr",
+      "semantic": "findSiteAt",
+      "kind": "function",
+      "originalOffset": 9207,
+      "originalLine": 405,
+      "originalColumn": 0,
+      "readableLine": 461,
+      "semanticLine": 474
+    },
+    {
+      "raw": "Gr",
+      "semantic": "ZERO",
+      "kind": "var",
+      "originalOffset": 9465,
+      "originalLine": 414,
+      "originalColumn": 6,
+      "readableLine": 476,
+      "semanticLine": 489
+    },
+    {
+      "raw": "Re",
+      "semantic": "WORLD_SIZE",
+      "kind": "var",
+      "originalOffset": 9475,
+      "originalLine": 415,
+      "originalColumn": 2,
+      "readableLine": 477,
+      "semanticLine": 490
+    },
+    {
+      "raw": "Vr",
+      "semantic": "findRidge",
+      "kind": "function",
+      "originalOffset": 9486,
+      "originalLine": 417,
+      "originalColumn": 0,
+      "readableLine": 478,
+      "semanticLine": 491
+    },
+    {
+      "raw": "jt",
+      "semantic": "HOME_LAND",
+      "kind": "var",
+      "originalOffset": 10047,
+      "originalLine": 442,
+      "originalColumn": 6,
+      "readableLine": 512,
+      "semanticLine": 525
+    },
+    {
+      "raw": "Js",
+      "semantic": "LAND_PRESETS",
+      "kind": "var",
+      "originalOffset": 10784,
+      "originalLine": 481,
+      "originalColumn": 2,
+      "readableLine": 551,
+      "semanticLine": 564
+    },
+    {
+      "raw": "$a",
+      "semantic": "fnv1a",
+      "kind": "function",
+      "originalOffset": 24792,
+      "originalLine": 1163,
+      "originalColumn": 0,
+      "readableLine": 1232,
+      "semanticLine": 1245
+    },
+    {
+      "raw": "_a",
+      "semantic": "MIST",
+      "kind": "var",
+      "originalOffset": 25059,
+      "originalLine": 1168,
+      "originalColumn": 6,
+      "readableLine": 1243,
+      "semanticLine": 1256
+    },
+    {
+      "raw": "Br",
+      "semantic": "landIndex",
+      "kind": "function",
+      "originalOffset": 25070,
+      "originalLine": 1170,
+      "originalColumn": 0,
+      "readableLine": 1244,
+      "semanticLine": 1257
+    },
+    {
+      "raw": "Ho",
+      "semantic": "landPreset",
+      "kind": "function",
+      "originalOffset": 25159,
+      "originalLine": 1174,
+      "originalColumn": 0,
+      "readableLine": 1251,
+      "semanticLine": 1264
+    },
+    {
+      "raw": "_t",
+      "semantic": "setLinearColor",
+      "kind": "var",
+      "originalOffset": 26216,
+      "originalLine": 1215,
+      "originalColumn": 6,
+      "readableLine": 1300,
+      "semanticLine": 1313
+    },
+    {
+      "raw": "qr",
+      "semantic": "buildLandRelief",
+      "kind": "function",
+      "originalOffset": 26288,
+      "originalLine": 1220,
+      "originalColumn": 0,
+      "readableLine": 1304,
+      "semanticLine": 1317
+    },
+    {
+      "raw": "dn",
+      "semantic": "luminance",
+      "kind": "var",
+      "originalOffset": 27325,
+      "originalLine": 1235,
+      "originalColumn": 6,
+      "readableLine": 1344,
+      "semanticLine": 1357
+    },
+    {
+      "raw": "ke",
+      "semantic": "scratchColor",
+      "kind": "var",
+      "originalOffset": 27371,
+      "originalLine": 1236,
+      "originalColumn": 2,
+      "readableLine": 1345,
+      "semanticLine": 1358
+    },
+    {
+      "raw": "Dr",
+      "semantic": "configureSky",
+      "kind": "function",
+      "originalOffset": 27384,
+      "originalLine": 1238,
+      "originalColumn": 0,
+      "readableLine": 1346,
+      "semanticLine": 1359
+    },
+    {
+      "raw": "Yo",
+      "semantic": "SKY_EDGE",
+      "kind": "var",
+      "originalOffset": 27634,
+      "originalLine": 1247,
+      "originalColumn": 6,
+      "readableLine": 1360,
+      "semanticLine": 1373
+    },
+    {
+      "raw": "Hr",
+      "semantic": "LandMass",
+      "kind": "class",
+      "originalOffset": 27642,
+      "originalLine": 1248,
+      "originalColumn": 0,
+      "readableLine": 1361,
+      "semanticLine": 1374
+    },
+    {
+      "raw": "Yr",
+      "semantic": "DistantHills",
+      "kind": "class",
+      "originalOffset": 30591,
+      "originalLine": 1322,
+      "originalColumn": 0,
+      "readableLine": 1490,
+      "semanticLine": 1503
+    },
+    {
+      "raw": "Ms",
+      "semantic": "HILL_RADIUS",
+      "kind": "var",
+      "originalOffset": 32490,
+      "originalLine": 1364,
+      "originalColumn": 6,
+      "readableLine": 1566,
+      "semanticLine": 1579
+    },
+    {
+      "raw": "Zr",
+      "semantic": "HILL_ASPECT",
+      "kind": "var",
+      "originalOffset": 32502,
+      "originalLine": 1365,
+      "originalColumn": 2,
+      "readableLine": 1567,
+      "semanticLine": 1580
+    },
+    {
+      "raw": "Xr",
+      "semantic": "HILL_SPAN",
+      "kind": "var",
+      "originalOffset": 32514,
+      "originalLine": 1366,
+      "originalColumn": 2,
+      "readableLine": 1568,
+      "semanticLine": 1581
+    },
+    {
+      "raw": "We",
+      "semantic": "HILL_SCALE",
+      "kind": "var",
+      "originalOffset": 32526,
+      "originalLine": 1367,
+      "originalColumn": 2,
+      "readableLine": 1569,
+      "semanticLine": 1582
+    },
+    {
+      "raw": "Li",
+      "semantic": "HILL_INNER",
+      "kind": "var",
+      "originalOffset": 32542,
+      "originalLine": 1368,
+      "originalColumn": 2,
+      "readableLine": 1570,
+      "semanticLine": 1583
+    },
+    {
+      "raw": "mt",
+      "semantic": "PIGEON_PHYSICS",
+      "kind": "var",
+      "originalOffset": 34995,
+      "originalLine": 1474,
+      "originalColumn": 6,
+      "readableLine": 1701,
+      "semanticLine": 1716
+    },
+    {
+      "raw": "oh",
+      "semantic": "PigeonFlight",
+      "kind": "class",
+      "originalOffset": 35501,
+      "originalLine": 1508,
+      "originalColumn": 0,
+      "readableLine": 1737,
+      "semanticLine": 1756
+    },
+    {
+      "raw": "Z",
+      "semantic": "SPACE_PHYSICS",
+      "kind": "var",
+      "originalOffset": 42832,
+      "originalLine": 1692,
+      "originalColumn": 6,
+      "readableLine": 2057,
+      "semanticLine": 2077
+    },
+    {
+      "raw": "Tt",
+      "semantic": "WorldState",
+      "kind": "class",
+      "originalOffset": 44252,
+      "originalLine": 1764,
+      "originalColumn": 0,
+      "readableLine": 2131,
+      "semanticLine": 2151
+    },
+    {
+      "raw": "nh",
+      "semantic": "AutoPilot",
+      "kind": "class",
+      "originalOffset": 53716,
+      "originalLine": 2040,
+      "originalColumn": 0,
+      "readableLine": 2579,
+      "semanticLine": 2606
+    },
+    {
+      "raw": "W",
+      "semantic": "SPACE_NEBULA",
+      "kind": "var",
+      "originalOffset": 72815,
+      "originalLine": 2541,
+      "originalColumn": 6,
+      "readableLine": 3426,
+      "semanticLine": 3456
+    },
+    {
+      "raw": "Wt",
+      "semantic": "GALAXY_FIELD",
+      "kind": "var",
+      "originalOffset": 117783,
+      "originalLine": 3950,
+      "originalColumn": 6,
+      "readableLine": 5502,
+      "semanticLine": 5536
+    },
+    {
+      "raw": "Ut",
+      "semantic": "IS_MOBILE",
+      "kind": "var",
+      "originalOffset": 250875,
+      "originalLine": 7627,
+      "originalColumn": 6,
+      "readableLine": 11357,
+      "semanticLine": 11391
+    },
+    {
+      "raw": "Ce",
+      "semantic": "PREFERS_REDUCED_MOTION",
+      "kind": "var",
+      "originalOffset": 250989,
+      "originalLine": 7636,
+      "originalColumn": 2,
+      "readableLine": 11366,
+      "semanticLine": 11400
+    },
+    {
+      "raw": "yt",
+      "semantic": "smoothstep01",
+      "kind": "var",
+      "originalOffset": 251507,
+      "originalLine": 7657,
+      "originalColumn": 2,
+      "readableLine": 11397,
+      "semanticLine": 11431
+    },
+    {
+      "raw": "dt",
+      "semantic": "scaledColor",
+      "kind": "var",
+      "originalOffset": 251542,
+      "originalLine": 7658,
+      "originalColumn": 2,
+      "readableLine": 11398,
+      "semanticLine": 11432
+    },
+    {
+      "raw": "Ao",
+      "semantic": "sphericalDirection",
+      "kind": "var",
+      "originalOffset": 251591,
+      "originalLine": 7659,
+      "originalColumn": 2,
+      "readableLine": 11399,
+      "semanticLine": 11433
+    },
+    {
+      "raw": "at",
+      "semantic": "TIME_PRESETS",
+      "kind": "var",
+      "originalOffset": 251789,
+      "originalLine": 7663,
+      "originalColumn": 2,
+      "readableLine": 11413,
+      "semanticLine": 11447
+    },
+    {
+      "raw": "xl",
+      "semantic": "HomingScene",
+      "kind": "class",
+      "originalOffset": 254485,
+      "originalLine": 7754,
+      "originalColumn": 0,
+      "readableLine": 11526,
+      "semanticLine": 11560
+    },
+    {
+      "raw": "Na",
+      "semantic": "DEBUG_MODE",
+      "kind": "var",
+      "originalOffset": 315157,
+      "originalLine": 9015,
+      "originalColumn": 6,
+      "readableLine": 14008,
+      "semanticLine": 14074
+    },
+    {
+      "raw": "kl",
+      "semantic": "DebugPanel",
+      "kind": "function",
+      "originalOffset": 316174,
+      "originalLine": 9055,
+      "originalColumn": 0,
+      "readableLine": 14058,
+      "semanticLine": 14124
+    },
+    {
+      "raw": "zl",
+      "semantic": "EditPanel",
+      "kind": "function",
+      "originalOffset": 319900,
+      "originalLine": 9158,
+      "originalColumn": 0,
+      "readableLine": 14224,
+      "semanticLine": 14294
+    },
+    {
+      "raw": "Al",
+      "semantic": "HowToPlay",
+      "kind": "function",
+      "originalOffset": 320740,
+      "originalLine": 9189,
+      "originalColumn": 0,
+      "readableLine": 14264,
+      "semanticLine": 14334
+    },
+    {
+      "raw": "Ta",
+      "semantic": "useAutoHide",
+      "kind": "function",
+      "originalOffset": 327832,
+      "originalLine": 9415,
+      "originalColumn": 0,
+      "readableLine": 14580,
+      "semanticLine": 14650
+    },
+    {
+      "raw": "Il",
+      "semantic": "SwoopCounter",
+      "kind": "function",
+      "originalOffset": 328459,
+      "originalLine": 9444,
+      "originalColumn": 0,
+      "readableLine": 14617,
+      "semanticLine": 14687
+    },
+    {
+      "raw": "Tl",
+      "semantic": "Hud",
+      "kind": "function",
+      "originalOffset": 329525,
+      "originalLine": 9483,
+      "originalColumn": 0,
+      "readableLine": 14667,
+      "semanticLine": 14737
+    },
+    {
+      "raw": "Oa",
+      "semantic": "formatHeight",
+      "kind": "function",
+      "originalOffset": 332873,
+      "originalLine": 9601,
+      "originalColumn": 0,
+      "readableLine": 14866,
+      "semanticLine": 14936
+    },
+    {
+      "raw": "Wl",
+      "semantic": "HomingDemo",
+      "kind": "function",
+      "originalOffset": 333207,
+      "originalLine": 9606,
+      "originalColumn": 0,
+      "readableLine": 14883,
+      "semanticLine": 14953
+    }
+  ]
+}

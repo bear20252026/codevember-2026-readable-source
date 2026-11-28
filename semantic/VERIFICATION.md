@@ -25,3 +25,11 @@
 | 26 | The Babel Beacon | `index-WW-9L0ZL.js` | 10 | 1 | 通过 |
 
 说明：AST 往返证明只改了标识符，数值、字符串、资源地址、语句顺序和控制流未变；运行检查证明改名没有破坏入口装载。动画逐帧像素对比不在本轮范围内，不能用它宣称任意时刻像素完全一致。
+
+## Day17 解读层
+
+- `symbols/day17.json`：65 条符号记录，包含原名、语义名、类型、原始行、语义行、引用数和角色。
+- `annotations/day17.json`：21 个关键符号、6 条流程、6 张画面映射、6 类事件。
+- `maps/day17.json`：65 条符号级回溯源，记录 originalOffset / originalLine / semanticLine。
+- 浏览器“解读模式”：21 张符号卡、6 条流程正常渲染，页面异常 0；点击卡片可跳到左侧语义源码对应行。
+- 解读模式只读取 `annotations/` 和 `semantic/`；`originals/`、`pretty/`、`readable/` 未改动。

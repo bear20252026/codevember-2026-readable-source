@@ -801,5 +801,16 @@
         "mapping": "semantic/NAMES.md"
       }
     }
+  },
+  "interpretation": {
+    "day": 17,
+    "slug": "homing",
+    "title": "Homing",
+    "annotations": "annotations/day17.json",
+    "symbols": "symbols/day17.json",
+    "map": "maps/day17.json",
+    "symbolsCount": 65,
+    "flowCount": 6,
+    "note": "Read-only interpretation layer. Not used by the runtime; original bytes untouched."
   }
 }
