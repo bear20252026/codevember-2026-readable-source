@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/homesteads-Cfc_LU65.js",
     "semanticSha256": "679b9fb424563170ae52574ed3493ecd8d047e5b6df4638067369d8137f62651",
     "semanticLines": 1603,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Homesteads 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Homesteads 的顶层解读：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -22,6 +22,26 @@
           "symbol": "HomesteadsApp",
           "line": 1383,
           "what": "应用入口；从这里挂载场景、状态与 UI。"
+        },
+        {
+          "symbol": "TIME_PRESETS",
+          "line": 129,
+          "what": "入口直接调用/引用 TIME_PRESETS。"
+        },
+        {
+          "symbol": "WEATHER_PRESETS",
+          "line": 147,
+          "what": "入口直接调用/引用 WEATHER_PRESETS。"
+        },
+        {
+          "symbol": "DEVICE",
+          "line": 161,
+          "what": "入口直接调用/引用 DEVICE。"
+        },
+        {
+          "symbol": "NIGHT_SKY",
+          "line": 163,
+          "what": "入口直接调用/引用 NIGHT_SKY。"
         }
       ]
     },
@@ -30,14 +50,14 @@
       "title": "配置 / 画面",
       "steps": [
         {
-          "symbol": "WEATHER_PRESETS",
-          "line": 147,
-          "what": "天气、云和光照"
-        },
-        {
           "symbol": "TIME_PRESETS",
           "line": 129,
-          "what": "时间盘与场景明暗"
+          "what": "时间预设"
+        },
+        {
+          "symbol": "WEATHER_PRESETS",
+          "line": 147,
+          "what": "天气预设"
         }
       ]
     }
@@ -54,11 +74,41 @@
         "WEATHER_PRESETS",
         "DEVICE",
         "Zs",
-        "NIGHT_SKY"
+        "NIGHT_SKY",
+        "Js"
       ],
       "calledBy": [],
       "visual": "",
       "evidence": "顶层 function，L1383，被引用 1 次"
+    },
+    {
+      "name": "CAMERA_FOCUS",
+      "raw": "F",
+      "kind": "var",
+      "line": 125,
+      "role": "相机焦点",
+      "calls": [],
+      "calledBy": [
+        "Js",
+        "ot"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L125，被引用 5 次"
+    },
+    {
+      "name": "TIME_PRESETS",
+      "raw": "G",
+      "kind": "var",
+      "line": 129,
+      "role": "时间预设",
+      "calls": [],
+      "calledBy": [
+        "ct",
+        "bt",
+        "HomesteadsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L129，被引用 4 次"
     },
     {
       "name": "WEATHER_PRESETS",
@@ -77,49 +127,161 @@
       "evidence": "顶层 var，L147，被引用 5 次"
     },
     {
-      "name": "TIME_PRESETS",
-      "raw": "G",
+      "name": "DEVICE",
+      "raw": "N",
       "kind": "var",
-      "line": 129,
-      "role": "时间预设",
+      "line": 161,
+      "role": "设备/性能",
       "calls": [],
       "calledBy": [
-        "ct",
-        "bt",
+        "Zs",
+        "it",
+        "HAS_WEBGPU",
+        "ot",
         "HomesteadsApp"
       ],
       "visual": "",
-      "evidence": "顶层 var，L129，被引用 4 次"
+      "evidence": "顶层 var，L161，被引用 9 次"
+    },
+    {
+      "name": "NIGHT_SKY",
+      "raw": "ys",
+      "kind": "var",
+      "line": 163,
+      "role": "夜空",
+      "calls": [],
+      "calledBy": [
+        "ot",
+        "HomesteadsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L163，被引用 2 次"
+    },
+    {
+      "name": "REDUCED_MOTION",
+      "raw": "$",
+      "kind": "var",
+      "line": 190,
+      "role": "减弱动画",
+      "calls": [],
+      "calledBy": [
+        "ot"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L190，被引用 4 次"
+    },
+    {
+      "name": "SMOKE_PUFFS",
+      "raw": "K",
+      "kind": "var",
+      "line": 277,
+      "role": "烟雾团",
+      "calls": [],
+      "calledBy": [
+        "ot"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L277，被引用 4 次"
+    },
+    {
+      "name": "FLIES_COUNT",
+      "raw": "gs",
+      "kind": "var",
+      "line": 279,
+      "role": "萤火数量",
+      "calls": [],
+      "calledBy": [
+        "ot"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L279，被引用 2 次"
+    },
+    {
+      "name": "HAS_WEBGPU",
+      "raw": "R",
+      "kind": "var",
+      "line": 280,
+      "role": "WebGPU 能力",
+      "calls": [
+        "DEVICE"
+      ],
+      "calledBy": [
+        "ot",
+        "HomesteadsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L280，被引用 5 次"
+    },
+    {
+      "name": "CLOUD_STORAGE_KEY",
+      "raw": "Ms",
+      "kind": "var",
+      "line": 1247,
+      "role": "本地存储键",
+      "calls": [],
+      "calledBy": [
+        "wt",
+        "HomesteadsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1247，被引用 2 次"
     }
   ],
   "visualMap": [
     {
-      "part": "家园/天气",
-      "line": 147,
+      "part": "相机",
+      "line": 125,
       "symbols": [
-        "WEATHER_PRESETS"
+        "CAMERA_FOCUS"
       ],
-      "what": "天气、云和光照"
+      "what": "看向家园的焦点"
     },
     {
-      "part": "时间/HUD",
+      "part": "时间",
       "line": 129,
       "symbols": [
         "TIME_PRESETS"
       ],
-      "what": "时间盘与场景明暗"
-    }
-  ],
-  "events": [
+      "what": "太阳/月光和天空"
+    },
     {
-      "event": "start",
-      "handler": "inline handler",
-      "effect": "事件监听",
-      "line": 383
+      "part": "天气",
+      "line": 147,
+      "symbols": [
+        "WEATHER_PRESETS"
+      ],
+      "what": "云、雨/雪与雾"
+    },
+    {
+      "part": "夜空",
+      "line": 163,
+      "symbols": [
+        "NIGHT_SKY"
+      ],
+      "what": "星星/夜色"
+    },
+    {
+      "part": "烟/萤火",
+      "line": 277,
+      "symbols": [
+        "SMOKE_PUFFS",
+        "FLIES_COUNT"
+      ],
+      "what": "炊烟与萤火数量"
+    },
+    {
+      "part": "设备",
+      "line": 161,
+      "symbols": [
+        "DEVICE",
+        "HAS_WEBGPU"
+      ],
+      "what": "画质/后端选择"
     }
   ],
+  "events": [],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

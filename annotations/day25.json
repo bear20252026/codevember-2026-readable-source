@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/index-BEp70CHX.js",
     "semanticSha256": "96635900a78d05d4fcdb4fb2318d70afea44dd9a704738ccbfee7963f3a9d00c",
     "semanticLines": 19775,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "A Patch of Mœbius 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "A Patch of Mœbius 的顶层解读：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -32,12 +32,43 @@
         {
           "symbol": "SURFACE_KINDS",
           "line": 8574,
-          "what": "地表类型与配色"
+          "what": "地表类型"
         },
         {
           "symbol": "CRAFT_KINDS",
           "line": 8495,
-          "what": "飞行器与导览点"
+          "what": "飞行器种类"
+        },
+        {
+          "symbol": "FLYER_TYPES",
+          "line": 658,
+          "what": "飞行器类型"
+        },
+        {
+          "symbol": "TIME_RINGS",
+          "line": 3126,
+          "what": "时间环"
+        },
+        {
+          "symbol": "PALETTES",
+          "line": 8149,
+          "what": "配色表"
+        },
+        {
+          "symbol": "DEFAULT_PALETTE",
+          "line": 8097,
+          "what": "默认配色"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI / 文本",
+      "steps": [
+        {
+          "symbol": "STRUCTURE_LABELS",
+          "line": 1453,
+          "what": "结构标签"
         }
       ]
     }
@@ -54,7 +85,8 @@
         "os",
         "$i",
         "is",
-        "Li"
+        "Li",
+        "Ma"
       ],
       "calledBy": [
         "hf"
@@ -76,28 +108,11 @@
       "evidence": "顶层 var，L8574，被引用 103 次"
     },
     {
-      "name": "PALETTES",
-      "raw": "cs",
-      "kind": "var",
-      "line": 8149,
-      "role": "配色",
-      "calls": [],
-      "calledBy": [
-        "la",
-        "xn",
-        "Ld",
-        "Lu",
-        "Ym"
-      ],
-      "visual": "",
-      "evidence": "顶层 var，L8149，被引用 6 次"
-    },
-    {
       "name": "CRAFT_KINDS",
       "raw": "wt",
       "kind": "var",
       "line": 8495,
-      "role": "飞行器类型",
+      "role": "飞行器种类",
       "calls": [],
       "calledBy": [
         "Ld",
@@ -105,6 +120,19 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L8495，被引用 27 次"
+    },
+    {
+      "name": "FLYER_TYPES",
+      "raw": "Js",
+      "kind": "var",
+      "line": 658,
+      "role": "飞行器类型",
+      "calls": [],
+      "calledBy": [
+        "Ei"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L658，被引用 4 次"
     },
     {
       "name": "TOUR_SETTINGS",
@@ -119,26 +147,110 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L475，被引用 2 次"
+    },
+    {
+      "name": "TIME_RINGS",
+      "raw": "cn",
+      "kind": "var",
+      "line": 3126,
+      "role": "时间环",
+      "calls": [],
+      "calledBy": [
+        "Wh",
+        "Gh"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3126，被引用 4 次"
+    },
+    {
+      "name": "PALETTES",
+      "raw": "cs",
+      "kind": "var",
+      "line": 8149,
+      "role": "配色表",
+      "calls": [],
+      "calledBy": [
+        "la",
+        "xn",
+        "Ld",
+        "Lu",
+        "Ym"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L8149，被引用 6 次"
+    },
+    {
+      "name": "DEFAULT_PALETTE",
+      "raw": "Is",
+      "kind": "var",
+      "line": 8097,
+      "role": "默认配色",
+      "calls": [],
+      "calledBy": [
+        "xn",
+        "Ld",
+        "Lu"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L8097，被引用 5 次"
+    },
+    {
+      "name": "STRUCTURE_LABELS",
+      "raw": "Ai",
+      "kind": "var",
+      "line": 1453,
+      "role": "结构标签",
+      "calls": [],
+      "calledBy": [
+        "uh",
+        "gh"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1453，被引用 2 次"
     }
   ],
   "visualMap": [
     {
-      "part": "沙漠/地表",
+      "part": "地表",
       "line": 8574,
       "symbols": [
-        "SURFACE_KINDS",
-        "PALETTES"
+        "SURFACE_KINDS"
       ],
-      "what": "地表类型与配色"
+      "what": "沙漠/地表类型"
     },
     {
-      "part": "飞行器/导览",
-      "line": 8495,
+      "part": "飞行器",
+      "line": 658,
       "symbols": [
-        "CRAFT_KINDS",
+        "FLYER_TYPES",
+        "CRAFT_KINDS"
+      ],
+      "what": "飞行器种类"
+    },
+    {
+      "part": "导览",
+      "line": 475,
+      "symbols": [
         "TOUR_SETTINGS"
       ],
-      "what": "飞行器与导览点"
+      "what": "导览点/镜头"
+    },
+    {
+      "part": "时间",
+      "line": 3126,
+      "symbols": [
+        "TIME_RINGS"
+      ],
+      "what": "时间环/刻度"
+    },
+    {
+      "part": "配色",
+      "line": 8149,
+      "symbols": [
+        "PALETTES",
+        "DEFAULT_PALETTE"
+      ],
+      "what": "整体配色"
     }
   ],
   "events": [
@@ -177,10 +289,22 @@
       "handler": "n",
       "effect": "指针/拖拽交互",
       "line": 4510
+    },
+    {
+      "event": "keydown",
+      "handler": "i",
+      "effect": "键盘输入/快捷键",
+      "line": 5565
+    },
+    {
+      "event": "pointerdown",
+      "handler": "r",
+      "effect": "指针/拖拽交互",
+      "line": 5566
     }
   ],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

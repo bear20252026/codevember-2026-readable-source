@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/pull-4y9-TpUW.js",
     "semanticSha256": "cc9360f490c5698e0bed6058328ae87adb6397ccf522243e16e24d7c1b5ae65e",
     "semanticLines": 7214,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Impressions 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Impressions 的顶层解读：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -22,6 +22,26 @@
           "symbol": "ImpressionsApp",
           "line": 6580,
           "what": "应用入口；从这里挂载场景、状态与 UI。"
+        },
+        {
+          "symbol": "IS_PAINTER",
+          "line": 368,
+          "what": "入口直接调用/引用 IS_PAINTER。"
+        },
+        {
+          "symbol": "STYLE_DEFINITIONS",
+          "line": 3031,
+          "what": "入口直接调用/引用 STYLE_DEFINITIONS。"
+        },
+        {
+          "symbol": "STYLE_META",
+          "line": 3690,
+          "what": "入口直接调用/引用 STYLE_META。"
+        },
+        {
+          "symbol": "STYLE_ORDER",
+          "line": 3722,
+          "what": "入口直接调用/引用 STYLE_ORDER。"
         }
       ]
     },
@@ -30,14 +50,35 @@
       "title": "配置 / 画面",
       "steps": [
         {
-          "symbol": "STYLE_DEFINITIONS",
-          "line": 3031,
-          "what": "印象派风格与画面参数"
+          "symbol": "STYLE_META",
+          "line": 3690,
+          "what": "风格元数据"
         },
         {
-          "symbol": "STYLE_ORDER",
-          "line": 3722,
-          "what": "风格顺序与调色"
+          "symbol": "SURFACE_KINDS",
+          "line": 369,
+          "what": "地表类型"
+        },
+        {
+          "symbol": "paletteFor",
+          "line": 6395,
+          "what": "风格配色"
+        },
+        {
+          "symbol": "readSeed",
+          "line": 6369,
+          "what": "读取种子"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI / 文本",
+      "steps": [
+        {
+          "symbol": "STYLE_TITLES",
+          "line": 3723,
+          "what": "风格标题"
         }
       ]
     }
@@ -54,7 +95,8 @@
         "IS_PAINTER",
         "STYLE_DEFINITIONS",
         "STYLE_META",
-        "STYLE_ORDER"
+        "STYLE_ORDER",
+        "dn"
       ],
       "calledBy": [],
       "visual": "",
@@ -71,14 +113,16 @@
         "Ps",
         "Ga",
         "As",
-        "zs"
+        "zs",
+        "Za"
       ],
       "calledBy": [
         "Cs",
         "ns",
         "os",
         "STYLE_META",
-        "kn"
+        "kn",
+        "vn"
       ],
       "visual": "",
       "evidence": "顶层 var，L3031，被引用 21 次"
@@ -94,7 +138,8 @@
         "an",
         "nn",
         "on",
-        "ln"
+        "ln",
+        "rn"
       ],
       "calledBy": [
         "STYLE_TITLES",
@@ -124,6 +169,78 @@
       "evidence": "顶层 var，L3722，被引用 6 次"
     },
     {
+      "name": "STYLE_TITLES",
+      "raw": "Rt",
+      "kind": "var",
+      "line": 3723,
+      "role": "风格标题",
+      "calls": [
+        "STYLE_META"
+      ],
+      "calledBy": [
+        "En",
+        "Pn"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3723，被引用 4 次"
+    },
+    {
+      "name": "STYLE_KEYS",
+      "raw": "Je",
+      "kind": "var",
+      "line": 120,
+      "role": "风格键",
+      "calls": [],
+      "calledBy": [
+        "normalizeStyles",
+        "pickStyle",
+        "Na",
+        "Oa",
+        "qa",
+        "STYLE_ORDER"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L120，被引用 9 次"
+    },
+    {
+      "name": "IS_PAINTER",
+      "raw": "De",
+      "kind": "var",
+      "line": 368,
+      "role": "画家模式",
+      "calls": [
+        "Fa"
+      ],
+      "calledBy": [
+        "kn",
+        "Mn",
+        "Pn",
+        "paletteFor",
+        "Hs",
+        "Ts"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L368，被引用 12 次"
+    },
+    {
+      "name": "SURFACE_KINDS",
+      "raw": "c",
+      "kind": "var",
+      "line": 369,
+      "role": "地表类型",
+      "calls": [],
+      "calledBy": [
+        "Dt",
+        "Ga",
+        "Za",
+        "en",
+        "sn",
+        "on"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L369，被引用 173 次"
+    },
+    {
       "name": "paletteFor",
       "raw": "Ss",
       "kind": "var",
@@ -139,26 +256,86 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L6395，被引用 2 次"
+    },
+    {
+      "name": "readSeed",
+      "raw": "Wt",
+      "kind": "function",
+      "line": 6369,
+      "role": "读取种子",
+      "calls": [],
+      "calledBy": [
+        "xs",
+        "ImpressionsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L6369，被引用 4 次"
+    },
+    {
+      "name": "readStyle",
+      "raw": "Ht",
+      "kind": "function",
+      "line": 6386,
+      "role": "读取风格",
+      "calls": [
+        "hn"
+      ],
+      "calledBy": [
+        "xs",
+        "ImpressionsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L6386，被引用 4 次"
     }
   ],
   "visualMap": [
     {
-      "part": "风格/画面",
+      "part": "风格",
       "line": 3031,
       "symbols": [
-        "STYLE_DEFINITIONS",
-        "STYLE_META"
+        "STYLE_DEFINITIONS"
       ],
-      "what": "印象派风格与画面参数"
+      "what": "印象派风格参数"
     },
     {
-      "part": "顺序/配色",
+      "part": "元数据",
+      "line": 3690,
+      "symbols": [
+        "STYLE_META"
+      ],
+      "what": "风格名称/说明"
+    },
+    {
+      "part": "顺序",
       "line": 3722,
       "symbols": [
-        "STYLE_ORDER",
+        "STYLE_ORDER"
+      ],
+      "what": "风格切换顺序"
+    },
+    {
+      "part": "标题",
+      "line": 3723,
+      "symbols": [
+        "STYLE_TITLES"
+      ],
+      "what": "风格标题"
+    },
+    {
+      "part": "地表",
+      "line": 369,
+      "symbols": [
+        "SURFACE_KINDS"
+      ],
+      "what": "画面地表类型"
+    },
+    {
+      "part": "配色",
+      "line": 6395,
+      "symbols": [
         "paletteFor"
       ],
-      "what": "风格顺序与调色"
+      "what": "按风格取色"
     }
   ],
   "events": [
@@ -197,10 +374,16 @@
       "handler": "m",
       "effect": "滚轮/缩放",
       "line": 4759
+    },
+    {
+      "event": "keydown",
+      "handler": "I",
+      "effect": "键盘输入/快捷键",
+      "line": 6829
     }
   ],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

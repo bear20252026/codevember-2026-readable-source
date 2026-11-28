@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/theatre-3rq4-fYN.js",
     "semanticSha256": "50438b8b9ce47f36b007d58754b120e451e8536ce9f520e134f22d0b700e2f3e",
     "semanticLines": 4914,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Mœbius strip 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Mœbius strip 的顶层解读：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -22,6 +22,26 @@
           "symbol": "MoebiusApp",
           "line": 4542,
           "what": "应用入口；从这里挂载场景、状态与 UI。"
+        },
+        {
+          "symbol": "CHAPTER_ICON",
+          "line": 4428,
+          "what": "入口直接调用/引用 CHAPTER_ICON。"
+        },
+        {
+          "symbol": "TITLE",
+          "line": 4518,
+          "what": "入口直接调用/引用 TITLE。"
+        },
+        {
+          "symbol": "HAS_HOVER",
+          "line": 4519,
+          "what": "入口直接调用/引用 HAS_HOVER。"
+        },
+        {
+          "symbol": "readSeed",
+          "line": 4525,
+          "what": "入口直接调用/引用 readSeed。"
         }
       ]
     },
@@ -30,14 +50,50 @@
       "title": "配置 / 画面",
       "steps": [
         {
-          "symbol": "CHAPTER_IDS",
-          "line": 1086,
-          "what": "章节切换与标题"
+          "symbol": "GATE_WIDTH",
+          "line": 103,
+          "what": "门宽"
         },
         {
-          "symbol": "HAS_HOVER",
-          "line": 4519,
-          "what": "悬停/指针反馈"
+          "symbol": "GATE_HEIGHT",
+          "line": 104,
+          "what": "门高"
+        },
+        {
+          "symbol": "GATE_DEPTH",
+          "line": 105,
+          "what": "门深"
+        },
+        {
+          "symbol": "GATE_SKEW",
+          "line": 107,
+          "what": "门斜切"
+        },
+        {
+          "symbol": "GATE_LIFT",
+          "line": 108,
+          "what": "门抬升"
+        },
+        {
+          "symbol": "readSeed",
+          "line": 4525,
+          "what": "读取种子"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI / 文本",
+      "steps": [
+        {
+          "symbol": "CHAPTER_ICON",
+          "line": 4428,
+          "what": "章节图标"
+        },
+        {
+          "symbol": "TITLE",
+          "line": 4518,
+          "what": "标题"
         }
       ]
     }
@@ -54,28 +110,114 @@
         "on",
         "an",
         "rn",
-        "CHAPTER_ICON"
+        "CHAPTER_ICON",
+        "un"
       ],
       "calledBy": [],
       "visual": "",
       "evidence": "顶层 function，L4542，被引用 1 次"
     },
     {
+      "name": "GATE_WIDTH",
+      "raw": "kt",
+      "kind": "var",
+      "line": 103,
+      "role": "门宽",
+      "calls": [],
+      "calledBy": [
+        "Pt",
+        "Ms"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L103，被引用 8 次"
+    },
+    {
+      "name": "GATE_HEIGHT",
+      "raw": "Oe",
+      "kind": "var",
+      "line": 104,
+      "role": "门高",
+      "calls": [],
+      "calledBy": [
+        "Pt",
+        "Ms"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L104，被引用 2 次"
+    },
+    {
+      "name": "GATE_DEPTH",
+      "raw": "Ae",
+      "kind": "var",
+      "line": 105,
+      "role": "门深",
+      "calls": [],
+      "calledBy": [
+        "Pt",
+        "Ms"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L105，被引用 2 次"
+    },
+    {
+      "name": "GATE_SKEW",
+      "raw": "Ce",
+      "kind": "var",
+      "line": 107,
+      "role": "门斜切",
+      "calls": [],
+      "calledBy": [
+        "Pt",
+        "Ms"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L107，被引用 2 次"
+    },
+    {
+      "name": "GATE_LIFT",
+      "raw": "_e",
+      "kind": "var",
+      "line": 108,
+      "role": "门抬升",
+      "calls": [],
+      "calledBy": [
+        "Pt",
+        "Ms"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L108，被引用 2 次"
+    },
+    {
       "name": "CHAPTER_IDS",
       "raw": "Lt",
       "kind": "var",
       "line": 1086,
-      "role": "章节列表",
+      "role": "章节 ID",
       "calls": [],
       "calledBy": [
         "Is",
         "me",
         "Gt",
         "Ns",
-        "Os"
+        "Os",
+        "As"
       ],
       "visual": "",
       "evidence": "顶层 var，L1086，被引用 6 次"
+    },
+    {
+      "name": "CHAPTER_ICON",
+      "raw": "ee",
+      "kind": "var",
+      "line": 4428,
+      "role": "章节图标",
+      "calls": [],
+      "calledBy": [
+        "un",
+        "MoebiusApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L4428，被引用 3 次"
     },
     {
       "name": "TITLE",
@@ -102,25 +244,78 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L4519，被引用 4 次"
+    },
+    {
+      "name": "DEGREES",
+      "raw": "U",
+      "kind": "var",
+      "line": 1813,
+      "role": "度制转换",
+      "calls": [],
+      "calledBy": [
+        "nn"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1813，被引用 30 次"
+    },
+    {
+      "name": "readSeed",
+      "raw": "Ee",
+      "kind": "function",
+      "line": 4525,
+      "role": "读取种子",
+      "calls": [],
+      "calledBy": [
+        "MoebiusApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L4525，被引用 2 次"
     }
   ],
   "visualMap": [
     {
-      "part": "剧场/章节",
+      "part": "门体",
+      "line": 103,
+      "symbols": [
+        "GATE_WIDTH",
+        "GATE_HEIGHT",
+        "GATE_DEPTH"
+      ],
+      "what": "门洞尺寸"
+    },
+    {
+      "part": "门形",
+      "line": 107,
+      "symbols": [
+        "GATE_SKEW",
+        "GATE_LIFT"
+      ],
+      "what": "斜切/抬升"
+    },
+    {
+      "part": "章节",
       "line": 1086,
       "symbols": [
         "CHAPTER_IDS",
-        "TITLE"
+        "CHAPTER_ICON"
       ],
-      "what": "章节切换与标题"
+      "what": "章节切换与图标"
     },
     {
-      "part": "交互",
+      "part": "标题",
+      "line": 4518,
+      "symbols": [
+        "TITLE"
+      ],
+      "what": "章节标题"
+    },
+    {
+      "part": "悬停",
       "line": 4519,
       "symbols": [
         "HAS_HOVER"
       ],
-      "what": "悬停/指针反馈"
+      "what": "指针/悬停反馈"
     }
   ],
   "events": [
@@ -159,10 +354,22 @@
       "handler": "d",
       "effect": "指针/拖拽交互",
       "line": 4188
+    },
+    {
+      "event": "pointerup",
+      "handler": "f",
+      "effect": "指针/拖拽交互",
+      "line": 4189
+    },
+    {
+      "event": "pointercancel",
+      "handler": "f",
+      "effect": "指针/拖拽交互",
+      "line": 4190
     }
   ],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

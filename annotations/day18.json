@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/index-DggZJaXK.js",
     "semanticSha256": "ebda5e1e3dc4ea1ff72d2f3ef796249d880198fef2aae02da1cd1c7f9043b450",
     "semanticLines": 7558,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Bonsai in the clouds 的顶层解读骨架：入口、主类、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Bonsai in the clouds 的顶层解读：入口、主类、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -22,6 +22,11 @@
           "symbol": "BonsaiApp",
           "line": 7268,
           "what": "应用入口；从这里挂载场景、状态与 UI。"
+        },
+        {
+          "symbol": "TOUR_SHOTS",
+          "line": 6571,
+          "what": "入口直接调用/引用 TOUR_SHOTS。"
         }
       ]
     },
@@ -33,6 +38,26 @@
           "symbol": "BonsaiScene",
           "line": 4600,
           "what": "主类/状态容器；承载画面更新与交互。"
+        },
+        {
+          "symbol": "BONSAI_PARAMS",
+          "line": 539,
+          "what": "被主类直接调用/引用。"
+        },
+        {
+          "symbol": "GARDEN_PARAMS",
+          "line": 1849,
+          "what": "被主类直接调用/引用。"
+        },
+        {
+          "symbol": "GLOW_STATE",
+          "line": 2473,
+          "what": "被主类直接调用/引用。"
+        },
+        {
+          "symbol": "BARK_PARAMS",
+          "line": 2485,
+          "what": "被主类直接调用/引用。"
         }
       ]
     },
@@ -43,12 +68,32 @@
         {
           "symbol": "BONSAI_PARAMS",
           "line": 539,
-          "what": "盆栽造型与庭院布局"
+          "what": "盆栽参数"
         },
         {
           "symbol": "GLOW_STATE",
           "line": 2473,
-          "what": "发光状态与树皮材质"
+          "what": "发光状态"
+        },
+        {
+          "symbol": "BARK_PARAMS",
+          "line": 2485,
+          "what": "树皮材质"
+        },
+        {
+          "symbol": "TIME_PRESETS",
+          "line": 3801,
+          "what": "时间预设"
+        },
+        {
+          "symbol": "TOUR_SHOTS",
+          "line": 6571,
+          "what": "导览镜头"
+        },
+        {
+          "symbol": "GeometryBuilder",
+          "line": 348,
+          "what": "几何构建"
         }
       ]
     }
@@ -65,7 +110,8 @@
         "ye",
         "Qo",
         "Se",
-        "Oe"
+        "Oe",
+        "la"
       ],
       "calledBy": [
         "Da"
@@ -84,7 +130,8 @@
         "defineField",
         "ro",
         "BONSAI_PARAMS",
-        "Ae"
+        "Ae",
+        "GARDEN_PARAMS"
       ],
       "calledBy": [
         "Oe"
@@ -132,7 +179,8 @@
         "ko",
         "cs",
         "Gs",
-        "ae"
+        "ae",
+        "Ro"
       ],
       "visual": "",
       "evidence": "顶层 var，L2473，被引用 21 次"
@@ -150,26 +198,172 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L2485，被引用 10 次"
+    },
+    {
+      "name": "CAMERA_ARC",
+      "raw": "K",
+      "kind": "var",
+      "line": 3186,
+      "role": "相机弧线",
+      "calls": [],
+      "calledBy": [
+        "Vo",
+        "No",
+        "_a",
+        "Eo"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3186，被引用 19 次"
+    },
+    {
+      "name": "TIME_PRESETS",
+      "raw": "st",
+      "kind": "var",
+      "line": 3801,
+      "role": "时间预设",
+      "calls": [],
+      "calledBy": [
+        "ye",
+        "Jo",
+        "ta",
+        "gs",
+        "fs",
+        "BonsaiScene"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3801，被引用 16 次"
+    },
+    {
+      "name": "TREE_LAYOUT",
+      "raw": "Ws",
+      "kind": "var",
+      "line": 3947,
+      "role": "树布局",
+      "calls": [],
+      "calledBy": [
+        "Xs",
+        "BonsaiScene"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3947，被引用 2 次"
+    },
+    {
+      "name": "TOUR_SHOTS",
+      "raw": "Ue",
+      "kind": "var",
+      "line": 6571,
+      "role": "导览镜头",
+      "calls": [],
+      "calledBy": [
+        "wa",
+        "BonsaiApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L6571，被引用 3 次"
+    },
+    {
+      "name": "NoiseField",
+      "raw": "Xe",
+      "kind": "class",
+      "line": 245,
+      "role": "噪声场",
+      "calls": [
+        "defineField",
+        "co",
+        "smootherstep",
+        "lerp"
+      ],
+      "calledBy": [
+        "uo",
+        "wo",
+        "xo"
+      ],
+      "visual": "",
+      "evidence": "顶层 class，L245，被引用 3 次"
+    },
+    {
+      "name": "GeometryBuilder",
+      "raw": "Rs",
+      "kind": "class",
+      "line": 348,
+      "role": "几何构建",
+      "calls": [
+        "defineField",
+        "ho"
+      ],
+      "calledBy": [
+        "uo",
+        "po"
+      ],
+      "visual": "",
+      "evidence": "顶层 class，L348，被引用 2 次"
+    },
+    {
+      "name": "NoiseTexture",
+      "raw": "Kt",
+      "kind": "class",
+      "line": 555,
+      "role": "噪声纹理",
+      "calls": [
+        "defineField"
+      ],
+      "calledBy": [
+        "uo"
+      ],
+      "visual": "",
+      "evidence": "顶层 class，L555，被引用 5 次"
     }
   ],
   "visualMap": [
     {
-      "part": "盆栽/云",
+      "part": "盆栽",
       "line": 539,
       "symbols": [
-        "BONSAI_PARAMS",
-        "GARDEN_PARAMS"
+        "BONSAI_PARAMS"
       ],
-      "what": "盆栽造型与庭院布局"
+      "what": "树形/枝叶参数"
     },
     {
-      "part": "发光/树皮",
-      "line": 2473,
+      "part": "庭院",
+      "line": 1849,
       "symbols": [
-        "GLOW_STATE",
+        "GARDEN_PARAMS"
+      ],
+      "what": "庭院布局与地面"
+    },
+    {
+      "part": "树皮",
+      "line": 2485,
+      "symbols": [
         "BARK_PARAMS"
       ],
-      "what": "发光状态与树皮材质"
+      "what": "树皮材质/颜色"
+    },
+    {
+      "part": "发光",
+      "line": 2473,
+      "symbols": [
+        "GLOW_STATE"
+      ],
+      "what": "发光强度/状态"
+    },
+    {
+      "part": "相机/导览",
+      "line": 3186,
+      "symbols": [
+        "CAMERA_ARC",
+        "TOUR_SHOTS"
+      ],
+      "what": "镜头弧线与导览机位"
+    },
+    {
+      "part": "噪声/几何",
+      "line": 245,
+      "symbols": [
+        "NoiseField",
+        "GeometryBuilder"
+      ],
+      "what": "云与树几何"
     }
   ],
   "events": [
@@ -199,7 +393,7 @@
     }
   ],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

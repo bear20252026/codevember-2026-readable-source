@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/glass-CpAcbh5U.js",
     "semanticSha256": "612bf6c6429c7adc04514188a78c5332391002c3aab4885ac953f595b3605e7c",
     "semanticLines": 1122,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Glass worlds 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Glass worlds 的顶层解读：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -22,6 +22,16 @@
           "symbol": "GlassWorldsApp",
           "line": 911,
           "what": "应用入口；从这里挂载场景、状态与 UI。"
+        },
+        {
+          "symbol": "worldForSeed",
+          "line": 293,
+          "what": "入口直接调用/引用 worldForSeed。"
+        },
+        {
+          "symbol": "readSeedFromHash",
+          "line": 847,
+          "what": "入口直接调用/引用 readSeedFromHash。"
         }
       ]
     },
@@ -30,14 +40,24 @@
       "title": "配置 / 画面",
       "steps": [
         {
-          "symbol": "FLUID_KINDS",
-          "line": 56,
-          "what": "球内流体、玻璃色和折射"
-        },
-        {
           "symbol": "MIST_PRESETS",
           "line": 198,
-          "what": "雾浓度与世界种子"
+          "what": "雾气预设"
+        },
+        {
+          "symbol": "WORLD_SEEDS",
+          "line": 288,
+          "what": "世界种子"
+        },
+        {
+          "symbol": "worldForSeed",
+          "line": 293,
+          "what": "按种子生成世界"
+        },
+        {
+          "symbol": "readSeedFromHash",
+          "line": 847,
+          "what": "从地址读取种子"
         }
       ]
     }
@@ -74,6 +94,19 @@
       "evidence": "顶层 var，L56，被引用 4 次"
     },
     {
+      "name": "FLUID_DENSITY",
+      "raw": "Q",
+      "kind": "var",
+      "line": 65,
+      "role": "流体密度",
+      "calls": [],
+      "calledBy": [
+        "buildWorld"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L65，被引用 2 次"
+    },
+    {
       "name": "GLASS_TINTS",
       "raw": "Z",
       "kind": "var",
@@ -87,6 +120,19 @@
       "evidence": "顶层 var，L116，被引用 2 次"
     },
     {
+      "name": "normalizeFluid",
+      "raw": "K",
+      "kind": "var",
+      "line": 189,
+      "role": "流体归一化",
+      "calls": [],
+      "calledBy": [
+        "buildWorld"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L189，被引用 3 次"
+    },
+    {
       "name": "MIST_PRESETS",
       "raw": "ee",
       "kind": "var",
@@ -98,30 +144,148 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L198，被引用 2 次"
+    },
+    {
+      "name": "WORLD_SEEDS",
+      "raw": "se",
+      "kind": "var",
+      "line": 288,
+      "role": "世界种子",
+      "calls": [],
+      "calledBy": [
+        "worldForSeed"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L288，被引用 2 次"
+    },
+    {
+      "name": "worldForSeed",
+      "raw": "U",
+      "kind": "function",
+      "line": 293,
+      "role": "按种子生成世界",
+      "calls": [
+        "Re",
+        "WORLD_SEEDS",
+        "buildWorld"
+      ],
+      "calledBy": [
+        "qe",
+        "GlassWorldsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L293，被引用 3 次"
+    },
+    {
+      "name": "buildWorld",
+      "raw": "te",
+      "kind": "function",
+      "line": 305,
+      "role": "世界构建",
+      "calls": [
+        "Me",
+        "FLUID_KINDS",
+        "FLUID_DENSITY",
+        "Fe",
+        "Ce",
+        "Ee"
+      ],
+      "calledBy": [
+        "worldForSeed"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L305，被引用 2 次"
+    },
+    {
+      "name": "readSeedFromHash",
+      "raw": "ie",
+      "kind": "var",
+      "line": 847,
+      "role": "从地址读取种子",
+      "calls": [],
+      "calledBy": [
+        "GlassWorldsApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L847，被引用 2 次"
+    },
+    {
+      "name": "IS_MOBILE_DEVICE",
+      "raw": "V",
+      "kind": "var",
+      "line": 514,
+      "role": "移动端检测",
+      "calls": [],
+      "calledBy": [
+        "Ge",
+        "qe"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L514，被引用 3 次"
+    },
+    {
+      "name": "MAX_PIXEL_RATIO",
+      "raw": "Y",
+      "kind": "var",
+      "line": 515,
+      "role": "像素比上限",
+      "calls": [],
+      "calledBy": [
+        "Ge",
+        "De",
+        "qe"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L515，被引用 3 次"
     }
   ],
   "visualMap": [
     {
-      "part": "玻璃球/流体",
+      "part": "流体",
       "line": 56,
       "symbols": [
         "FLUID_KINDS",
-        "GLASS_TINTS"
+        "FLUID_DENSITY"
       ],
-      "what": "球内流体、玻璃色和折射"
+      "what": "球内流体种类与密度"
     },
     {
-      "part": "雾/世界",
+      "part": "玻璃",
+      "line": 116,
+      "symbols": [
+        "GLASS_TINTS"
+      ],
+      "what": "玻璃球颜色/折射"
+    },
+    {
+      "part": "雾",
       "line": 198,
       "symbols": [
         "MIST_PRESETS"
       ],
-      "what": "雾浓度与世界种子"
+      "what": "雾浓度与空间层次"
+    },
+    {
+      "part": "世界",
+      "line": 288,
+      "symbols": [
+        "WORLD_SEEDS",
+        "buildWorld"
+      ],
+      "what": "种子决定球内世界"
+    },
+    {
+      "part": "种子 URL",
+      "line": 847,
+      "symbols": [
+        "readSeedFromHash"
+      ],
+      "what": "地址栏恢复世界"
     }
   ],
   "events": [],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

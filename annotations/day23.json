@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/index-kK3pWuF_.js",
     "semanticSha256": "8f28c1af366117e9b0030045748faec3f1b1b08fec74e48d0dc6160efbc2fee0",
     "semanticLines": 1956,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Fractal Voids 的顶层解读骨架：主类、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Fractal Voids 的顶层解读：主类、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "main",
@@ -22,6 +22,11 @@
           "symbol": "FractalForm",
           "line": 151,
           "what": "主类/状态容器；承载画面更新与交互。"
+        },
+        {
+          "symbol": "FORM_DEFAULTS",
+          "line": 98,
+          "what": "被主类直接调用/引用。"
         }
       ]
     },
@@ -30,14 +35,29 @@
       "title": "配置 / 画面",
       "steps": [
         {
-          "symbol": "FractalForm",
-          "line": 151,
-          "what": "空洞形状与预设"
+          "symbol": "FORM_DEFAULTS",
+          "line": 98,
+          "what": "默认形状参数"
+        },
+        {
+          "symbol": "FORM_PRESETS",
+          "line": 1252,
+          "what": "形状预设"
+        },
+        {
+          "symbol": "PORTAL_FORM",
+          "line": 1244,
+          "what": "传送门形状"
         },
         {
           "symbol": "MATERIAL_PALETTES",
           "line": 1153,
           "what": "材质配色"
+        },
+        {
+          "symbol": "MATERIAL_KEYS",
+          "line": 1242,
+          "what": "材质键"
         }
       ]
     }
@@ -62,6 +82,20 @@
       "evidence": "顶层 class，L151，被引用 2 次"
     },
     {
+      "name": "FORM_DEFAULTS",
+      "raw": "zt",
+      "kind": "var",
+      "line": 98,
+      "role": "默认形状参数",
+      "calls": [],
+      "calledBy": [
+        "FractalForm",
+        "PORTAL_FORM"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L98，被引用 3 次"
+    },
+    {
       "name": "FORM_PRESETS",
       "raw": "Et",
       "kind": "var",
@@ -79,6 +113,38 @@
       "evidence": "顶层 var，L1252，被引用 4 次"
     },
     {
+      "name": "LOOP_FORMS",
+      "raw": "rt",
+      "kind": "var",
+      "line": 1296,
+      "role": "循环形状",
+      "calls": [
+        "FORM_PRESETS"
+      ],
+      "calledBy": [
+        "he"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1296，被引用 4 次"
+    },
+    {
+      "name": "PORTAL_FORM",
+      "raw": "X",
+      "kind": "var",
+      "line": 1244,
+      "role": "传送门形状",
+      "calls": [
+        "FORM_DEFAULTS"
+      ],
+      "calledBy": [
+        "FORM_PRESETS",
+        "he",
+        "Jt"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1244，被引用 7 次"
+    },
+    {
       "name": "MATERIAL_PALETTES",
       "raw": "kt",
       "kind": "var",
@@ -91,25 +157,64 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L1153，被引用 4 次"
+    },
+    {
+      "name": "MATERIAL_KEYS",
+      "raw": "gt",
+      "kind": "var",
+      "line": 1242,
+      "role": "材质键",
+      "calls": [],
+      "calledBy": [
+        "Fe",
+        "Ve",
+        "Re"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1242，被引用 4 次"
     }
   ],
   "visualMap": [
     {
-      "part": "分形/形状",
+      "part": "分形",
       "line": 151,
       "symbols": [
-        "FractalForm",
+        "FractalForm"
+      ],
+      "what": "空洞形状/迭代"
+    },
+    {
+      "part": "默认",
+      "line": 98,
+      "symbols": [
+        "FORM_DEFAULTS"
+      ],
+      "what": "默认形态"
+    },
+    {
+      "part": "预设",
+      "line": 1252,
+      "symbols": [
         "FORM_PRESETS"
       ],
-      "what": "空洞形状与预设"
+      "what": "形态预设"
+    },
+    {
+      "part": "循环",
+      "line": 1296,
+      "symbols": [
+        "LOOP_FORMS"
+      ],
+      "what": "循环变形"
     },
     {
       "part": "材质",
       "line": 1153,
       "symbols": [
-        "MATERIAL_PALETTES"
+        "MATERIAL_PALETTES",
+        "MATERIAL_KEYS"
       ],
-      "what": "材质配色"
+      "what": "材质配色/键"
     }
   ],
   "events": [
@@ -145,7 +250,7 @@
     }
   ],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "入口模块不是页面外壳；它导出共享工具/数据，页面装配在相邻模块。这里只解读入口模块。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]

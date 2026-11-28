@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/voxel-BkR6gdql.js",
     "semanticSha256": "5deae34cf9ac518aa2fe118bf1fab7653bb71dabd0bbf85455f7e637e43e5f87",
     "semanticLines": 436,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Voxel valley 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Voxel valley 的顶层解读：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -22,6 +22,26 @@
           "symbol": "VoxelApp",
           "line": 128,
           "what": "应用入口；从这里挂载场景、状态与 UI。"
+        },
+        {
+          "symbol": "VALLEYS",
+          "line": 39,
+          "what": "入口直接调用/引用 VALLEYS。"
+        },
+        {
+          "symbol": "formatCount",
+          "line": 105,
+          "what": "入口直接调用/引用 formatCount。"
+        },
+        {
+          "symbol": "formatLatitude",
+          "line": 106,
+          "what": "入口直接调用/引用 formatLatitude。"
+        },
+        {
+          "symbol": "VOXEL_HINTS",
+          "line": 108,
+          "what": "入口直接调用/引用 VOXEL_HINTS。"
         }
       ]
     },
@@ -32,12 +52,48 @@
         {
           "symbol": "VALLEYS",
           "line": 39,
-          "what": "地形高度、体素块和山谷颜色"
+          "what": "山谷数据"
+        },
+        {
+          "symbol": "SURFACE_NAMES",
+          "line": 126,
+          "what": "地表名称"
+        },
+        {
+          "symbol": "TIME_NAMES",
+          "line": 127,
+          "what": "时间段名称"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI / 文本",
+      "steps": [
+        {
+          "symbol": "SURFACE_NAMES",
+          "line": 126,
+          "what": "地表名称"
+        },
+        {
+          "symbol": "TIME_NAMES",
+          "line": 127,
+          "what": "时间段名称"
         },
         {
           "symbol": "VOXEL_HINTS",
           "line": 108,
-          "what": "视角和操作提示"
+          "what": "操作提示"
+        },
+        {
+          "symbol": "formatCount",
+          "line": 105,
+          "what": "数值格式化"
+        },
+        {
+          "symbol": "formatLatitude",
+          "line": 106,
+          "what": "纬度格式化"
         }
       ]
     }
@@ -54,7 +110,8 @@
         "formatCount",
         "formatLatitude",
         "VOXEL_HINTS",
-        "SURFACE_NAMES"
+        "SURFACE_NAMES",
+        "TIME_NAMES"
       ],
       "calledBy": [],
       "visual": "",
@@ -80,13 +137,39 @@
       "raw": "d",
       "kind": "var",
       "line": 38,
-      "role": "体素网格尺寸",
+      "role": "体素尺寸",
       "calls": [],
       "calledBy": [
         "VALLEYS"
       ],
       "visual": "",
       "evidence": "顶层 var，L38，被引用 6 次"
+    },
+    {
+      "name": "SURFACE_NAMES",
+      "raw": "ie",
+      "kind": "var",
+      "line": 126,
+      "role": "地表名称",
+      "calls": [],
+      "calledBy": [
+        "VoxelApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L126，被引用 1 次"
+    },
+    {
+      "name": "TIME_NAMES",
+      "raw": "ce",
+      "kind": "var",
+      "line": 127,
+      "role": "时间段名称",
+      "calls": [],
+      "calledBy": [
+        "VoxelApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L127，被引用 1 次"
     },
     {
       "name": "VOXEL_HINTS",
@@ -100,17 +183,66 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L108，被引用 1 次"
+    },
+    {
+      "name": "formatCount",
+      "raw": "b",
+      "kind": "var",
+      "line": 105,
+      "role": "数值格式化",
+      "calls": [],
+      "calledBy": [
+        "VoxelApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L105，被引用 5 次"
+    },
+    {
+      "name": "formatLatitude",
+      "raw": "W",
+      "kind": "var",
+      "line": 106,
+      "role": "纬度格式化",
+      "calls": [],
+      "calledBy": [
+        "VoxelApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L106，被引用 2 次"
     }
   ],
   "visualMap": [
     {
-      "part": "山谷/体素",
+      "part": "体素地形",
       "line": 39,
       "symbols": [
-        "VALLEYS",
+        "VALLEYS"
+      ],
+      "what": "山谷高度与颜色数据"
+    },
+    {
+      "part": "网格密度",
+      "line": 38,
+      "symbols": [
         "VOXEL_SIZE"
       ],
-      "what": "地形高度、体素块和山谷颜色"
+      "what": "体素块尺寸/分辨率"
+    },
+    {
+      "part": "地表标签",
+      "line": 126,
+      "symbols": [
+        "SURFACE_NAMES"
+      ],
+      "what": "不同地表的显示名"
+    },
+    {
+      "part": "时间",
+      "line": 127,
+      "symbols": [
+        "TIME_NAMES"
+      ],
+      "what": "时间段文案"
     },
     {
       "part": "HUD",
@@ -118,12 +250,12 @@
       "symbols": [
         "VOXEL_HINTS"
       ],
-      "what": "视角和操作提示"
+      "what": "视角/操作提示"
     }
   ],
   "events": [],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

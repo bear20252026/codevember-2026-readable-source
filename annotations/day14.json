@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/flight-DKvlOcIt.js",
     "semanticSha256": "3cd467b3c30d1f934710dbcd83aa8fb78cccc4dfbf6409a99766c3d4b2309170",
     "semanticLines": 819,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Cloud flight 的顶层解读骨架：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Cloud flight 的顶层解读：入口、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -22,6 +22,16 @@
           "symbol": "CloudFlightApp",
           "line": 695,
           "what": "应用入口；从这里挂载场景、状态与 UI。"
+        },
+        {
+          "symbol": "TIME_INDEX",
+          "line": 120,
+          "what": "入口直接调用/引用 TIME_INDEX。"
+        },
+        {
+          "symbol": "formatDistance",
+          "line": 668,
+          "what": "入口直接调用/引用 formatDistance。"
         }
       ]
     },
@@ -32,12 +42,28 @@
         {
           "symbol": "TIME_PRESETS",
           "line": 69,
-          "what": "天空、云海和飞行光照"
+          "what": "时间段/光照预设"
+        },
+        {
+          "symbol": "TIME_INDEX",
+          "line": 120,
+          "what": "当前时间索引"
         },
         {
           "symbol": "scaledColor",
           "line": 66,
-          "what": "云层和地形的颜色缩放"
+          "what": "颜色缩放"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI / 文本",
+      "steps": [
+        {
+          "symbol": "formatDistance",
+          "line": 668,
+          "what": "距离格式化"
         }
       ]
     }
@@ -54,7 +80,8 @@
         "D",
         "B",
         "TIME_INDEX",
-        "mt"
+        "mt",
+        "formatDistance"
       ],
       "calledBy": [],
       "visual": "",
@@ -65,7 +92,7 @@
       "raw": "M",
       "kind": "var",
       "line": 69,
-      "role": "时间预设",
+      "role": "时间段/光照预设",
       "calls": [
         "scaledColor",
         "sphericalDirection"
@@ -76,6 +103,20 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L69，被引用 7 次"
+    },
+    {
+      "name": "TIME_INDEX",
+      "raw": "L",
+      "kind": "var",
+      "line": 120,
+      "role": "当前时间索引",
+      "calls": [],
+      "calledBy": [
+        "mt",
+        "CloudFlightApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L120，被引用 5 次"
     },
     {
       "name": "scaledColor",
@@ -89,29 +130,79 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L66，被引用 24 次"
+    },
+    {
+      "name": "sphericalDirection",
+      "raw": "R",
+      "kind": "var",
+      "line": 67,
+      "role": "球面方向",
+      "calls": [],
+      "calledBy": [
+        "TIME_PRESETS"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L67，被引用 4 次"
+    },
+    {
+      "name": "formatDistance",
+      "raw": "_",
+      "kind": "var",
+      "line": 668,
+      "role": "距离格式化",
+      "calls": [],
+      "calledBy": [
+        "CloudFlightApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L668，被引用 2 次"
     }
   ],
   "visualMap": [
     {
-      "part": "云海/飞行",
+      "part": "天空/光照",
       "line": 69,
       "symbols": [
         "TIME_PRESETS"
       ],
-      "what": "天空、云海和飞行光照"
+      "what": "太阳高度、天空与云海颜色"
     },
     {
-      "part": "颜色",
+      "part": "当前时间",
+      "line": 120,
+      "symbols": [
+        "TIME_INDEX"
+      ],
+      "what": "当前时间段索引"
+    },
+    {
+      "part": "云色",
       "line": 66,
       "symbols": [
         "scaledColor"
       ],
-      "what": "云层和地形的颜色缩放"
+      "what": "云层/地形颜色缩放"
+    },
+    {
+      "part": "飞行方向",
+      "line": 67,
+      "symbols": [
+        "sphericalDirection"
+      ],
+      "what": "球面方向/相机朝向"
+    },
+    {
+      "part": "HUD",
+      "line": 668,
+      "symbols": [
+        "formatDistance"
+      ],
+      "what": "距离读数"
     }
   ],
   "events": [],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

@@ -10,9 +10,9 @@
     "semanticFile": "semantic/assets/splinters-of-light-HDLlYzIq.js",
     "semanticSha256": "cf3b4712f54ca0c9dffa5cd525a8f35de6e9c2e23c2f23b54e25b6d3bb23b62c",
     "semanticLines": 577,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "Splinters of Light 的顶层解读骨架：入口、主类、配置和真实调用边。不是重写方案，也不改运行代码。",
+  "intro": "Splinters of Light 的顶层解读：入口、主类、配置和真实调用边。不是重写方案，也不改运行代码。",
   "flows": [
     {
       "id": "boot",
@@ -22,6 +22,26 @@
           "symbol": "SplintersApp",
           "line": 470,
           "what": "应用入口；从这里挂载场景、状态与 UI。"
+        },
+        {
+          "symbol": "PIXEL_RATIO",
+          "line": 67,
+          "what": "入口直接调用/引用 PIXEL_RATIO。"
+        },
+        {
+          "symbol": "SplintersScene",
+          "line": 72,
+          "what": "入口直接调用/引用 SplintersScene。"
+        },
+        {
+          "symbol": "readSeed",
+          "line": 351,
+          "what": "入口直接调用/引用 readSeed。"
+        },
+        {
+          "symbol": "buildUrl",
+          "line": 362,
+          "what": "入口直接调用/引用 buildUrl。"
         }
       ]
     },
@@ -33,6 +53,16 @@
           "symbol": "SplintersScene",
           "line": 72,
           "what": "主类/状态容器；承载画面更新与交互。"
+        },
+        {
+          "symbol": "HAS_WEBGPU",
+          "line": 66,
+          "what": "被主类直接调用/引用。"
+        },
+        {
+          "symbol": "PIXEL_RATIO",
+          "line": 67,
+          "what": "被主类直接调用/引用。"
         }
       ]
     },
@@ -41,14 +71,30 @@
       "title": "配置 / 画面",
       "steps": [
         {
-          "symbol": "SplintersScene",
-          "line": 72,
-          "what": "碎片、镜头与光照"
+          "symbol": "QUERY_KEYS",
+          "line": 348,
+          "what": "URL 参数"
         },
+        {
+          "symbol": "readSeed",
+          "line": 351,
+          "what": "读取种子"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI / 文本",
+      "steps": [
         {
           "symbol": "TITLE",
           "line": 347,
-          "what": "页面标题与 URL 参数"
+          "what": "标题"
+        },
+        {
+          "symbol": "TAGLINE",
+          "line": 374,
+          "what": "副标题"
         }
       ]
     }
@@ -65,7 +111,8 @@
         "W",
         "PIXEL_RATIO",
         "SplintersScene",
-        "readSeed"
+        "readSeed",
+        "buildUrl"
       ],
       "calledBy": [],
       "visual": "",
@@ -76,19 +123,50 @@
       "raw": "Q",
       "kind": "class",
       "line": 72,
-      "role": "主场景",
+      "role": "光碎片场景",
       "calls": [
         "defineField",
         "HAS_WEBGPU",
         "PIXEL_RATIO",
         "V",
-        "G"
+        "G",
+        "K"
       ],
       "calledBy": [
         "SplintersApp"
       ],
       "visual": "",
       "evidence": "顶层 class，L72，被引用 1 次"
+    },
+    {
+      "name": "HAS_WEBGPU",
+      "raw": "S",
+      "kind": "var",
+      "line": 66,
+      "role": "WebGPU 能力",
+      "calls": [],
+      "calledBy": [
+        "PIXEL_RATIO",
+        "SplintersScene"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L66，被引用 3 次"
+    },
+    {
+      "name": "PIXEL_RATIO",
+      "raw": "k",
+      "kind": "var",
+      "line": 67,
+      "role": "像素比",
+      "calls": [
+        "HAS_WEBGPU"
+      ],
+      "calledBy": [
+        "SplintersScene",
+        "SplintersApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L67，被引用 2 次"
     },
     {
       "name": "TITLE",
@@ -104,6 +182,19 @@
       "evidence": "顶层 var，L347，被引用 1 次"
     },
     {
+      "name": "TAGLINE",
+      "raw": "te",
+      "kind": "var",
+      "line": 374,
+      "role": "副标题",
+      "calls": [],
+      "calledBy": [
+        "SplintersApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L374，被引用 1 次"
+    },
+    {
       "name": "QUERY_KEYS",
       "raw": "L",
       "kind": "var",
@@ -116,25 +207,96 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L348，被引用 2 次"
+    },
+    {
+      "name": "readBounces",
+      "raw": "J",
+      "kind": "var",
+      "line": 349,
+      "role": "读取反弹次数",
+      "calls": [],
+      "calledBy": [
+        "readSeed"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L349，被引用 1 次"
+    },
+    {
+      "name": "readSeed",
+      "raw": "$",
+      "kind": "function",
+      "line": 351,
+      "role": "读取种子",
+      "calls": [
+        "QUERY_KEYS",
+        "readBounces"
+      ],
+      "calledBy": [
+        "SplintersApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L351，被引用 1 次"
+    },
+    {
+      "name": "buildUrl",
+      "raw": "ee",
+      "kind": "function",
+      "line": 362,
+      "role": "构建 URL",
+      "calls": [
+        "TITLE",
+        "QUERY_KEYS"
+      ],
+      "calledBy": [
+        "SplintersApp"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L362，被引用 1 次"
     }
   ],
   "visualMap": [
     {
-      "part": "光碎片",
+      "part": "碎片",
       "line": 72,
       "symbols": [
         "SplintersScene"
       ],
-      "what": "碎片、镜头与光照"
+      "what": "光碎片/镜头"
     },
     {
-      "part": "标题/参数",
+      "part": "后端",
+      "line": 66,
+      "symbols": [
+        "HAS_WEBGPU",
+        "PIXEL_RATIO"
+      ],
+      "what": "WebGPU 与像素比"
+    },
+    {
+      "part": "标题",
       "line": 347,
       "symbols": [
         "TITLE",
-        "QUERY_KEYS"
+        "TAGLINE"
       ],
-      "what": "页面标题与 URL 参数"
+      "what": "页面标题/副标题"
+    },
+    {
+      "part": "URL",
+      "line": 348,
+      "symbols": [
+        "QUERY_KEYS",
+        "buildUrl"
+      ],
+      "what": "种子/参数链接"
+    },
+    {
+      "part": "反弹",
+      "line": 349,
+      "symbols": [
+        "readBounces"
+      ],
+      "what": "光线反弹次数"
     }
   ],
   "events": [
@@ -170,7 +332,7 @@
     }
   ],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]
 }

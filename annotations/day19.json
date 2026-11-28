@@ -10,23 +10,55 @@
     "semanticFile": "semantic/assets/index-AKKK5Nok.js",
     "semanticSha256": "cc297ed1282bb7b3ed15602b3029658790df698816c49cb3aea99b020e073eab",
     "semanticLines": 15428,
-    "sourceNote": "自动抽取的顶层解读；行号对应 semantic 文件。"
+    "sourceNote": "顶层解读；行号对应 semantic 文件。"
   },
-  "intro": "A Patch of Earth 的入口模块解读：这里导出的是共享工具/数据，页面装配在相邻模块；下面是模块导出与配置，不改运行代码。",
+  "intro": "A Patch of Earth 的入口模块解读：这里导出共享工具/数据，页面装配在相邻模块；下面是模块导出与配置，不改运行代码。",
   "flows": [
+    {
+      "id": "module",
+      "title": "模块导出",
+      "steps": [
+        {
+          "symbol": "HOMESTEAD_TABLE",
+          "line": 8344,
+          "what": "家园/站点表"
+        },
+        {
+          "symbol": "TIME_RINGS",
+          "line": 2043,
+          "what": "时间环"
+        },
+        {
+          "symbol": "LONGITUDE",
+          "line": 4378,
+          "what": "默认经度"
+        }
+      ]
+    },
     {
       "id": "config",
       "title": "配置 / 画面",
       "steps": [
         {
-          "symbol": "HOMESTEAD_TABLE",
-          "line": 8344,
-          "what": "地形站点与时间环"
+          "symbol": "TIME_RINGS",
+          "line": 2043,
+          "what": "时间环"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": "UI / 文本",
+      "steps": [
+        {
+          "symbol": "formatCoordinate",
+          "line": 2080,
+          "what": "坐标格式化"
         },
         {
-          "symbol": "LONGITUDE",
-          "line": 4378,
-          "what": "经纬度与时间显示"
+          "symbol": "formatDuration",
+          "line": 11029,
+          "what": "时长格式化"
         }
       ]
     }
@@ -44,7 +76,8 @@
         "oa",
         "ra",
         "la",
-        "xr"
+        "xr",
+        "kr"
       ],
       "visual": "",
       "evidence": "顶层 var，L8344，被引用 11 次"
@@ -78,6 +111,19 @@
       "evidence": "顶层 var，L4378，被引用 30 次"
     },
     {
+      "name": "formatCoordinate",
+      "raw": "U",
+      "kind": "var",
+      "line": 2080,
+      "role": "坐标格式化",
+      "calls": [],
+      "calledBy": [
+        "jo"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L2080，被引用 22 次"
+    },
+    {
       "name": "formatDuration",
       "raw": "fe",
       "kind": "var",
@@ -92,26 +138,176 @@
       ],
       "visual": "",
       "evidence": "顶层 var，L11029，被引用 9 次"
+    },
+    {
+      "name": "MINUTES_PER_MONTH",
+      "raw": "ee",
+      "kind": "var",
+      "line": 2042,
+      "role": "每月分钟",
+      "calls": [
+        "HOURS_PER_DAY"
+      ],
+      "calledBy": [
+        "jo"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L2042，被引用 15 次"
+    },
+    {
+      "name": "HOURS_PER_DAY",
+      "raw": "Me",
+      "kind": "var",
+      "line": 2041,
+      "role": "每日小时",
+      "calls": [],
+      "calledBy": [
+        "MINUTES_PER_MONTH",
+        "jo"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L2041，被引用 7 次"
+    },
+    {
+      "name": "DEGREES",
+      "raw": "Oe",
+      "kind": "var",
+      "line": 2040,
+      "role": "度制转换",
+      "calls": [],
+      "calledBy": [
+        "jo"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L2040，被引用 5 次"
+    },
+    {
+      "name": "FIXED_STEP",
+      "raw": "oe",
+      "kind": "var",
+      "line": 1943,
+      "role": "固定步长",
+      "calls": [],
+      "calledBy": [
+        "_s",
+        "zt",
+        "vo",
+        "jo",
+        "Hr",
+        "qr"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1943，被引用 12 次"
+    },
+    {
+      "name": "HS_INSTRUMENTS_EVENT",
+      "raw": "wt",
+      "kind": "var",
+      "line": 1398,
+      "role": "HS 仪器事件名",
+      "calls": [],
+      "calledBy": [
+        "jo",
+        "Vo",
+        "cr"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L1398，被引用 5 次"
+    },
+    {
+      "name": "createSvgElement",
+      "raw": "I",
+      "kind": "var",
+      "line": 3461,
+      "role": "SVG 元素创建",
+      "calls": [
+        "Go"
+      ],
+      "calledBy": [
+        "Vo"
+      ],
+      "visual": "",
+      "evidence": "顶层 var，L3461，被引用 39 次"
+    },
+    {
+      "name": "AppError",
+      "raw": "q",
+      "kind": "class",
+      "line": 12515,
+      "role": "错误类型",
+      "calls": [],
+      "calledBy": [
+        "Ll",
+        "Sa",
+        "Ln",
+        "Kt",
+        "Nl",
+        "Yl"
+      ],
+      "visual": "",
+      "evidence": "顶层 class，L12515，被引用 22 次"
+    },
+    {
+      "name": "getStorage",
+      "raw": "ae",
+      "kind": "function",
+      "line": 13138,
+      "role": "存储工具",
+      "calls": [],
+      "calledBy": [
+        "zl",
+        "Fl",
+        "Pl",
+        "bs",
+        "Hl",
+        "Vt"
+      ],
+      "visual": "",
+      "evidence": "顶层 function，L13138，被引用 13 次"
     }
   ],
   "visualMap": [
     {
-      "part": "地形/时间",
+      "part": "地形表",
       "line": 8344,
       "symbols": [
-        "HOMESTEAD_TABLE",
-        "TIME_RINGS"
+        "HOMESTEAD_TABLE"
       ],
-      "what": "地形站点与时间环"
+      "what": "家园/站点数据"
     },
     {
-      "part": "坐标/时长",
+      "part": "时间环",
+      "line": 2043,
+      "symbols": [
+        "TIME_RINGS"
+      ],
+      "what": "时间刻度/环"
+    },
+    {
+      "part": "坐标",
       "line": 4378,
       "symbols": [
         "LONGITUDE",
-        "formatDuration"
+        "formatCoordinate"
       ],
-      "what": "经纬度与时间显示"
+      "what": "经度与坐标显示"
+    },
+    {
+      "part": "时长",
+      "line": 11029,
+      "symbols": [
+        "formatDuration",
+        "MINUTES_PER_MONTH"
+      ],
+      "what": "时间/月长换算"
+    },
+    {
+      "part": "SVG",
+      "line": 3461,
+      "symbols": [
+        "createSvgElement"
+      ],
+      "what": "UI/SVG 元素"
     }
   ],
   "events": [
@@ -150,10 +346,22 @@
       "handler": "inline handler",
       "effect": "指针/拖拽交互",
       "line": 3898
+    },
+    {
+      "event": "pointerenter",
+      "handler": "inline handler",
+      "effect": "指针/拖拽交互",
+      "line": 3899
+    },
+    {
+      "event": "pointerleave",
+      "handler": "inline handler",
+      "effect": "指针/拖拽交互",
+      "line": 3900
     }
   ],
   "notes": [
-    "本解读只覆盖顶层符号和自动抽取的调用边；函数内部仍是编译短名。",
+    "本解读覆盖入口模块的顶层符号、真实调用边和画面映射；函数内部仍是编译短名。",
     "入口模块不是页面外壳；它导出共享工具/数据，页面装配在相邻模块。这里只解读入口模块。",
     "原站仍加载 originals/；本文件不参与运行。"
   ]

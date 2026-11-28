@@ -804,7 +804,7 @@
   },
   "interpretation": {
     "schema": "codevember.interpretation-index.v1",
-    "note": "Read-only sidecars for all 16 works. Not used by the runtime; original bytes untouched. Day 17 keeps the deeper manual annotation; the other 15 are top-level auto-extracted skeletons.",
+    "note": "Read-only sidecars for all 16 works. Not used by the runtime; original bytes untouched. Day 17 keeps the deeper manual annotation; the other 15 cover all non-helper top-level symbols, real call edges, flows and visual maps.",
     "days": [
       {
         "day": 11,
@@ -813,10 +813,11 @@
         "annotations": "annotations/day11.json",
         "symbols": "symbols/day11.json",
         "map": "maps/day11.json",
-        "symbolsCount": 4,
+        "symbolsCount": 6,
         "flowCount": 3,
         "eventCount": 1,
-        "aliasCount": 9
+        "aliasCount": 9,
+        "visualMapCount": 4
       },
       {
         "day": 12,
@@ -825,10 +826,11 @@
         "annotations": "annotations/day12.json",
         "symbols": "symbols/day12.json",
         "map": "maps/day12.json",
-        "symbolsCount": 4,
-        "flowCount": 2,
+        "symbolsCount": 8,
+        "flowCount": 3,
         "eventCount": 0,
-        "aliasCount": 8
+        "aliasCount": 8,
+        "visualMapCount": 5
       },
       {
         "day": 13,
@@ -837,10 +839,11 @@
         "annotations": "annotations/day13.json",
         "symbols": "symbols/day13.json",
         "map": "maps/day13.json",
-        "symbolsCount": 4,
+        "symbolsCount": 12,
         "flowCount": 2,
         "eventCount": 0,
-        "aliasCount": 15
+        "aliasCount": 15,
+        "visualMapCount": 5
       },
       {
         "day": 14,
@@ -849,10 +852,11 @@
         "annotations": "annotations/day14.json",
         "symbols": "symbols/day14.json",
         "map": "maps/day14.json",
-        "symbolsCount": 3,
-        "flowCount": 2,
+        "symbolsCount": 6,
+        "flowCount": 3,
         "eventCount": 0,
-        "aliasCount": 7
+        "aliasCount": 7,
+        "visualMapCount": 5
       },
       {
         "day": 15,
@@ -861,10 +865,11 @@
         "annotations": "annotations/day15.json",
         "symbols": "symbols/day15.json",
         "map": "maps/day15.json",
-        "symbolsCount": 4,
-        "flowCount": 2,
+        "symbolsCount": 12,
+        "flowCount": 4,
         "eventCount": 0,
-        "aliasCount": 17
+        "aliasCount": 17,
+        "visualMapCount": 7
       },
       {
         "day": 16,
@@ -873,10 +878,11 @@
         "annotations": "annotations/day16.json",
         "symbols": "symbols/day16.json",
         "map": "maps/day16.json",
-        "symbolsCount": 3,
+        "symbolsCount": 11,
         "flowCount": 2,
-        "eventCount": 1,
-        "aliasCount": 14
+        "eventCount": 0,
+        "aliasCount": 14,
+        "visualMapCount": 6
       },
       {
         "day": 17,
@@ -888,7 +894,8 @@
         "symbolsCount": 21,
         "flowCount": 6,
         "eventCount": 6,
-        "aliasCount": 65
+        "aliasCount": 65,
+        "visualMapCount": 6
       },
       {
         "day": 18,
@@ -897,10 +904,11 @@
         "annotations": "annotations/day18.json",
         "symbols": "symbols/day18.json",
         "map": "maps/day18.json",
-        "symbolsCount": 6,
+        "symbolsCount": 13,
         "flowCount": 3,
         "eventCount": 4,
-        "aliasCount": 16
+        "aliasCount": 16,
+        "visualMapCount": 6
       },
       {
         "day": 19,
@@ -909,10 +917,11 @@
         "annotations": "annotations/day19.json",
         "symbols": "symbols/day19.json",
         "map": "maps/day19.json",
-        "symbolsCount": 4,
-        "flowCount": 1,
-        "eventCount": 6,
-        "aliasCount": 14
+        "symbolsCount": 13,
+        "flowCount": 3,
+        "eventCount": 8,
+        "aliasCount": 14,
+        "visualMapCount": 5
       },
       {
         "day": 20,
@@ -921,10 +930,11 @@
         "annotations": "annotations/day20.json",
         "symbols": "symbols/day20.json",
         "map": "maps/day20.json",
-        "symbolsCount": 4,
-        "flowCount": 2,
+        "symbolsCount": 7,
+        "flowCount": 3,
         "eventCount": 1,
-        "aliasCount": 7
+        "aliasCount": 7,
+        "visualMapCount": 5
       },
       {
         "day": 21,
@@ -933,10 +943,11 @@
         "annotations": "annotations/day21.json",
         "symbols": "symbols/day21.json",
         "map": "maps/day21.json",
-        "symbolsCount": 4,
-        "flowCount": 2,
-        "eventCount": 6,
-        "aliasCount": 15
+        "symbolsCount": 12,
+        "flowCount": 3,
+        "eventCount": 8,
+        "aliasCount": 15,
+        "visualMapCount": 5
       },
       {
         "day": 22,
@@ -945,10 +956,11 @@
         "annotations": "annotations/day22.json",
         "symbols": "symbols/day22.json",
         "map": "maps/day22.json",
-        "symbolsCount": 5,
-        "flowCount": 2,
-        "eventCount": 6,
-        "aliasCount": 15
+        "symbolsCount": 11,
+        "flowCount": 3,
+        "eventCount": 7,
+        "aliasCount": 15,
+        "visualMapCount": 6
       },
       {
         "day": 23,
@@ -957,10 +969,11 @@
         "annotations": "annotations/day23.json",
         "symbols": "symbols/day23.json",
         "map": "maps/day23.json",
-        "symbolsCount": 3,
+        "symbolsCount": 7,
         "flowCount": 2,
         "eventCount": 5,
-        "aliasCount": 10
+        "aliasCount": 10,
+        "visualMapCount": 5
       },
       {
         "day": 24,
@@ -969,10 +982,11 @@
         "annotations": "annotations/day24.json",
         "symbols": "symbols/day24.json",
         "map": "maps/day24.json",
-        "symbolsCount": 4,
-        "flowCount": 3,
+        "symbolsCount": 10,
+        "flowCount": 4,
         "eventCount": 5,
-        "aliasCount": 11
+        "aliasCount": 11,
+        "visualMapCount": 5
       },
       {
         "day": 25,
@@ -981,10 +995,11 @@
         "annotations": "annotations/day25.json",
         "symbols": "symbols/day25.json",
         "map": "maps/day25.json",
-        "symbolsCount": 5,
-        "flowCount": 2,
-        "eventCount": 6,
-        "aliasCount": 13
+        "symbolsCount": 9,
+        "flowCount": 3,
+        "eventCount": 8,
+        "aliasCount": 13,
+        "visualMapCount": 5
       },
       {
         "day": 26,
@@ -993,10 +1008,11 @@
         "annotations": "annotations/day26.json",
         "symbols": "symbols/day26.json",
         "map": "maps/day26.json",
-        "symbolsCount": 5,
-        "flowCount": 2,
-        "eventCount": 6,
-        "aliasCount": 10
+        "symbolsCount": 9,
+        "flowCount": 4,
+        "eventCount": 8,
+        "aliasCount": 10,
+        "visualMapCount": 6
       }
     ]
   }

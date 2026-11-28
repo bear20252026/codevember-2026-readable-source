@@ -172,7 +172,7 @@ function renderInterpret(d){
   return `<article class="ic" data-line="${s.line}"><div class="top"><span class="name">${escapeHtml(s.name)}</span>${raw}<span class="kind">${escapeHtml(s.kind)}</span><button class="symline" data-line="${s.line}">L${s.line}</button></div><div class="role">${escapeHtml(s.role||'')}</div>${calls}${called}${visual}<div class="meta2"><b>依据</b> ${escapeHtml(s.evidence||'')}</div></article>`;
  }).join('');
  const vmap=d.visualMap.map(v=>`<div class="vcard"><b>${escapeHtml(v.part)}</b><p>${escapeHtml(v.what)}</p><button class="jump" data-line="${v.line}">L${v.line}</button></div>`).join('');
- const events=(d.events||[]).map(e=>`<tr><td><code>${escapeHtml(e.event)}</code></td><td>${escapeHtml(e.handler)}</td><td>${escapeHtml(e.effect)}</td></tr>`).join('');
+ const events=(d.events||[]).map(e=>`<tr><td><code>${escapeHtml(e.event)}</code></td><td>${escapeHtml(e.handler)}${e.line?` <button class="jump" data-line="${e.line}">L${e.line}</button>`:''}</td><td>${escapeHtml(e.effect)}</td></tr>`).join('');
  const notes=(d.notes||[]).map(n=>`<li>${escapeHtml(n)}</li>`).join('');
  const eventTable=events?`<table class="ev"><thead><tr><th>事件</th><th>处理</th><th>作用</th></tr></thead><tbody>${events}</tbody></table>`:'<p class="empty">本件暂无逐事件注解。</p>';
  return `<div class="intro">${escapeHtml(d.intro)}</div>${flow}<h3>符号表</h3>${syms}<h3>画面映射</h3><div class="vmap">${vmap}</div><h3>事件</h3>${eventTable}<h3>说明</h3><ul>${notes}</ul>`;
