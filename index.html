@@ -131,6 +131,8 @@ const leftRaw=document.getElementById('leftRaw'), rightDl=document.getElementByI
 const search=document.getElementById('search');
 const leftTitle=document.getElementById('leftTitle'), interpret=document.getElementById('interpret');
 const copyRight=document.querySelector('[data-copy="right"]');
+const CDN_BASE='https://cdn.jsdelivr.net/gh/bear20252026/codevember-2026-readable-source@main/';
+const codeBase=(location.hostname==='127.0.0.1'||location.hostname==='localhost'||location.protocol==='file:')?'./':CDN_BASE;
 const esc=s=>s;
 function loadManifest(){
  days.innerHTML=M.days.map(d=>`<button class="day${d.day===17?' on':''}" data-day="${d.day}"><b>DAY ${d.day}</b>${d.title}</button>`).join('');
@@ -200,8 +202,8 @@ async function loadFile(){
  if(!canInterpret && paneMode==='interpret'){paneMode='readable';modeSel.value='readable';}
  const useSemantic=paneMode==='semantic' && canSemantic;
  const useInterpret=paneMode==='interpret' && canInterpret;
- const leftPath=useInterpret?'./semantic/assets/'+file:'./pretty/assets/'+file;
- const rightPath=useSemantic?'./semantic/assets/':'./readable/assets/';
+ const leftPath=useInterpret?codeBase+'semantic/assets/'+file:codeBase+'pretty/assets/'+file;
+ const rightPath=useSemantic?codeBase+'semantic/assets/':codeBase+'readable/assets/';
  left.textContent='加载中…'; right.textContent='加载中…';
  if(useInterpret){
   const [a,ann]=await Promise.all([fetch(leftPath).then(r=>r.text()),getAnnotations(day)]);
@@ -225,7 +227,7 @@ async function loadFile(){
   rightLines.textContent=`${b.split('\n').length} 行`;
   rightDl.hidden=false; copyRight.hidden=false;
  }
- leftRaw.href='./originals/assets/'+file; leftRaw.setAttribute('download',file);
+ leftRaw.href=codeBase+'originals/assets/'+file; leftRaw.setAttribute('download',file);
  rightDl.href=rightPath+file; rightDl.setAttribute('download',file);
 }
 document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>{
